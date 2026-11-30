@@ -67,6 +67,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
         - [Research practitioner evidence](skills/community-research/SKILL.md)
             - [Bundled standalone reference](skills/community-research/references/communities.md)
         - [Deploy, refresh or recover](skills/deploy-harness/SKILL.md)
+        - [Check what is current for an assignment](skills/freshness-check/SKILL.md)
         - [Review coherence and drift](skills/health-check/SKILL.md)
         - [Orient to current work and evidence](skills/perception-check/SKILL.md)
             - [Synthetic role walkthrough](examples/perception-check-role.md)
@@ -96,6 +97,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
 | If you’re trying to… | Start here |
 | --- | --- |
 | Work in this repository | [Repository instructions](AGENTS.md), then [shared judgement guidance](SOUL.md). |
+| Check what is current before resuming or acting | [Freshness Check](skills/freshness-check/SKILL.md) and the [shared checkpoint rule](docs/operating-contract.md#freshness-check). Follow the private map or project README to the records that own the current decision. |
 | Understand how roles work together | [Ecology of mind](docs/ecology-of-mind.md), then the [shared operating contract](docs/operating-contract.md). |
 | Assemble a private role or map its work | [Role catalogue](ROLES.md) → [role template](roles/ROLE-TEMPLATE.md) → the relevant [work-home](roles/ROLE-TEMPLATE.md#work-repository-readme), [stakeholder map](docs/stakeholder-map-template.md) or [profile](docs/stakeholder-profile-template.md) convention. |
 | Assemble the private career record | [Sovereign Profile template](docs/sovereign-profile-template.md) → [Career direction template](docs/career-template.md). |

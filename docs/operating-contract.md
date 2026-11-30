@@ -99,6 +99,10 @@ If a commissioned pair loses a participant, save progress and state that paired 
 
 A replacement retrieves the accepted basis, original evidence routes, relevant provisional perspectives and exact remainder. Check for newer decisions by the sovereign or existing authorised decision owner before acting. For any uncertain write or external effect, inspect the exact destination before retrying. If its outcome remains unknown, checkpoint it rather than repeating it. Restore the relationship and current steering, not merely the unfinished checklist.
 
+### Freshness check
+
+When resuming work, carrying advice forward or acting on facts that may have changed, verify the facts that could change the next move at their owning sources. Use the [Harness Map](../HARNESS-MAP.md#find-the-page-you-need) and the private map or work-home README to locate those sources. Use [Freshness Check](../skills/freshness-check/SKILL.md) to run a focused refresh when asked or when the working picture needs reorientation.
+
 ## Source and record ownership
 
 | Information | Maintained home |
