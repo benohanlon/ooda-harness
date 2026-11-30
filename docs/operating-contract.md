@@ -101,7 +101,7 @@ A replacement retrieves the accepted basis, original evidence routes, relevant p
 
 ### Freshness check
 
-When resuming work, carrying advice forward or acting on facts that may have changed, verify the facts that could change the next move at their owning sources. Use the [Harness Map](../HARNESS-MAP.md#find-the-page-you-need) and the private map or work-home README to locate those sources. Use [Freshness Check](../skills/freshness-check/SKILL.md) to run a focused refresh when asked or when the working picture needs reorientation.
+Each role applies this rule to its own assignment. When resuming work, carrying advice forward or acting on facts that may have changed, verify the facts that could change the next move at their owning sources. Use the [Harness Map](../HARNESS-MAP.md#find-the-page-you-need) and the private map or work-home README to locate those sources. Use [Freshness Check](../skills/freshness-check/SKILL.md) when invoked or when the working picture needs reorientation.
 
 ## Source and record ownership
 
