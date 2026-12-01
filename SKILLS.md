@@ -12,7 +12,7 @@ This catalogue lists the reusable skills packaged at this OODA Harness revision.
 | [Community Research](skills/community-research/SKILL.md) | Investigate what relevant communities say about a harness-engineering question, following substantive discussion to original evidence and implementations. | Research Lead maintains the method and community routes with Engineering’s technical input. |
 | [Health Check](skills/health-check/SKILL.md) | Review harness coherence, drift, correction quality and consolidation after substantial exploration or change. | Engineering maintains the method. The current assignment and change owners supply authority. |
 
-Ask “Run a Freshness Check before we resume this project” for a quick 360 around that assignment. Ask “Run a Perception Check for the past 72 hours. What needs my attention?” for the broader picture.
+Ask “Run a Freshness Check. What were we focused on and what’s still outstanding?” for a quick 360 around the current assignment. Ask “Run a Perception Check for the past 72 hours. What needs my attention?” for the broader picture.
 
 For a schedule-only review, ask “Check the schedule”. The bounded [Schedule Check method](skills/perception-check/SKILL.md#schedule-check) is part of Perception Check.
 
