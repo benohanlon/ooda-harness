@@ -23,7 +23,7 @@ Review in this order:
 1. **Meaning:** Is this exactly what the author means and what the sovereign has requested?
 2. **Source:** Is it clear what the statement is based on?
 3. **Epistemic state:** Is it known, inferred, believed or proposed?
-4. **Classification:** Will the reader understand the case being made?
+4. **Classification:** Will the reader understand the case being made? What will this label lead the reader to assume, and which of those assumptions does the evidence support?
 5. **Evidence:** Does the evidence support the claim? For claims about the subject’s contribution, are personal causality and transferability clear?
 6. **Structure:** Does each sentence advance the argument?
 7. **Voice:** Does it use the right speaking voice: the author’s when writing on their behalf, the thinking partner’s when advising the sovereign?
@@ -68,6 +68,8 @@ Preserve the exact claim, causality, modifier scope and certainty before improvi
 Keep the actual source, referent and classification. A LinkedIn post must not become a brief. The author’s interpretation must not become the recipient’s confirmed strategy. A fallback must not blur the primary case. Preserve each sentence’s function: claim, evidence, interpretation, calibration question, objection, gap or fallback.
 
 Stay at the lowest useful level of abstraction. Prefer LinkedIn post to brief, exchange to platform, trading product to solution, the client to the stakeholder, “what I think the opportunity is” to “inferred strategic thesis”, and “worked alongside” to “complemented the capability”. Use a category only when it compresses concrete facts without changing their meaning.
+
+For example, call a measured click on a template link a *template click*. Calling it *adoption* implies that someone used the template. That requires evidence of what happened after the click.
 
 If the sovereign rejects vague or inflated wording, return to the underlying facts rather than finding a more elegant abstraction.
 
@@ -332,6 +334,11 @@ For outreach, ask these questions where they fit the message’s purpose. An app
 If a sentence does not serve the message’s purpose, evidence or deliberate relationship intent, cut it. Prefer an ordinary concrete sentence over a more polished one. Do not add replacement prose merely because something was deleted. Once the deadwood is gone, stop.
 
 ## Basis
+
+### Canonical sources
+
+- **Classification and inference.** Alfred Korzybski, *Science and Sanity* (1933), p. 58. His map–territory distinction explains why a description can be useful while representing only selected features of what it describes. The classification question above is this harness’s editorial application. [Institute of General Semantics excerpt](https://generalsemantics.org/event-4967707). Further reading: Korzybski, *General Semantics Seminar 1937: Olivet College Lectures*.
+- **Technical clarity.** ASD-STE100, *Simplified Technical English*, Issue 9. The scope of the adaptation is set out below.
 
 This standard adapts ASD-STE100 Issue 9, dated 15 January 2025. Its five numbered chapters group relevant subjects; they do not reproduce the standard’s original chapter numbering.
 
