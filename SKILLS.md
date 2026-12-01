@@ -1,19 +1,20 @@
 # Skills
 
-This is the catalogue of OODA Harness's reusable skills, including methods being prepared. Each packaged skill has one maintained definition in its own `SKILL.md`; a planned entry does not imply that its file or installation exists. The [role directory](ROLES.md) identifies the continuing responsibilities. Role contracts link to relevant skills; several roles can use the same method within their remit and the current assignment's authority.
+This catalogue lists the reusable skills packaged at this OODA Harness revision. The [role directory](ROLES.md) identifies continuing responsibilities. Several roles can use the same method within their remit and the current assignment’s authority. Use the target’s deployment record for installed revisions, access and observed use.
 
-| Skill | Purpose | Coordination | Status |
-| --- | --- | --- | --- |
-| [Deploy Harness](skills/deploy-harness/SKILL.md) | Install, refresh or recover the shared foundation and the recipient's private connection in selected profiles or workspaces. | Head of Harness Engineering maintains the method. The current commission selects targets and accepted sources. | Native Hermes package install/update exercised in isolated profiles. Personalised loading and useful execution require deployment-specific checks. |
-| [Perception Check](skills/perception-check/SKILL.md) | Refresh situational awareness by establishing the horizon, accessible field of vision, actual observations, useful findings and material gaps. | Chief of Staff normally coordinates the wider picture; you can request a check directly. | MVP method prepared and exercised with an isolated fixture; live installation, source access and useful runtime behaviour remain unverified. |
-| [Writing and Editing](skills/writing-and-editing/SKILL.md) | Draft, edit and review prose, including advisory replies, while preserving meaning, evidence, argument and voice. | Shared across roles; the producing role remains accountable. | Method published. Hermes installation, loading and live use remain unverified. |
-| [Sense of Taste](skills/sense-of-taste/SKILL.md) | Judge bounded work against its brief, original evidence, wider purpose and standards. Preserve successful work and identify material gaps and useful possibilities. | Shared judgement method within an enduring role's pair; it can also serve an explicitly assigned review. | Packaged definition prepared for review and manual testing. Installation, loading and useful live execution remain unverified. |
-| [Community Research](skills/community-research/SKILL.md) | Investigate what relevant communities say about a harness-engineering question, following substantive discussion to original evidence and implementations. | Shared across roles; Research Lead maintains the method and community routes with Engineering's technical input. | Packaged definition prepared for review and manual testing. Installation, access to particular communities and useful live execution remain unverified. |
-| [Health Check](skills/health-check/SKILL.md) | Review harness coherence, drift, correction quality and consolidation after substantial exploration or change. | Engineering maintains the shared method; current assignments and change owners retain authority. | Method packaged for manual use; installation and useful runtime performance remain unverified. |
+| Skill | Purpose | Coordination |
+| --- | --- | --- |
+| [Deploy Harness](skills/deploy-harness/SKILL.md) | Install, refresh or recover the shared foundation and the recipient’s private connection in selected profiles or workspaces. | Head of Harness Engineering maintains the method. The current commission selects targets and accepted sources. |
+| [Freshness Check](skills/freshness-check/SKILL.md) | Get a chat or assignment current. Recover the focus, what changed, what is still open and where to pick up. | Each role checks the sources it relies on and keeps material changes with their owners. |
+| [Perception Check](skills/perception-check/SKILL.md) | Refresh situational awareness over an agreed horizon. Report material observations, decisions and gaps. | Chief of Staff normally coordinates the wider picture. You can request a check directly. |
+| [Writing and Editing](skills/writing-and-editing/SKILL.md) | Draft, edit and review prose, including advisory replies, while preserving meaning, evidence, argument and voice. | The producing role remains accountable. |
+| [Sense of Taste](skills/sense-of-taste/SKILL.md) | Judge bounded work against its brief, original evidence, purpose and standards. Preserve successful work and identify material gaps. | Supports judgement within an enduring role’s pair or an explicitly assigned review. |
+| [Community Research](skills/community-research/SKILL.md) | Investigate what relevant communities say about a harness-engineering question, following substantive discussion to original evidence and implementations. | Research Lead maintains the method and community routes with Engineering’s technical input. |
+| [Health Check](skills/health-check/SKILL.md) | Review harness coherence, drift, correction quality and consolidation after substantial exploration or change. | Engineering maintains the method. The current assignment and change owners supply authority. |
 
-For example: “Run a Perception Check for the past 72 hours. What needs my attention?”
+Ask “Run a Freshness Check. What were we focused on and what’s still outstanding?” for a quick 360 around the current assignment. Ask “Run a Perception Check for the past 72 hours. What needs my attention?” for the broader picture.
 
-For a schedule-only review, ask “Check the schedule”. The bounded [Schedule Check method](skills/perception-check/SKILL.md#schedule-check) is part of Perception Check. Its live manual test remains pending.
+For a schedule-only review, ask “Check the schedule”. The bounded [Schedule Check method](skills/perception-check/SKILL.md#schedule-check) is part of Perception Check.
 
 The timeframe belongs to the request. This example sets no recurring schedule and assumes neither a previous check nor complete access to personal materials.
 
