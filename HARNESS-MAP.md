@@ -65,6 +65,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
     - [Skill catalogue and assembly instructions](SKILLS.md)
         - [Forwarding address for skill assembly](docs/skill-assembly-template.md)
         - [Research practitioner evidence](skills/community-research/SKILL.md)
+        - [Assess an ecosystem’s narratives and operating reality](skills/prescient/SKILL.md)
             - [Bundled standalone reference](skills/community-research/references/communities.md)
         - [Deploy, refresh or recover](skills/deploy-harness/SKILL.md)
         - [Check what is current for an assignment](skills/freshness-check/SKILL.md)
