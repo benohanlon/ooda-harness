@@ -69,6 +69,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
             - [Bundled standalone reference](skills/community-research/references/communities.md)
         - [Deploy, refresh or recover](skills/deploy-harness/SKILL.md)
         - [Check what is current for an assignment](skills/freshness-check/SKILL.md)
+        - [Manage dated and recurring reminders](skills/reminders/SKILL.md)
         - [Review coherence and drift](skills/health-check/SKILL.md)
         - [Orient to current work and evidence](skills/perception-check/SKILL.md)
             - [Synthetic role walkthrough](examples/perception-check-role.md)
