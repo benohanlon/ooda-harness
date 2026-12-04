@@ -37,8 +37,16 @@ The parent reads every return, opens the decisive original evidence and traces m
 
 Judge your own process. Where did the agent lose the brief, overlook an available source, misread a correction, fail to execute or fail to verify? Distinguish observed failures from inferred causes. Assess impact and identify the repair, including whether earlier good work would be lost by changing it. Preserve sound parts and choose between a local edit, reassembly, a rewrite or a refactor based on the observed failure.
 
-Apply repairs within the current assignment's authority. Recheck the affected result in the intended environment and any previously passing behaviour the change could disturb. Give a verdict on the checkpoint’s intended next step. Name the evidence that supports it, what you repaired and verified, and any outstanding issue with its owner and next action. If a material acceptance condition remains unverified, say which next step it blocks. End the pass when the material findings are resolved or further work needs new evidence, access or a user decision. Keep the review within the agreed effort and report any material work left open.
+Apply repairs within the current assignment's authority. Recheck the affected result in the intended environment and any previously passing behaviour the change could disturb. End the pass when the material findings are resolved or further work needs new evidence, access or a decision. Keep the review within the agreed effort.
 
 If work continues across sessions, leave the exact revision in the existing work record when authorised, together with verified findings, unresolved issues and the next check. Verify that the route opens the reviewed result and identifies the next decision without relying on chat history. For a consequential, reproducible regression, consider keeping a small case with the original input, required access, expected outcome and what should still work. Confirm the lesson on a comparable run before promoting it into standing guidance.
 
 See [Research and implementation references](references/research.md) when choosing an evaluator, a replayable check or a runtime for longer review work.
+
+## 4. Return a verdict and one next action
+
+Lead with the verdict for the reviewed version. Use **Ready to submit** when submission is the next step and material acceptance conditions are verified. For an intermediate checkpoint, name what the work is ready for. Use **Needs rework** when further changes are needed. Name the appropriate repair, such as reassembly, refactoring, rewriting or refinement, and what must survive it. Use **Blocked** when missing evidence, access or a decision prevents the next material step. Say who can unblock it. A partial review cannot clear an unverified material condition.
+
+Give the decisive evidence, any repairs you verified and one concrete next action. Name the artifact and destination when recommending submission. Name the changes and how to verify them when recommending rework. For a direct review, a reply of **begin** takes up that single stated action when the destination and authority are clear. Follow any existing approval requirements and resolve material ambiguity before acting.
+
+When commissioned by another agent in a loop, return the same verdict, evidence, open checks and recommended action through the agreed handover route. The commissioning agent decides whether to proceed, commission a revision or seek the decision owner's approval, according to its authority.
