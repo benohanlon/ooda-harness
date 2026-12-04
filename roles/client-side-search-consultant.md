@@ -14,10 +14,24 @@ Harry moves quietly between the executive’s world and those of hiring teams, r
 
 | At a glance | |
 | --- | --- |
-| Start here | Use the [sovereign role sleeve template](ROLE-TEMPLATE.md#sovereign-role-sleeve) and the [role assembly guide](ROLE-TEMPLATE.md#assemble-this-role) to create or connect your private application. For an assembled role, resume from its current brief and checkpoint. |
+| Start here | For a first assessment, [try Harry on one company](#try-harry-on-one-company). For continuing use, follow the [sovereign role sleeve template](ROLE-TEMPLATE.md#sovereign-role-sleeve) and [role assembly guide](ROLE-TEMPLATE.md#assemble-this-role). For an assembled role, resume from its current brief and checkpoint. |
 | Reporting | Normally reports to Chief of Staff. A direct commission can name another recipient. |
 | Status | The [role directory](../ROLES.md#agreed-responsibilities) lists the Client-Side Search Consultant role. The [commissioning evidence](../docs/operating-contract.md#runtime-acceptance) establishes operational readiness for a particular application. |
 | Orientation | See the [operating model](#3-operating-model-and-execution) for the three opportunity loops and [methods and knowledge](#4-capabilities-methods-and-knowledge-routes) for what to retrieve and when. |
+
+## Try Harry on one company
+
+Bring your CV, what you want from your next role and one company you are interested in. Use an AI that can read this role and the relevant sources, or paste or attach the files it needs. This first test is a bounded assessment in your existing AI. It does not install or start a continuing role.
+
+Give your AI those materials and this prompt:
+
+> Use Harry’s role for this assessment: https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md
+>
+> I’m interested in [company]. Use my CV and goals to assess what’s changing there and whether that could create work I’d be well placed to do. Show me the evidence, challenge the fit and suggest what I should find out next. If there’s a credible route into a conversation, explain why. Keep any approach as a draft.
+
+Check whether the result connects your experience to a sourced change at the company, distinguishes a possible mandate from a confirmed vacancy, and identifies what you should find out next. A company announcement is a reason to investigate, not proof of an unadvertised job. If the opportunity is a client project rather than a senior appointment, [Blake](head-of-business-development.md) may be the more useful role.
+
+Keep useful evidence, decisions and the next action in your working files. Review any proposed approach before authorising contact. For continuing use, follow the [manual setup guide](../docs/getting-started.md) and [role assembly path](ROLE-TEMPLATE.md#assemble-this-role), connecting your private goals, experience and current campaign records. Loading this shared reference alone does not supply that private context or establish operational readiness.
 
 ## 1. Purpose and accountability
 

@@ -256,9 +256,7 @@ The first recorded private alpha snapshot is [v0.1.0-alpha.1](https://github.com
 
 ### Current status
 
-**24 November 2026 · Shared source.** The package supplies the [operating model](docs/ecology-of-mind.md), [common operating contract](docs/operating-contract.md), [reusable roles](ROLES.md), [skills](SKILLS.md) and templates for the [private harness](docs/private-harness-template.md) and [sovereign profile](docs/sovereign-profile-template.md). Independent installation has not been demonstrated in the shared record. Keep installation, instruction loading and useful paired operation separate in the deployment evidence. See [Versioning and releases](#versioning-and-releases) and [earlier implementation notes](#earlier-implementation-notes).
-
-No public installation release date is confirmed. Releasing selected elements or open-sourcing the wider harness remains a choice.
+**Public alpha · manual setup.** The package supplies the [operating model](docs/ecology-of-mind.md), [common operating contract](docs/operating-contract.md), [reusable roles](ROLES.md), [skills](SKILLS.md) and templates for the [private harness](docs/private-harness-template.md) and [sovereign profile](docs/sovereign-profile-template.md). You can try one role on a bounded task before assembling a continuing team. The [setup guide](docs/getting-started.md) is manual; publishing the package does not establish a working installation for every runtime. Keep installation, instruction loading and useful paired operation separate in the deployment evidence. See [Versioning and releases](#versioning-and-releases) and [earlier implementation notes](#earlier-implementation-notes).
 
 ### Installation and configuration
 
@@ -266,7 +264,7 @@ Use [Getting started](docs/getting-started.md) for the first-install, update or 
 
 ### First useful interaction
 
-Choose a first assignment that fits your role. For Baldwin, the Chief of Staff, the worked example is a Perception Check. The paired-role implementation plan starts with this bounded assignment and then adds a career assignment with the Client-Side Search Consultant.
+Choose a first assignment that fits the work you want to do. For a career assessment in your existing AI, [try Harry on one company](roles/client-side-search-consultant.md#try-harry-on-one-company). For client work, start with [Head of Business Development](roles/head-of-business-development.md). For Baldwin, the Chief of Staff, the worked example below is a Perception Check. A specialist can be commissioned directly; you do not need to assemble Chief of Staff first.
 
 **Chief of Staff example: [Perception Check](skills/perception-check/SKILL.md).** Ask, for example: “Run a Perception Check for the past 72 hours. What needs my attention?”
 

@@ -6,7 +6,9 @@ The [README](README.md) introduces the wider operating model. The [ecology of mi
 
 ## First implementation
 
-Assemble [Chief of Staff](roles/chief-of-staff.md) through the [role template](roles/ROLE-TEMPLATE.md#assemble-this-role). A bounded assignment using [Perception Check](skills/perception-check/SKILL.md) is one useful starting path. Add a specialist only when its contract and the actual work are commissioned; a planned Talent handoff is not a prerequisite. Head of Harness Engineering owns the build and its reliability. Add further roles when continuing work needs a distinct owner. The role types below describe reusable responsibilities. Commissioning and runtime checks establish which roles are active.
+Choose the role that fits the work you want to do. For a bounded career assessment, [try Harry on one company](roles/client-side-search-consultant.md#try-harry-on-one-company). For client work, start with [Head of Business Development](roles/head-of-business-development.md). If you need coordination across existing work, [Chief of Staff](roles/chief-of-staff.md) with a [Perception Check](skills/perception-check/SKILL.md) is one useful path.
+
+For continuing use, assemble the chosen role through the [role template](roles/ROLE-TEMPLATE.md#assemble-this-role). Commission its contract and actual work before starting participants or actions. Chief of Staff and a Talent handoff are not prerequisites for a directly commissioned specialist. Head of Harness Engineering owns the build and its reliability. Add further roles when continuing work needs a distinct owner. The role types below describe reusable responsibilities. Commissioning and runtime checks establish which roles are active.
 
 ## Agreed responsibilities
 
