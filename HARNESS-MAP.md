@@ -74,6 +74,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
         - [Orient to current work and evidence](skills/perception-check/SKILL.md)
             - [Synthetic role walkthrough](examples/perception-check-role.md)
         - [Review bounded work against its brief](skills/sense-of-taste/SKILL.md)
+        - [Review a multi-part work checkpoint](skills/review-gauntlet/SKILL.md)
         - [Writing and editing method](skills/writing-and-editing/SKILL.md)
             - [Maintained standard](skills/writing-and-editing/references/EDITORIAL-STANDARDS.md)
             - [Career guidance](skills/writing-and-editing/references/career-writing.md)
