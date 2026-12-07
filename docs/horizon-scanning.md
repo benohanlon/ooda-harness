@@ -16,16 +16,85 @@ One message may serve several loops. A trusted contact might introduce a new opp
 
 ### Apply this in a private harness
 
-Under each loop, list the resources people actually use. For each, give its scope, accountable role, dated evidence of its latest use and a link to the live record. Distinguish an audience from a send history and an observed reply. Link to schedules for timing and to the cross-loop briefing for decisions.
+Use one private Horizon Scanning page as the operational overview. Arrange it so a reader can start with scheduled work, follow it into a loop's modules and sources, then find the methods and detailed records.
+
+- **Schedules first:** show what runs, which loop it serves, the scheduling runtime, cadence and dated evidence of execution.
+- **Three separate loop tables:** Open, Closed and Network each contain their modules and sources. A module groups related work; a source is a board, feed, service, list or other input used within it.
+- **Related skills separately:** map reusable methods to the work they support. A skill can serve several modules or loops.
+- **Detailed records below or linked:** retain the source instructions, decisions, coverage checkpoints, research and historical snapshots with their existing owners.
+
+High-frequency public social discovery belongs in Open, even when a dedicated skill runs it. Discovery of funding opportunities can also sit there. Monitoring a known application belongs in Closed; investigating an existing relationship belongs in Network. Classify the work by its purpose, rather than by the tool or website used.
+
+The shared harness supplies this structure and reusable guidance. The private harness selects its aims, roles, modules, sources, methods and schedules. Those selections and personal records need not be visible from the shared harness. A module is not automatically a new skill, agent or recurring job.
+
+For each module, identify its scope, accountable role, live records and destination for findings or changes. Link timing to the schedule and useful returns to the existing cross-loop briefing or decision owner. Distinguish an audience from send history and an observed reply. Keep candidate sources and tools visibly separate from commissioned work.
 
 ## Copy into your private harness
 
-Define what horizon scanning serves for you and name the roles using it. Put the links to your records in the middle column and the components that use them in the last column.
+Replace the placeholders with your own links and observed state. The rows are examples: retain selected work and omit unused modules.
 
-| Loop | What we have | How we use it |
+### Purpose
+
+[What horizon scanning serves, the roles using it and the private page's maintenance owner.]
+
+[Link to the agreed outcome measures and current briefs.] For each count, retain its source, scope, check date and refresh method. Count a shared outcome once.
+
+### Schedules
+
+State checked: [date and timezone].
+
+| Work | Loop | Scheduling runtime | Cadence | Observed state and evidence |
+| --- | --- | --- | --- | --- |
+| [Selected discovery search] | Open | [Runtime and exact job link] | [Configured timing] | [Last useful return, gaps and checkpoint] |
+| [Known-target review] | Closed | [Runtime/job or manual] | [Timing or return event] | [Latest comparison and next action] |
+| [Relationship review] | Network | [Runtime/job or on demand] | [Date, event or request] | [Latest substantive exchange and return] |
+| [Cross-loop briefing] | All three | [Runtime and job link] | [Configured timing] | [Inputs, saved result and delivery evidence] |
+
+List actual work and its current disposition, including paused or blocked jobs. Mark proposals and unverified operation explicitly. Not every module needs a recurring schedule. Keep exact prompts and run history in the existing job records.
+
+### Open loop
+
+Discover and verify opportunities, emerging needs and useful sources beyond routine monitoring of known targets.
+
+| Module | Sources and working records | Owner and useful return |
 | --- | --- | --- |
-| Closed | [Target list, priority segment and active cases] | [Owner and monitoring procedure]. Compare with the last review. Write the change or return date to [case record]. |
-| Open | [Sources, current thesis and prior findings] | [Search and triage procedure]. Verify and deduplicate. Route accepted findings to [owner and destination]. |
-| Network | [Relationship segments and original exchanges] | [Relationship owner and review procedure]. Record promises, replies and introductions against [relationship or linked case]. |
+| [Job, market or funding discovery] | [Selected sources, current thesis and prior findings] | [Owner; qualified finding or changed thesis returned to its record] |
+| [High-frequency social discovery, if selected] | [Queries/lists, audience and coverage checkpoint] | [Owner; dated signal and proposed next step] |
 
-Above the inventory, link to the shared measures you use to judge outcomes. For each count, identify its source, scope and refresh method. Label a manual count with its date. Count a shared outcome once. Under each loop, link the live records, the component that reads them and the destination for updates. Keep candidate tools in a separate backlog and link a trial to its work issue once someone owns it.
+### Closed loop
+
+Compare known targets and pursuits with their previous state, preserving decisions and unfinished work.
+
+| Module | Sources and working records | Owner and useful return |
+| --- | --- | --- |
+| [Target monitoring] | [Priority targets, registered sources and prior snapshots] | [Owner; verified change, follow-up or deliberate wait] |
+| [Existing pursuits] | [Cases, correspondence and unfinished assessments] | [Owner; next action or return date/event saved to the case] |
+
+### Network loop
+
+Start from the latest meaningful exchange and follow through on shared interests, promises and introductions.
+
+| Module | Sources and working records | Owner and useful return |
+| --- | --- | --- |
+| [Relationship-led opportunities] | [Selected relationships and original exchanges] | [Owner; useful conversation, fulfilled promise or credible introduction, retained with its history] |
+
+### Related skills
+
+| Skill or method | Work supported | Execution and continuation route |
+| --- | --- | --- |
+| [Selected reusable method] | [Loop/module or several] | [Instructions, accepted revision and relevant installation/access record] |
+| [Briefing/review method] | [Cross-loop reconciliation] | [Decision owner and destination for integrated returns] |
+
+Use the existing [skills catalogue](../SKILLS.md) and the private methods selected for the assignment. List only relevant methods; this page need not become another complete skill catalogue.
+
+### Detailed records and evidence
+
+[Link existing source instructions, checkpoints, cases, relationship history, candidate-tool trials and dated snapshots.] Keep historical evidence available without presenting its counts as current. A selected trial retains its owner, question, work issue and acceptance evidence.
+
+## Keep the overview connected to execution
+
+When changing the operation, start from the private overview, follow the module's method and checkpoint, inspect the actual job in its named runtime, and reconcile the page after any authorised change. Editing the page does not change schedules or installations.
+
+Commission focused workers for independently defined efforts under the relevant method. Share overlapping collection and retain one owner per next action. Worker slots do not establish browser sessions or authenticated access: verify the actual route, using one explicit browser operator where appropriate.
+
+Return findings, decisions and unresolved coverage to their existing records. Test that the next run can recover the prior decision and that the receiving owner can use the result, as described in [Loops](loops.md#test-the-return-path). A scheduled run, installed skill or collected inventory alone does not establish useful operation.
