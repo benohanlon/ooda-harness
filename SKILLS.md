@@ -65,4 +65,3 @@ The repository holds the versioned skill source. The selected runtime must disco
 Private account connections and changing access state stay with the account owner's private setup and working records. Perception Check establishes what the current runtime can actually access and reports material gaps. This catalogue does not inventory every bundled or third-party skill in an installation.
 
 [Return to the README](README.md)
-
