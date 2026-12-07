@@ -20,6 +20,7 @@ Use one private Horizon Scanning page as the operational overview. Arrange it so
 
 - **Schedules first:** show what runs, which loop it serves, the scheduling runtime, cadence and dated evidence of execution.
 - **Three separate loop tables:** Open, Closed and Network each contain their modules and sources. A module groups related work; a source is a board, feed, service, list or other input used within it.
+- **Briefing and delivery:** show who combines the available returns, what the reader receives, where it is saved, the delivery channel and the ready-by time. Keep source and case owners responsible for follow-through.
 - **Related skills separately:** map reusable methods to the work they support. A skill can serve several modules or loops.
 - **Detailed records below or linked:** retain the source instructions, decisions, coverage checkpoints, research and historical snapshots with their existing owners.
 
@@ -77,6 +78,20 @@ Start from the latest meaningful exchange and follow through on shared interests
 | Module | Sources and working records | Owner and useful return |
 | --- | --- | --- |
 | [Relationship-led opportunities] | [Selected relationships and original exchanges] | [Owner; useful conversation, fulfilled promise or credible introduction, retained with its history] |
+
+### Briefing and delivery
+
+Name the owner who reconciles available loop returns and material team updates into the reader's briefing. This is the output across the loops, not a fourth opportunity loop. Use the existing briefing or review method; this section does not create another skill or schedule.
+
+| Component | Agreed operation |
+| --- | --- |
+| Inputs and judgement | [Dated loop reports, current case decisions and other selected team returns; reconcile duplicates, prior decisions and source coverage.] |
+| Reader's output | [Decisions needed, worthwhile findings, preparation, owners, deadlines and source links.] |
+| Timing | [Reader's ready-by time and timezone; earlier input cutoffs, start times and delivery margin.] |
+| Saved report and delivery | [Maintained output route, dated editions, recipient/channel and execution/delivery evidence.] |
+| Gaps and follow-through | [Publish visible partial or blocked coverage when inputs fail; return decisions to their existing cases, with a next owner and recovery route.] |
+
+A list of source modules does not mean they are all running. The schedule table owns the overview of current activation. Delivery acceptance does not establish that the reader saw the report or acted on it. Check the return path before claiming an automated reply or acknowledgement updates the underlying case.
 
 ### Related skills
 
