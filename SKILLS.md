@@ -4,6 +4,7 @@ This catalogue lists the reusable skills packaged at this OODA Harness revision.
 
 | Skill | Purpose | Coordination |
 | --- | --- | --- |
+| [Create Cron Job](skills/create-cron-job/SKILL.md) | Commission scheduled work, verify execution and delivery, and reconcile its operational record. | The commissioning owner selects the runtime and task method; the skill retains canonical scheduling guidance. |
 | [Deploy Harness](skills/deploy-harness/SKILL.md) | Install, refresh or recover the shared foundation and the recipient’s private connection in selected profiles or workspaces. | Head of Harness Engineering maintains the method. The current commission selects targets and accepted sources. |
 | [Freshness Check](skills/freshness-check/SKILL.md) | Get a chat or assignment current. Recover the focus, what changed, what is still open and where to pick up. | Each role checks the sources it relies on and keeps material changes with their owners. |
 | [Reminders](skills/reminders/SKILL.md) | Maintain dated or recurring follow-ups and review what is due or ready to close. | Roles use the configured private list. The user confirms closure of one-offs. |

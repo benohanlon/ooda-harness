@@ -93,6 +93,8 @@ Use the existing [skills catalogue](../SKILLS.md) and the private methods select
 
 ## Keep the overview connected to execution
 
+Use [Create Cron Job](../skills/create-cron-job/SKILL.md) to commission or revise scheduled work. Its [canonical materials](../skills/create-cron-job/references/canonical-materials.md) retain the source guidance; the private overview links the method and records commissioned jobs and observed execution. Task skills continue to own the underlying work.
+
 When changing the operation, start from the private overview, follow the module's method and checkpoint, inspect the actual job in its named runtime, and reconcile the page after any authorised change. Editing the page does not change schedules or installations.
 
 Commission focused workers for independently defined efforts under the relevant method. Share overlapping collection and retain one owner per next action. Worker slots do not establish browser sessions or authenticated access: verify the actual route, using one explicit browser operator where appropriate.
