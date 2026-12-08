@@ -320,7 +320,7 @@ The proposed access model gives the harness a dedicated email account and a defi
 | [Work-repo README convention](roles/ROLE-TEMPLATE.md#work-repository-readme) | The navigation table and routes to projects, stakeholders and current work. |
 | [Stakeholder map template](docs/stakeholder-map-template.md) | The overview of people, profile links and evidence sources for a role or project. |
 | [Stakeholder profile template](docs/stakeholder-profile-template.md) | How to build and revise a private profile from evidence. |
-| [Glossary](docs/glossary.md) | Alphabetical definitions of terms used when preparing and assembling material, with examples and related terms. |
+| [Glossary](docs/glossary.md) | Alphabetical definitions of harness terms, including OODA, enabling constraints and material assembly, with examples and related terms. |
 | [SKILLS.md](SKILLS.md) | A catalogue of reusable skills linking to their instructions. |
 | [LISTS.md](LISTS.md) | Routes into maintained collections, their purpose and when to retrieve them. |
 | Each skill’s [SKILL.md](skills/perception-check/SKILL.md) | The method or knowledge for that skill, with supporting references, scripts or templates where needed. |
