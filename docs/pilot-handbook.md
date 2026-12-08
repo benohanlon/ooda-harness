@@ -6,6 +6,12 @@ Use a Master chat to steer a role or project. Keep priorities, decisions and han
 
 Agree on the outcome, what good looks like and which decisions need your judgement. When you give feedback, have the Master carry it across the affected work and record the decisions the next worker will need. [Decision and action rights](operating-contract.md#decision-and-action-rights)
 
+## Narrow the job before you delegate
+
+A language model generates a response one token at a time from the context it has. A broad brief with gaps in the evidence gives it room to fill those gaps with plausible assumptions. Turn the broad aim into a question the worker can answer from specific sources, and say what a useful answer would show.
+
+When an assignment has several parts that can be judged on their own, give each worker one part and the material relevant to it. Keep dependent steps in order. For example, in a documentation review, one worker can trace how a new reader gets started while another traces how someone resumes a project. Have the Master reconcile the findings and check that the proposed changes still work together.
+
 ## Give a fresh worker a bounded job
 
 Once the next piece of work is clear, a fresh chat or subagent can take it from the latest checkpoint. This is especially useful when the Master has accumulated a long history or you want an independent review. Give the worker the current brief, relevant feedback, source links and access, what it may change, what it must preserve, and the evidence you expect back. Give one worker responsibility for each set of shared changes. When resuming an interrupted write, have that worker inspect the live state before retrying. [Bounded workers and prior-work retrieval](operating-contract.md#bounded-workers-and-prior-work-retrieval)
