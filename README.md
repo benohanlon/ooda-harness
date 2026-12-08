@@ -30,7 +30,7 @@ Each character gives you someone familiar to turn to. Behind the card is an oper
 
 This repository (`ooda-harness`) holds the **shared foundation**. It gives a role its purpose, working methods and responsibilities. Your **private harness** holds the sleeve that fits over that role. For Blake, the shared role covers business development. Your sleeve adds your commercial priorities, relationships and experience. You can share how Blake works and keep your client list to yourself. Each project's working home keeps its brief, decisions and next action.
 
-[Explore the Harness Map](HARNESS-MAP.md) · [How sleeves work](#sovereign-sleeves-and-shared-revisions)
+[Explore the Harness Map](HARNESS-MAP.md) · [Glossary](docs/glossary.md) · [How sleeves work](#sovereign-sleeves-and-shared-revisions)
 
 ## Build your agentic team with fleet management
 
@@ -320,6 +320,7 @@ The proposed access model gives the harness a dedicated email account and a defi
 | [Work-repo README convention](roles/ROLE-TEMPLATE.md#work-repository-readme) | The navigation table and routes to projects, stakeholders and current work. |
 | [Stakeholder map template](docs/stakeholder-map-template.md) | The overview of people, profile links and evidence sources for a role or project. |
 | [Stakeholder profile template](docs/stakeholder-profile-template.md) | How to build and revise a private profile from evidence. |
+| [Glossary](docs/glossary.md) | Alphabetical definitions of terms used when preparing and assembling material, with examples and related terms. |
 | [SKILLS.md](SKILLS.md) | A catalogue of reusable skills linking to their instructions. |
 | [LISTS.md](LISTS.md) | Routes into maintained collections, their purpose and when to retrieve them. |
 | Each skill’s [SKILL.md](skills/perception-check/SKILL.md) | The method or knowledge for that skill, with supporting references, scripts or templates where needed. |
