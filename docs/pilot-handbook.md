@@ -2,33 +2,16 @@
 
 ## Axioms
 
-- “Build a tool, not a rule.”
-- “Use the Master chats to manage work.”
-- “Assign to a fresh worker.”
-- “If you're having difficulty where it's not giving you a good result, especially with automation, you may find that breaking it up into more focused work works well.”
-- “I think recency and relevance are important with automation, especially in horizon scanning.”
+- **“Build a tool, not a rule.”** If the same mistake keeps coming back, give the agent a way to catch it. If schedule changes keep leaving duplicate jobs, build a check that compares the approved schedule with what’s live. Ryan Lopopolo describes the same move in OpenAI’s Codex harness: “When documentation falls short, we promote the rule into code.” [Harness engineering](https://openai.com/index/harness-engineering/#enforcing-architecture-and-taste)
+- **Stay at altitude in Master.** Keep the whole assignment in view. Use Master to set priorities, make decisions and send defined work to fresh workers. Bring their findings back to update your orientation and decide what to do next. [Boyd’s OODA loop](https://media.defense.gov/2018/May/22/2001920668/-1/-1/0/B_0151_Boyd_Discourse_Winning_Losing.pdf#page=391) · [Bounded workers and prior-work retrieval](operating-contract.md#bounded-workers-and-prior-work-retrieval)
+- **When an automation struggles, try splitting the work.** Run independent pieces in parallel. For an X horizon scan, give each worker one search or list and have them run concurrently. Bring the results together and remove duplicates. [Parallelisation in agent workflows](https://www.anthropic.com/research/building-effective-agents#workflow-parallelization)
+- **A useful signal is relevant, timely and novel.** In a horizon scan, ask whether the signal matters to the question you’re tracking, when the underlying change actually happened and what it adds to what you already know. [TREC Real-Time Summarisation](https://trecrts.github.io/TREC2016-RTS-guidelines.html)
 
-Use a Master chat to steer a role or project. Keep priorities, decisions and handoffs there so you can see where the work stands and decide what happens next.
+## Brief a fresh worker
 
-## Keep the decisions in Master
-
-Agree on the outcome, what good looks like and which decisions need your judgement. When you give feedback, have the Master carry it across the affected work and record the decisions the next worker will need. [Decision and action rights](operating-contract.md#decision-and-action-rights)
-
-## Recency and relevance in automation
-
-**A useful horizon scan tells you what changed and why it matters now.**
-
-If the automation keeps missing either, try separate steps for finding recent changes and judging their relevance.
-
-## Give a fresh worker a bounded job
-
-Once the next piece of work is clear, a fresh chat or subagent can take it from the latest checkpoint. This is especially useful when the Master has accumulated a long history or you want an independent review. Give the worker the current brief, relevant feedback, source links and access, what it may change, what it must preserve, and the evidence you expect back. Give one worker responsibility for each set of shared changes. When resuming an interrupted write, have that worker inspect the live state before retrying. [Bounded workers and prior-work retrieval](operating-contract.md#bounded-workers-and-prior-work-retrieval)
+Give the worker the current brief, latest checkpoint, relevant feedback, source links and access. Say what it may change, what it must preserve and what evidence to return. Give one worker responsibility for each set of shared changes. When resuming an interrupted write, have that worker inspect the live state before retrying. [Decision and action rights](operating-contract.md#decision-and-action-rights)
 
 > Assign this to a fresh worker. Give it the latest checkpoint, the relevant instructions and feedback, the sources it needs, and what it may change. Ask it to report back here with what it verified and any decision still open.
-
-## Build a tool when the same mistake keeps happening
-
-If you keep giving the same instruction, ask what would make the right action easier to take or the error easier to see. For example, if schedule changes keep leaving duplicate jobs, build a check that compares the approved schedule with the live jobs and reports missing or extra entries. The pilot still decides which changes to authorise.
 
 ## Make the work resumable
 
