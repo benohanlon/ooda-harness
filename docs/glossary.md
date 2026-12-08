@@ -32,7 +32,7 @@ For example, an origin-story passage can be supplied for reuse, with permission 
 
 A [template block](#template-block) is one kind of building block. Calling something a building block does not by itself require exact copying.
 
-See also: [assembly](#assembly), [bounds](#bounds), [canonical material](#canonical-material), [context](#context), [evidence](#evidence), [output asset](#output-asset), [proof point](#proof-point), [reference material](#reference-material), [template](#template), [template block](#template-block), [worked example](#worked-example).
+See also: [assembly](#assembly), [bounds](#bounds), [canonical material](#canonical-material), [context](#context), [evidence](#evidence), [messaging house](#messaging-house), [output asset](#output-asset), [proof point](#proof-point), [reference material](#reference-material), [template](#template), [template block](#template-block), [worked example](#worked-example).
 
 ## C
 
@@ -66,6 +66,16 @@ For example, an original project account can establish a person's actions and th
 
 See also: [building block](#building-block), [bounds](#bounds), [proof point](#proof-point).
 
+## M
+
+### Messaging house
+
+A structured account of the central proposition, supporting messages and proof points used to establish intended positioning. It guides which arguments and evidence to select for an audience. Identify any wording supplied for reuse and the permitted adaptations alongside the relevant parts.
+
+For example, an application messaging house connects a candidate's central proposition to supporting messages and relevant proof. It can guide selection of an origin-story passage without requiring that passage in every answer. Its individual parts can supply reusable wording, context or links to evidence.
+
+See also: [building block](#building-block), [context](#context), [evidence](#evidence), [proof point](#proof-point), [template](#template).
+
 ## O
 
 ### Output asset
@@ -84,7 +94,7 @@ A specific, supported fact or example selected to substantiate a claim in an out
 
 For example, hiring and leading a team of five supports a claim of team-building experience. It does not alone establish commercial budget ownership. Keep the supporting source and material bounds retrievable.
 
-See also: [building block](#building-block), [bounds](#bounds), [evidence](#evidence).
+See also: [building block](#building-block), [bounds](#bounds), [evidence](#evidence), [messaging house](#messaging-house).
 
 ## R
 
