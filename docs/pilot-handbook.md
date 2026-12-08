@@ -6,9 +6,11 @@ Use a Master chat to steer a role or project. Keep priorities, decisions and han
 
 Agree on the outcome, what good looks like and which decisions need your judgement. When you give feedback, have the Master carry it across the affected work and record the decisions the next worker will need. [Decision and action rights](operating-contract.md#decision-and-action-rights)
 
-## When an automation keeps missing what matters
+## Recency and relevance in automation
 
-If an automation keeps giving weak results, try breaking it into focused steps you can check independently. In horizon scanning, one step can find what changed since the last successful run. Another can check which changes matter to the question you’re tracking. For each signal, ask when the underlying change happened and why it matters now.
+**A useful horizon scan tells you what changed and why it matters now.**
+
+If the automation keeps missing either, try separate steps for finding recent changes and judging their relevance.
 
 ## Give a fresh worker a bounded job
 
