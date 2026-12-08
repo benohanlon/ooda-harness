@@ -2,11 +2,11 @@
 
 ## Axioms
 
-- “bujilda tool not  arule”
-- “use the master chats to manage work”
-- “assign to a fresh worker”
-- “if you're having difficulty where it's not giving you a good result, especially with automation, you may find that breaking it up into more focused work works well.”
-- “i tihnk recency and relevancy with automatiojn is improtant esp horizon scanning”
+- “Build a tool, not a rule.”
+- “Use the Master chats to manage work.”
+- “Assign to a fresh worker.”
+- “If you're having difficulty where it's not giving you a good result, especially with automation, you may find that breaking it up into more focused work works well.”
+- “I think recency and relevance are important with automation, especially in horizon scanning.”
 
 Use a Master chat to steer a role or project. Keep priorities, decisions and handoffs there so you can see where the work stands and decide what happens next.
 
