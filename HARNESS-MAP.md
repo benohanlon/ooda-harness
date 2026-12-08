@@ -10,6 +10,8 @@
 
 [Download the interactive map](assets/harness-map/explorer.html?raw=1) · [Follow the role route (GIF)](assets/harness-map/overview.gif). Open the downloaded HTML to browse the page index and explore the full Graphify network.
 
+**Visual snapshot:** the interactive explorer and illustrations reflect the November 2026 map; the explorer's shared-source links select revision `38b29abd`. They do not automatically track repository changes. Use the component overview and task routes below for current navigation.
+
 ## The double helix
 
 | Where | What it owns | How it connects |
@@ -35,6 +37,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
     - [Repository entry and assignment routing](AGENTS.md)
         - [Review procedure](docs/pull-request-review.md)
             - [Worked review and repair](examples/final-convergence-review.md)
+    - [Glossary of assembly and reusable-material terms](docs/glossary.md)
     - [Shared identity and judgement](SOUL.md)
     - [Roles, reciprocal attention and feedback](docs/ecology-of-mind.md)
     - [Authority, collaboration and continuity](docs/operating-contract.md)
@@ -65,11 +68,12 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
     - [Skill catalogue and assembly instructions](SKILLS.md)
         - [Forwarding address for skill assembly](docs/skill-assembly-template.md)
         - [Research practitioner evidence](skills/community-research/SKILL.md)
-        - [Assess an ecosystem’s narratives and operating reality](skills/prescient/SKILL.md)
             - [Bundled standalone reference](skills/community-research/references/communities.md)
+        - [Assess an ecosystem’s narratives and operating reality](skills/prescient/SKILL.md)
         - [Deploy, refresh or recover](skills/deploy-harness/SKILL.md)
         - [Check what is current for an assignment](skills/freshness-check/SKILL.md)
         - [Manage dated and recurring reminders](skills/reminders/SKILL.md)
+        - [Commission and verify scheduled work](skills/create-cron-job/SKILL.md)
         - [Review coherence and drift](skills/health-check/SKILL.md)
         - [Orient to current work and evidence](skills/perception-check/SKILL.md)
             - [Synthetic role walkthrough](examples/perception-check-role.md)
@@ -99,11 +103,13 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
 
 | If you’re trying to… | Start here |
 | --- | --- |
+| Look up a term used in assembly | [Glossary](docs/glossary.md): building blocks, template blocks, context and assembly. |
 | Work in this repository | [Repository instructions](AGENTS.md), then [shared judgement guidance](SOUL.md). |
 | Check what is current before resuming or acting | [Freshness Check](skills/freshness-check/SKILL.md) and the [shared checkpoint rule](docs/operating-contract.md#freshness-check). Follow the private map or project README to the records that own the current decision. |
 | Understand how roles work together | [Ecology of mind](docs/ecology-of-mind.md), then the [shared operating contract](docs/operating-contract.md). |
 | Assemble a private role or map its work | [Role catalogue](ROLES.md) → [role template](roles/ROLE-TEMPLATE.md) → the relevant [work-home](roles/ROLE-TEMPLATE.md#work-repository-readme), [stakeholder map](docs/stakeholder-map-template.md) or [profile](docs/stakeholder-profile-template.md) convention. |
 | Assemble the private career record | [Sovereign Profile template](docs/sovereign-profile-template.md) → [Career direction template](docs/career-template.md). |
+| Create or revise scheduled work | [Create Cron Job](skills/create-cron-job/SKILL.md), with the existing method for the task being scheduled. |
 | Set up, update or recover an installation | [Getting started](docs/getting-started.md). For setup from a chat, use the [copyable bootstrap prompt](docs/bootstrap.md#copy-into-chat). |
 | Find a method or look up a maintained source | [Skills](SKILLS.md) or [Lists](LISTS.md). For example, the [Writing and Editing skill](skills/writing-and-editing/SKILL.md) leads to the [editorial standard](skills/writing-and-editing/references/EDITORIAL-STANDARDS.md), which repository guidance also cites directly. |
 | Use or adapt the visual kit | [Brand kit](brand/README.md), then the [design guidelines](brand/GUIDELINES.md) and [editable sources](brand/templates/README.md). |

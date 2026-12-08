@@ -32,6 +32,8 @@ Writing and Editing applies the maintained [Writing and Editorial Standards](ski
 
 A skill gives an agent a reusable way to produce an outcome. Start with the decision or work someone needs, who benefits, and the evidence that would show a useful result. Use the current assignment and role contract to supply authority and accountability.
 
+Use the [glossary](docs/glossary.md) for building blocks, template blocks, context and assembly. Identify which supplied material is reusable content, which informs reasoning, and any permitted changes specified by its human author or owner. Keep those particulars with the actual material.
+
 ### Package the method
 
 ```text
