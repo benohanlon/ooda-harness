@@ -1,5 +1,13 @@
 # Pilot handbook
 
+## Axioms
+
+- “bujilda tool not  arule”
+- “use the master chats to manage work”
+- “assign to a fresh worker”
+- “if you're having difficulty where it's not giving you a good result, especially with automation, you may find that breaking it up into more focused work works well.”
+- “i tihnk recency and relevancy with automatiojn is improtant esp horizon scanning”
+
 Use a Master chat to steer a role or project. Keep priorities, decisions and handoffs there so you can see where the work stands and decide what happens next.
 
 ## Keep the decisions in Master
