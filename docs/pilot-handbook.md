@@ -6,9 +6,9 @@ Use a Master chat to steer a role or project. Keep priorities, decisions and han
 
 Agree on the outcome, what good looks like and which decisions need your judgement. When you give feedback, have the Master carry it across the affected work and record the decisions the next worker will need. [Decision and action rights](operating-contract.md#decision-and-action-rights)
 
-## Try smaller tasks when results are weak
+## When an automation keeps missing what matters
 
-If a task keeps producing vague or incomplete results, try breaking it into focused pieces you can check independently. Give each piece a clear question and the sources it needs. If an automated briefing keeps missing commitments, for example, try reviewing each source separately before combining the findings into one brief.
+If an automation keeps giving weak results, try breaking it into focused steps you can check independently. In horizon scanning, one step can find what changed since the last successful run. Another can check which changes matter to the question you’re tracking. For each signal, ask when the underlying change happened and why it matters now.
 
 ## Give a fresh worker a bounded job
 
