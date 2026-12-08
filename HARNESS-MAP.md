@@ -37,7 +37,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
     - [Repository entry and assignment routing](AGENTS.md)
         - [Review procedure](docs/pull-request-review.md)
             - [Worked review and repair](examples/final-convergence-review.md)
-    - [Glossary of assembly and reusable-material terms](docs/glossary.md)
+    - [Glossary of harness terms](docs/glossary.md)
     - [Shared identity and judgement](SOUL.md)
     - [Roles, reciprocal attention and feedback](docs/ecology-of-mind.md)
     - [Authority, collaboration and continuity](docs/operating-contract.md)
@@ -67,6 +67,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
             - [Reusable group settings template](docs/eval-group-template.md)
     - [Skill catalogue and assembly instructions](SKILLS.md)
         - [Forwarding address for skill assembly](docs/skill-assembly-template.md)
+        - [Worked assembly with supplied materials and bounds](examples/skill-materials-assembly.md)
         - [Research practitioner evidence](skills/community-research/SKILL.md)
             - [Bundled standalone reference](skills/community-research/references/communities.md)
         - [Assess an ecosystem’s narratives and operating reality](skills/prescient/SKILL.md)
@@ -103,7 +104,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
 
 | If you’re trying to… | Start here |
 | --- | --- |
-| Look up a term used in assembly | [Glossary](docs/glossary.md): building blocks, template blocks, context and assembly. |
+| Look up a harness term | [Glossary](docs/glossary.md): OODA, enabling constraints, building blocks, source authority and assembly. |
 | Work in this repository | [Repository instructions](AGENTS.md), then [shared judgement guidance](SOUL.md). |
 | Check what is current before resuming or acting | [Freshness Check](skills/freshness-check/SKILL.md) and the [shared checkpoint rule](docs/operating-contract.md#freshness-check). Follow the private map or project README to the records that own the current decision. |
 | Understand how roles work together | [Ecology of mind](docs/ecology-of-mind.md), then the [shared operating contract](docs/operating-contract.md). |

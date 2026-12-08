@@ -1,6 +1,6 @@
 # Glossary
 
-These definitions establish how the OODA Harness uses terms when preparing and assembling material. Individual materials specify their intended use and permitted changes.
+These definitions establish how the OODA Harness uses its terms. Individual materials specify their intended use and permitted changes.
 
 ## A
 
@@ -22,7 +22,7 @@ Specified limits on the use or transformation of material. State them beside the
 
 For example, a passage may permit shortening while requiring its causal sequence to remain intact. A proof point may support a testnet-participation claim without establishing paying customers. Bounds can concern wording, factual scope, audience, format or permitted actions.
 
-See also: [building block](#building-block), [proof point](#proof-point).
+See also: [building block](#building-block), [enabling constraints](#enabling-constraints), [proof point](#proof-point).
 
 ### Building block
 
@@ -58,6 +58,14 @@ See also: [building block](#building-block), [evidence](#evidence), [reference m
 
 ## E
 
+### Enabling constraints
+
+Boundaries and structures that make useful action possible while leaving room for judgement. They establish what is fixed, what can vary and which resources or actions are available.
+
+For example, supplied template wording and defined substitution fields let an agent assemble a message while preserving the author's intended account. Constraints can enable useful work without prescribing every decision.
+
+See also: [assembly](#assembly), [bounds](#bounds), [building block](#building-block).
+
 ### Evidence
 
 Source material that supports or challenges a claim. Preserve its attribution, scope and relevant uncertainty when using it.
@@ -77,6 +85,12 @@ For example, an application messaging house connects a candidate's central propo
 See also: [building block](#building-block), [context](#context), [evidence](#evidence), [proof point](#proof-point), [template](#template).
 
 ## O
+
+### OODA
+
+Observe, Orient, Decide, Act. John Boyd's account of adaptive interaction with a changing environment. In this harness, observation and orientation continue during action, and feedback can change the next move. It is not a compulsory four-step sequence for every task.
+
+The [ecology of mind](ecology-of-mind.md#loops-within-loops-across-overlapping-relationships) explains its application in the harness; [Loops](loops.md) describes connecting observations back to decisions.
 
 ### Output asset
 
