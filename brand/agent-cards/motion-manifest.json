@@ -1,0 +1,34 @@
+{
+  "dimensions": [
+    900,
+    556
+  ],
+  "master_dimensions": [
+    1100,
+    680
+  ],
+  "frames": 54,
+  "duration_ms": 21360,
+  "hold_ms": 3000,
+  "transition_ms": 560,
+  "order": [
+    "harry",
+    "blake",
+    "baldwin",
+    "bateson",
+    "odysseus",
+    "faceless-man"
+  ],
+  "first_frame": "Harry, with other role choices visible",
+  "source_pngs": {
+    "harry": "5a6db94bb1029fd4466f58abf158efd60a6d036a140349bb1c19603865268892",
+    "blake": "0634e298a077525619c09208d80570331be315a8c16dfa761052cc723987c7f3",
+    "baldwin": "4e58c24d8108420c4425107de4420f841de646137a797c13acbdf6ecccc4a984",
+    "bateson": "724dfd5754df36356fa3992f6792c31373ecceab095bd5478e498c5fdb0eadc7",
+    "odysseus": "bdf7e66f1509409bff543f2bfa82bc47cfc63ec52a74b172c7ef07e187bf25d4",
+    "faceless-man": "5bfa8c5b793e80e8f030c082756f46cc87ad579873d773436e78ff2c0f7b132d"
+  },
+  "file_bytes": 7016879,
+  "status": "Rendered and observed in native Substack mobile preview; see review for limits.",
+  "review": "Encoded frames and timing inspected; rendered holds reviewed; new hosted gallery observed in native Substack mobile preview on 9 December 2026. Email-client compatibility is not established."
+}

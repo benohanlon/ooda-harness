@@ -1,0 +1,42 @@
+{
+  "status": "Ben authorised applying this cold-read recommendation on 7 December 2026. This approves applying the palette, not any later render or a measured capability claim.",
+  "basis": "Accepted December v15 card masters, current cards.json functional copy and the linked Magic colour-philosophy sources. Earlier internal mapping and rating drafts are historical, not part of this kit.",
+  "convention": "Substantial two-tone visual frame adapted from Guildmage/Finks. Symbols indicate colour; no mana costs or hybrid-payment mechanics. Colour interpretation includes functional methods and reinforcing archetype flavour. Role authority remains unchanged.",
+  "assignments": {
+    "harry": {
+      "label": "Blue / Black",
+      "colours": "UB",
+      "rationale": "Quiet intelligence, anticipation, discretion and calculated advancement of the pilot's position."
+    },
+    "blake": {
+      "label": "Black / Red",
+      "colours": "BR",
+      "rationale": "Commercial ambition, persuasion, urgency and carrying an opportunity towards a decision. This distinguishes the commercial archetype from Harry's quieter anticipation and positioning."
+    },
+    "baldwin": {
+      "label": "White / Blue",
+      "colours": "WU",
+      "rationale": "Coordinate responsibilities and commitments through foresight and considered judgement."
+    },
+    "bateson": {
+      "label": "Green / Blue",
+      "colours": "GU",
+      "rationale": "Ecology, interdependence, inquiry and learning through patterns of relationship."
+    },
+    "odysseus": {
+      "label": "Blue",
+      "colours": "U",
+      "rationale": "Understand, adapt and build dependable capability. Construction alone does not require Red."
+    },
+    "faceless-man": {
+      "label": "White / Black",
+      "colours": "WB",
+      "rationale": "White: duty, structure, service and fulfilled commitments. Black: discretion, particular client interests and the darker character association. The colour is a card/archetype interpretation, not a new account-management permission."
+    }
+  },
+  "sources": [
+    "https://magic.wizards.com/en/news/making-magic/pie-fights-2016-11-14",
+    "https://magic.wizards.com/en/news/making-magic/what-do-you-know-part-ii-2007-12-10",
+    "https://magic.wizards.com/en/news/making-magic/the-history-of-hybrid-part-1"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "edition": "December 2026",
+  "card_master": "v15",
+  "guide": "BRAND-GUIDE.md",
+  "front_count": 6,
+  "cover": {
+    "file": "newsletter-cover.png",
+    "kind": "AI-assisted promotional adaptation of the existing approved cover and current card references; not a pixel-identical composite"
+  },
+  "motion": {
+    "file": "profile-packs.gif",
+    "source": "render-motion.py",
+    "purpose": "Recognise and choose roles; follow the linked collection for details"
+  },
+  "approval_basis": "Ben approved v15 fronts and requested this reusable kit, GIF rebuild and targeted newsletter cover refresh.",
+  "limits": "No physical print, unfamiliar-reader or cross-email-client validation."
+}

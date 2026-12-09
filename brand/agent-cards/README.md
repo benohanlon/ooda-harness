@@ -2,7 +2,7 @@
 
 December 2026 edition. Pick a functional profile for the work you want to do. Each card shows its role, two operating principles and what it gives and gets. The character makes the profile relatable; the linked role defines how it works. These are presentation fronts, not measured capability scores or installed agents.
 
-[Browse the packs](https://sovereignharness.io/#profile-packs) · [Six-front PDF](six-agent-cards.pdf) · [Editable fronts](editable-fronts.zip) · [Set up a role](../../docs/getting-started.md)
+[Card brand guide](BRAND-GUIDE.md) · [Complete brand kit](card-brand-kit-december.zip) · [Browse the packs](https://sovereignharness.io/#profile-packs) · [Six-front PDF](six-agent-cards.pdf) · [Editable fronts](editable-fronts.zip) · [Set up a role](../../docs/getting-started.md)
 
 ![Six role cards](six-agent-cards.png)
 
@@ -29,3 +29,11 @@ Credit Ben O’Hanlon and link to [OODA Harness](https://github.com/benohanlon/o
 - BATESON: Archetype: Gregory Bateson / ecology and patterns of connection   |   OODA diagram adapted from John Boyd
 - ODYSSEUS: Archetype: Odysseus / ship, Ithaca and hearth smoke   |   Adapted OODA woodcut; role line, not a quotation
 - FACELESS MAN: Archetype: The Faceless Men / Game of Thrones
+
+## Reuse the card system
+
+[BRAND-GUIDE.md](BRAND-GUIDE.md) consolidates the accepted role hierarchy, two principles, concrete GIVES/GETS, colour families, source identity, type and geometry. [tokens.json](tokens.json), [families.json](families.json), [colour-basis.json](colour-basis.json) and [layout contracts](layout-contracts) supply the implementation basis. These are design aids, not a new role or capability-rating system.
+
+The [newsletter cover](newsletter-cover.png) is a simplified promotional adaptation for small previews. Full fronts remain the readable role introductions. The [sliding gallery](../../assets/roles/profile-packs.gif) opens on Harry and gives each role a three-second hold with a short function label. [render-motion.py](render-motion.py) reproduces it from the PNG fronts with Python and the listed motion dependencies; it expects Georgia and Arial in Windows Fonts. Edit the live SVGs for card text/frame changes; the motion renderer does not rebuild the full fronts.
+
+The complete ZIP contains fronts, PDF, guide, palettes, layout contracts, cover, GIF, motion source and permission. It does not bundle proprietary fonts. Existing card credits above still apply. Colour and frame references are an adaptation; no affiliation with Wizards of the Coast, Hermes or Nous Research is implied.

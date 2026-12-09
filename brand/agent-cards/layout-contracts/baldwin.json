@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "purpose": "Meaningful text groups positioned within their actual parent spaces; exchanged labels retain first-line baselines through group translation.",
+  "elements": {
+    "header": {
+      "box": [
+        47,
+        47,
+        703,
+        122
+      ]
+    },
+    "header_text": {
+      "selector": "#role-title > text"
+    },
+    "name_face": {
+      "box": [
+        157,
+        490,
+        593,
+        535
+      ]
+    },
+    "character_name": {
+      "selector": "#integrated-nameplate > text",
+      "count": 1
+    },
+    "trait_visible_lane": {
+      "box": [
+        47,
+        541.5,
+        703,
+        570
+      ]
+    },
+    "character-trait": {
+      "selector": "#character-trait > text",
+      "count": 1
+    },
+    "first_half": {
+      "box": [
+        47,
+        578,
+        703,
+        731
+      ]
+    },
+    "second_half": {
+      "box": [
+        47,
+        731,
+        703,
+        883
+      ]
+    },
+    "principle-1": {
+      "selector": "#principle-1 > text"
+    },
+    "principle-2": {
+      "selector": "#principle-2 > text"
+    },
+    "principle_divider": {
+      "selector": "#core-principles > line:last-of-type",
+      "count": 1
+    },
+    "gives_region": {
+      "box": [
+        47,
+        899,
+        703,
+        968.0
+      ]
+    },
+    "gets_region": {
+      "box": [
+        47,
+        968.0,
+        703,
+        1011
+      ]
+    },
+    "gives-row": {
+      "selector": "#gives-row > text"
+    },
+    "gets-row": {
+      "selector": "#gets-row > text"
+    },
+    "exchange_divider": {
+      "selector": "#concrete-exchanges > line:last-of-type",
+      "count": 1
+    }
+  },
+  "relationships": [
+    {
+      "id": "principle-1-group-centre",
+      "type": "center",
+      "target": "principle-1",
+      "within": "first_half",
+      "axis": "y",
+      "tolerance": 1,
+      "repair": true
+    },
+    {
+      "id": "principle-2-group-centre",
+      "type": "center",
+      "target": "principle-2",
+      "within": "second_half",
+      "axis": "y",
+      "tolerance": 1,
+      "repair": true
+    },
+    {
+      "id": "character-trait-group-centre",
+      "type": "center",
+      "target": "character-trait",
+      "within": "trait_visible_lane",
+      "axis": "y",
+      "tolerance": 1,
+      "repair": true
+    },
+    {
+      "id": "gives-row-group-centre",
+      "type": "center",
+      "target": "gives-row",
+      "within": "gives_region",
+      "axis": "y",
+      "tolerance": 1,
+      "repair": true
+    },
+    {
+      "id": "gets-row-group-centre",
+      "type": "center",
+      "target": "gets-row",
+      "within": "gets_region",
+      "axis": "y",
+      "tolerance": 1,
+      "repair": true
+    },
+    {
+      "id": "principle-1-real-clearance",
+      "type": "contain",
+      "target": "principle-1",
+      "within": "first_half",
+      "padding": 16
+    },
+    {
+      "id": "principle-2-real-clearance",
+      "type": "contain",
+      "target": "principle-2",
+      "within": "second_half",
+      "padding": 16
+    },
+    {
+      "id": "character-trait-real-clearance",
+      "type": "contain",
+      "target": "character-trait",
+      "within": "trait_visible_lane",
+      "padding": 4
+    },
+    {
+      "id": "gives-row-real-clearance",
+      "type": "contain",
+      "target": "gives-row",
+      "within": "gives_region",
+      "padding": 8
+    },
+    {
+      "id": "gets-row-real-clearance",
+      "type": "contain",
+      "target": "gets-row",
+      "within": "gets_region",
+      "padding": 8
+    },
+    {
+      "id": "header-fit",
+      "type": "contain",
+      "target": "header_text",
+      "within": "header",
+      "padding": 2
+    },
+    {
+      "id": "name-fit",
+      "type": "contain",
+      "target": "character_name",
+      "within": "name_face",
+      "padding": 6
+    },
+    {
+      "id": "principle-divider-between-groups",
+      "type": "balance_gap",
+      "target": "principle_divider",
+      "before": "principle-1",
+      "after": "principle-2",
+      "axis": "y",
+      "tolerance": 2
+    },
+    {
+      "id": "exchange-divider-between-rows",
+      "type": "balance_gap",
+      "target": "exchange_divider",
+      "before": "gives-row",
+      "after": "gets-row",
+      "axis": "y",
+      "tolerance": 1
+    }
+  ],
+  "protected_regions": [
+    {
+      "id": "source-art-above-rebuilt-plaque",
+      "box": [
+        45,
+        135,
+        705,
+        480
+      ]
+    }
+  ]
+}
