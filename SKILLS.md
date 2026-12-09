@@ -8,6 +8,7 @@ This catalogue lists the reusable skills packaged at this OODA Harness revision.
 | [Deploy Harness](skills/deploy-harness/SKILL.md) | Install, refresh or recover the shared foundation and the recipient’s private connection in selected profiles or workspaces. | Head of Harness Engineering maintains the method. The current commission selects targets and accepted sources. |
 | [Freshness Check](skills/freshness-check/SKILL.md) | Get a chat or assignment current. Recover the focus, what changed, what is still open and where to pick up. | Each role checks the sources it relies on and keeps material changes with their owners. |
 | [Reminders](skills/reminders/SKILL.md) | Maintain dated or recurring follow-ups and review what is due or ready to close. | Roles use the configured private list. The user confirms closure of one-offs. |
+| [Briefing](skills/briefing/SKILL.md) | Prepare a role-owned briefing, retrieve past editions and follow report feedback through to its source or method owner. | Chief of Staff integrates the wider team using a private workflow; specialist roles can brief within their remit. |
 | [Perception Check](skills/perception-check/SKILL.md) | Refresh situational awareness over an agreed horizon. Report material observations, decisions and gaps. | Chief of Staff normally coordinates the wider picture. You can request a check directly. |
 | [Writing and Editing](skills/writing-and-editing/SKILL.md) | Draft, edit and review prose, including advisory replies, while preserving meaning, evidence, argument and voice. | The producing role remains accountable. |
 | [Sense of Taste](skills/sense-of-taste/SKILL.md) | Judge bounded work against its brief, original evidence, purpose and standards. Preserve successful work and identify material gaps. | Supports judgement within an enduring role’s pair or an explicitly assigned review. |
@@ -17,6 +18,8 @@ This catalogue lists the reusable skills packaged at this OODA Harness revision.
 | [Health Check](skills/health-check/SKILL.md) | Review harness coherence, drift, correction quality and consolidation after substantial exploration or change. | Engineering maintains the method. The current assignment and change owners supply authority. |
 
 Ask “Run a Freshness Check. What were we focused on and what’s still outstanding?” for a quick 360 around the current assignment. Ask “Run a Perception Check for the past 72 hours. What needs my attention?” for the broader picture.
+
+Ask “Run Briefing” to prepare the configured role briefing, “Check past briefings” to retrieve dated editions, or “Log this report feedback” to retain a review and its follow-through. [Briefing](skills/briefing/SKILL.md) uses the private workflow and Report History, with Perception Check for situational review.
 
 For a schedule-only review, ask “Check the schedule”. The bounded [Schedule Check method](skills/perception-check/SKILL.md#schedule-check) is part of Perception Check.
 

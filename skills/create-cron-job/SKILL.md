@@ -43,4 +43,6 @@ Keep the job proposed, paused, testing, blocked or active as observed. Report co
 
 Update an existing operational record where one governs the work. Record the job ID/link, owner, runtime, scope/method, timing, state and relevant evidence or gap. For horizon scanning, use its schedule and Related Skills tables. Link this skill's canonical materials rather than duplicating the source list. Do not create a new dashboard or log merely for an ordinary reminder.
 
+For commissioned briefings, use [Briefing](../briefing/SKILL.md) with the private workflow. Verify the producer can save an edition and update its private Report History route, and that the receiving role can read it. Carry applicable human feedback into the next relevant run without changing source baselines or notification permissions implicitly.
+
 The scheduler owns executable definitions and history. The overview records commissioned work and observed operation. This skill owns the reusable commissioning method and its research references. Keep temporary trials and retired inventories in their existing checkpoints. A page edit does not deploy a skill or modify a schedule.
