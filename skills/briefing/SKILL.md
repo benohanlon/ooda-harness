@@ -1,6 +1,6 @@
 ---
 name: briefing
-description: Prepare a role-owned briefing, retrieve past editions, or record and follow through on report feedback. Use the private workflow for sources, modules and delivery.
+description: Prepare a role-owned briefing, open the report log, retrieve past editions, or record and follow through on report feedback. Use the private workflow for sources, modules and delivery.
 ---
 
 # Briefing
@@ -9,10 +9,11 @@ Turn current assessed evidence, outstanding commitments and human feedback into 
 
 ## Select the work
 
-Recover the requested role, audience, focus, horizon and private workflow from the assignment and connected harness. Use its selected role basis, source owners, module settings, output home and Report History route. Do not assume access to the creator's private setup. If a route is missing, continue with available evidence and identify the material gap.
+Recover the requested role, audience, focus, horizon and private workflow from the assignment and connected harness. Use its selected role basis, source owners, module settings, output home and Report Log route. Do not assume access to the creator's private setup. If a route is missing, continue with available evidence and identify the material gap.
 
 - **Prepare a briefing.** Read the previous relevant edition, subsequent decisions, unresolved commitments and applicable human feedback. Use [Perception Check](../perception-check/SKILL.md) to establish situational awareness when fresh reconciliation is needed. Reuse suitable source reports rather than repeat successful collection.
-- **Check past briefings.** Follow the private Report History index to the requested streams and full dated editions. Read their cutoff, coverage, later corrections and linked reviews before comparing conclusions. State the period actually recovered and gaps. Retrieval alone does not commission a fresh briefing or send one.
+- **Pull or open the report log.** Resolve the canonical private Report Log and open or return its index. This is a simple lookup; do not start fresh collection, a Schedule Check, briefing preparation or delivery unless separately requested.
+- **Check past briefings.** Follow the private Report Log index to the requested streams and full dated editions. Read their cutoff, coverage, later corrections and linked reviews before comparing conclusions. State the period actually recovered and gaps. Retrieval alone does not commission a fresh briefing or send one.
 - **Review or log feedback.** Identify the edition, source, query or result being reviewed. Use the [report feedback convention](../../docs/operating-contract.md#report-feedback) to preserve the human's observation, evidence and intended change with its existing owner. A review can be recorded before a remedy is chosen.
 
 ## Reconcile scheduled work
@@ -35,7 +36,7 @@ Lead with the recommendation and its decisive evidence or trade-off. Use the con
 
 ## Save, deliver and learn
 
-Follow [Report History](../../docs/operating-contract.md#report-history): save the full edition with its cutoff, coverage, runtime/run identity and source links, then update the private index and latest route. Keep original report bodies intact; append or link dated corrections and review notes. A useful PARTIAL or BLOCKED result still deserves a retrievable edition.
+Follow [Report Log](../../docs/operating-contract.md#report-log): save the full edition with its cutoff, coverage, runtime/run identity and source links, then update the private index and latest route. Keep original report bodies intact; append or link dated corrections and review notes. A useful PARTIAL or BLOCKED result still deserves a retrievable edition.
 
 Use only the commissioned delivery route. Saving a report, publishing it for another reader, transport acceptance and human acknowledgement are separate observations. Check uncertain effects before retrying. If publication fails, retain the saved edition and exact continuation; do not claim another agent can retrieve it.
 

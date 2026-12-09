@@ -19,7 +19,7 @@ This catalogue lists the reusable skills packaged at this OODA Harness revision.
 
 Ask “Run a Freshness Check. What were we focused on and what’s still outstanding?” for a quick 360 around the current assignment. Ask “Run a Perception Check for the past 72 hours. What needs my attention?” for the broader picture.
 
-Ask “Run Briefing” to prepare the configured role briefing, “Check past briefings” to retrieve dated editions, or “Log this report feedback” to retain a review and its follow-through. [Briefing](skills/briefing/SKILL.md) uses the private workflow and Report History, with Perception Check for situational review.
+Ask “Run Briefing” to prepare the configured role briefing, “Pull the report log” to open the index, “Check past briefings” to retrieve dated editions, or “Log this report feedback” to retain a review and its follow-through. [Briefing](skills/briefing/SKILL.md) uses the private workflow and Report Log, with Perception Check for situational review.
 
 For a schedule-only review, ask “Check the schedule”. The bounded [Schedule Check method](skills/perception-check/SKILL.md#schedule-check) is part of Perception Check.
 
