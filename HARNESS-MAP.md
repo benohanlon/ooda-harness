@@ -41,7 +41,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
     - [Shared identity and judgement](SOUL.md)
     - [Roles, reciprocal attention and feedback](docs/ecology-of-mind.md)
     - [Authority, collaboration and continuity](docs/operating-contract.md)
-        - [Report retention and chronological retrieval](docs/operating-contract.md#report-history)
+        - [Report retention, retrieval and human feedback](docs/operating-contract.md#report-log)
         - [Choose and conduct a role evaluation](docs/evaluating-role-groups.md)
     - [Shared roles and their boundaries](ROLES.md)
         - [Assemble a role and its private application](roles/ROLE-TEMPLATE.md)
@@ -77,6 +77,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
         - [Manage dated and recurring reminders](skills/reminders/SKILL.md)
         - [Commission and verify scheduled work](skills/create-cron-job/SKILL.md)
         - [Review coherence and drift](skills/health-check/SKILL.md)
+        - [Prepare briefings, retrieve editions and follow report feedback](skills/briefing/SKILL.md)
         - [Orient to current work and evidence](skills/perception-check/SKILL.md)
             - [Synthetic role walkthrough](examples/perception-check-role.md)
         - [Review bounded work against its brief](skills/sense-of-taste/SKILL.md)
@@ -111,7 +112,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
 | Understand how roles work together | [Ecology of mind](docs/ecology-of-mind.md), then the [shared operating contract](docs/operating-contract.md). |
 | Assemble a private role or map its work | [Role catalogue](ROLES.md) → [role template](roles/ROLE-TEMPLATE.md) → the relevant [work-home](roles/ROLE-TEMPLATE.md#work-repository-readme), [stakeholder map](docs/stakeholder-map-template.md) or [profile](docs/stakeholder-profile-template.md) convention. |
 | Assemble the private career record | [Sovereign Profile template](docs/sovereign-profile-template.md) → [Career direction template](docs/career-template.md). |
-| Find past reports and compare insights over time | The private harness's Report History index, following the [shared retention and retrieval convention](docs/operating-contract.md#report-history). Producing roles retain their full editions and original evidence. |
+| Find past reports and compare insights over time | The private harness's Report Log index, following the [shared retention and retrieval convention](docs/operating-contract.md#report-log). Producing roles retain their full editions and original evidence. |
 | Create or revise scheduled work | [Create Cron Job](skills/create-cron-job/SKILL.md), with the existing method for the task being scheduled. |
 | Set up, update or recover an installation | [Getting started](docs/getting-started.md). For setup from a chat, use the [copyable bootstrap prompt](docs/bootstrap.md#copy-into-chat). |
 | Find a method or look up a maintained source | [Skills](SKILLS.md) or [Lists](LISTS.md). For example, the [Writing and Editing skill](skills/writing-and-editing/SKILL.md) leads to the [editorial standard](skills/writing-and-editing/references/EDITORIAL-STANDARDS.md), which repository guidance also cites directly. |

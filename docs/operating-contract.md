@@ -175,13 +175,25 @@ Scheduled assignments retain their contract, permissions and result destination.
 
 Creating this definition does not create a schedule, grant connector access, install skills or start agents. Record publication, installation, actual loading, execution and observed usefulness separately.
 
-### Report history
+<a id="report-history"></a>
 
-For recurring briefings and reports, the private harness maintains one Report History index across producing roles and work homes. Each entry identifies the report date, owner, stream, status and a link to the full saved edition. Readers can browse chronologically and find each stream's latest report. Keep detailed source evidence with its existing owner.
+### Report log
+
+For recurring briefings and reports, the private harness maintains one Report Log index across producing roles and work homes. Each entry identifies the report date, owner, stream, status and a link to the full saved edition. Readers can browse chronologically and find each stream's latest report. Keep detailed source evidence with its existing owner.
 
 Save the final edition before updating its index entry and latest pointer. Preserve evidence cutoff, original source links, runtime and execution identity, including PARTIAL or BLOCKED editions. Distinguish a scheduled job, its execution and the resulting report. Deduplicate retries by edition identity and keep older backfills from replacing a newer latest edition. An index can link directly to an existing immutable revision or owned archive.
 
 Keep publication and notification delivery separately verifiable. Inspect an uncertain save or send before retrying. Record missing editions and inaccessible sources as gaps. When commissioning the retrieval route, have the intended authorised reader recover a current and an older full report, with their dates and coverage.
+
+#### Report feedback
+
+Report Log is also the entry point for reviewing reports and improving their sources and methods. Keep feedback linked to the exact edition, source run, result or query version it concerns. Preserve the human's words and date, what they checked, relevant evidence, the intended improvement and any unresolved interpretation. A missing expected finding can be feedback even when it never appeared in a report.
+
+Use an existing source, query, case or engineering issue for detailed review when it already owns the work, and link it from the index. A brief observation can begin in the index's review section. Give actionable feedback one owner and a next observation or return condition. Keep the report body as issued; date and link subsequent corrections separately.
+
+Distinguish an observation, proposed change, accepted guidance, applied change and observed effect. Retain consequential disagreement or a decision to keep the baseline. The producing role reads applicable feedback before its next relevant run; the briefing owner accounts for its impact on current advice and coverage. Link standing guidance to its maintained private workflow or source method, and keep delivery decisions with their existing case owners. The index provides retrieval and review, not a competing task queue, query register or memory store.
+
+Use [Briefing](../skills/briefing/SKILL.md) for report preparation, historical retrieval and feedback follow-through. The private application supplies sources, modules, reviewers and output routes.
 
 ## Runtime acceptance
 

@@ -63,6 +63,8 @@ On first use, include a concise roll call of the relevant connections and capabi
 
 Before returning, check each material claim against the examined evidence, reconcile later decisions and expose unfinished scope. Repair reporting errors without rerunning successful collection. A useful result with partial coverage must not claim complete harness visibility.
 
+For a maintained role briefing, historical editions or report feedback, use [Briefing](../briefing/SKILL.md) and the connected private workflow. Perception Check owns the situational review; Briefing owns report assembly, retrieval and review continuity.
+
 ## Authority and handoffs
 
 Use authority already given for the assignment. Source access alone does not authorise outreach, account connections, schedule changes, paid collection or other external actions. Report a technical fault and its effect on coverage; route diagnosis or repair to the relevant owner. Use [Health Check](../health-check/SKILL.md) when the question concerns the harness's coherence or working methods.
