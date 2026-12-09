@@ -1,4 +1,4 @@
-![Harry Da Souza, the Client-Side Search Consultant archetype in OODA Profile Pack 003.](../assets/roles/head-of-talent-harry.png)
+![HARRY — RECRUITER. UNDERSTAND THE PROBLEMS THEY WANT TO SOLVE. CONNECT YOUR WORK TO THEIR DESIRED OUTCOMES.](../brand/agent-cards/harry-front.png)
 
 # Client-Side Search Consultant
 

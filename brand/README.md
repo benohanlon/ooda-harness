@@ -25,7 +25,13 @@ The full title, five-line pupil statement, strategic labels and cognitive footer
 
 Kit 2.2 adds the Faceless Man card and its editable source. The [kit 2.1 archive](downloads/sovereign-ooda-brand-kit-v2.1.zip?raw=true) introduced the destination URL. The [kit 2.0 archive](downloads/sovereign-ooda-brand-kit-v2.0.zip?raw=true) retains the preceding treatment. The 22 October cover and kit remain in Git history and the retained [v1.3 download](downloads/sovereign-ooda-brand-kit-v1.3.zip?raw=true). The earlier clean-eye source and prompt have an explicit [history home](history/v1.3/README.md). They are historical, not the current palette. A source or branding update does not refresh any installed harness or GitHub repository-setting social preview.
 
-## Character cards
+## Current portrait trading cards
+
+The [December agent-card edition](agent-cards/README.md) provides six reviewed portrait fronts, role links, a PDF and editable SVG downloads. These are the current profile-pack presentations. Kit 2.2 and the landscape renderer below remain available as earlier artwork.
+
+![Current six-card collection](agent-cards/six-agent-cards.png)
+
+## Earlier landscape character cards
 
 ![The coordinated character-card collection](previews/profile-cards.png)
 

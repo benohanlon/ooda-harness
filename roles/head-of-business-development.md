@@ -1,4 +1,4 @@
-![Blake in Glengarry Glen Ross, the selected cover for Head of Business Development. Original photo credit and film attribution are retained in the image.](../assets/roles/head-of-business-development-blake.png)
+![BLAKE — BUSINESS DEVELOPMENT. WINNERS PUT UP THE NUMBERS. RELATIONAL CAPITAL.](../brand/agent-cards/blake-front.png)
 
 # Head of Business Development
 

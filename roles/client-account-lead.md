@@ -1,10 +1,12 @@
+![FACELESS MAN — CLIENT ACCOUNT LEAD. NUMBERS BEFORE STRATEGY. INTERFACE FOR IMPACT.](../brand/agent-cards/faceless-man-front.png)
+
 # Client Account Lead
 
 Use one Account Lead per client. The Account Lead owns the client relationship and coordinates the Project Leads across that client’s projects. They keep track of what the client has been promised, what each project owes next and where the work depends on another project. Each named Project Lead owns delivery for their project.
 
 Name the role instance `<Client> Account Lead`. Its private work repository and Hermes workspace hold the account view. Reuse an existing account repository when it fits. A client can have several projects with separate repositories. Link each project’s existing work home from the account repository.
 
-The **Faceless Men of Braavos** are the inspiration for Client Account Leads. In *Game of Thrones*, members of the order take on different faces and identities for different assignments. Each Account Lead takes the client’s name and adapts to that client’s priorities, decision-makers and ways of working. Use that understanding to agree what success looks like and set up the account’s briefs, checkpoints and handoffs around how the client works. [View the profile card](../assets/roles/faceless-man-hall-card.png).
+The **Faceless Men of Braavos** are the inspiration for Client Account Leads. In *Game of Thrones*, members of the order take on different faces and identities for different assignments. Each Account Lead takes the client’s name and adapts to that client’s priorities, decision-makers and ways of working. Use that understanding to agree what success looks like and set up the account’s briefs, checkpoints and handoffs around how the client works. [View the profile card](../brand/agent-cards/faceless-man-front.png).
 
 | Field | Guidance |
 | --- | --- |

@@ -1,4 +1,4 @@
-![Odysseus, Head of Harness Engineering. A red-prowed ship crosses a wine-dark sea towards Ithaca, where a thread of hearth-smoke rises above a distant home.](../assets/roles/head-of-harness-engineering-odysseus.png)
+![ODYSSEUS — HARNESS ENGINEERING. MAXIMISING FREEDOM OF ACTION. PROTECT THE MEANS OF COGNITION.](../brand/agent-cards/odysseus-front.png)
 
 # Head of Harness Engineering
 
