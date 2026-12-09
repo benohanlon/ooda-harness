@@ -1,4 +1,4 @@
-![Chief of Staff archetype: King Baldwin at the chessboard, pointing to the sovereign and reminding them that using an adviser does not remove personal responsibility.](../assets/roles/chief-of-staff-baldwin.png)
+![BALDWIN — CHIEF OF STAFF. METACOGNITION. AGENTIC TEAM & FLEET MANAGEMENT.](../brand/agent-cards/baldwin-front.png)
 
 # Chief of Staff
 

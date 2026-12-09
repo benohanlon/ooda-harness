@@ -1,0 +1,145 @@
+{
+  "edition": "2026-12-v15",
+  "date": "2026-12-09",
+  "scope": "Presentation fronts for existing functional role definitions; no performance ratings or runtime installation.",
+  "cards": [
+    {
+      "id": "harry",
+      "name": "HARRY",
+      "role": "RECRUITER",
+      "specialism": "CLIENT-LED",
+      "abilities": [
+        {
+          "name": "UNDERSTAND THE PROBLEMS THEY WANT TO SOLVE",
+          "description": "Understand the organisation, the people making the decision and what they are trying to accomplish."
+        },
+        {
+          "name": "CONNECT YOUR WORK TO THEIR DESIRED OUTCOMES",
+          "description": "Draw from your body of work to show how you could contribute, with evidence that makes the value credible."
+        }
+      ],
+      "gives": "Tailored applications, cover letters and résumés.",
+      "gets": "Alerts, triggers, emails and social intelligence.",
+      "guide_url": "https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md#try-harry-on-one-company",
+      "png": "harry-front.png",
+      "svg": "harry-front.svg",
+      "role_source": "../../roles/client-side-search-consultant.md",
+      "sha256": "5a6db94bb1029fd4466f58abf158efd60a6d036a140349bb1c19603865268892"
+    },
+    {
+      "id": "baldwin",
+      "name": "BALDWIN",
+      "role": "CHIEF OF STAFF",
+      "specialism": "OODA LOOPS",
+      "abilities": [
+        {
+          "name": "METACOGNITION",
+          "description": "Examine how the team thinks, decides and learns. Challenge assumptions, connect insights across roles and improve the approach."
+        },
+        {
+          "name": "AGENTIC TEAM & FLEET MANAGEMENT",
+          "description": "Coordinate agents across projects. Keep ownership, progress, dependencies and blockers aligned with your intended outcomes."
+        }
+      ],
+      "gives": "Briefings, project management and team operations.",
+      "gets": "Priorities, updates, issues, tasks and results.",
+      "guide_url": "https://github.com/benohanlon/ooda-harness/blob/main/roles/chief-of-staff.md",
+      "png": "baldwin-front.png",
+      "svg": "baldwin-front.svg",
+      "role_source": "../../roles/chief-of-staff.md",
+      "sha256": "4e58c24d8108420c4425107de4420f841de646137a797c13acbdf6ecccc4a984"
+    },
+    {
+      "id": "bateson",
+      "name": "BATESON",
+      "role": "RESEARCH LEAD",
+      "specialism": "ECOLOGY OF MIND",
+      "abilities": [
+        {
+          "name": "THEORY OF MIND & WORLD MODELLING",
+          "description": "Investigate how people make sense of the world, and how perspectives, relationships and circumstances shape their decisions."
+        },
+        {
+          "name": "OPERATING ACROSS DECISION CYCLES",
+          "description": "Use that understanding to inform when and how to act. Observe responses, test your interpretation and revise the approach."
+        }
+      ],
+      "gives": "Research briefs, evidence reviews and recommendations.",
+      "gets": "Questions, sources, prior findings and feedback.",
+      "guide_url": "https://github.com/benohanlon/ooda-harness/blob/main/roles/research-lead.md",
+      "png": "bateson-front.png",
+      "svg": "bateson-front.svg",
+      "role_source": "../../roles/research-lead.md",
+      "sha256": "724dfd5754df36356fa3992f6792c31373ecceab095bd5478e498c5fdb0eadc7"
+    },
+    {
+      "id": "blake",
+      "name": "BLAKE",
+      "role": "BUSINESS DEVELOPMENT",
+      "specialism": "ALWAYS BE CLOSING",
+      "abilities": [
+        {
+          "name": "WINNERS PUT UP THE NUMBERS",
+          "description": "Turn your contribution into worthwhile business. Shape offers around desired outcomes and help you pitch, negotiate and close."
+        },
+        {
+          "name": "RELATIONAL CAPITAL",
+          "description": "Earn trust by being useful. Develop reciprocal relationships, introductions and a reputation for following through."
+        }
+      ],
+      "gives": "Offers, outreach, pitches and proposals.",
+      "gets": "Leads, triggers, emails and relationship intelligence.",
+      "guide_url": "https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md",
+      "png": "blake-front.png",
+      "svg": "blake-front.svg",
+      "role_source": "../../roles/head-of-business-development.md",
+      "sha256": "0634e298a077525619c09208d80570331be315a8c16dfa761052cc723987c7f3"
+    },
+    {
+      "id": "odysseus",
+      "name": "ODYSSEUS",
+      "role": "HARNESS ENGINEERING",
+      "specialism": "EXTENDED CAPABILITIES",
+      "abilities": [
+        {
+          "name": "MAXIMISING FREEDOM OF ACTION",
+          "description": "Keep your options open. Reduce technical friction, preserve the ability to change course and keep the harness dependable."
+        },
+        {
+          "name": "PROTECT THE MEANS OF COGNITION",
+          "description": "Keep tools, methods and memory under your control. Preserve private context, portability and recovery as the harness changes."
+        }
+      ],
+      "gives": "Tools, integrations, automations and repairs.",
+      "gets": "Feature requests, issues, logs and release notes.",
+      "guide_url": "https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-harness-engineering.md",
+      "png": "odysseus-front.png",
+      "svg": "odysseus-front.svg",
+      "role_source": "../../roles/head-of-harness-engineering.md",
+      "sha256": "bdf7e66f1509409bff543f2bfa82bc47cfc63ec52a74b172c7ef07e187bf25d4"
+    },
+    {
+      "id": "faceless-man",
+      "name": "FACELESS MAN",
+      "role": "CLIENT ACCOUNT LEAD",
+      "specialism": "ONE INSTANCE PER CLIENT",
+      "abilities": [
+        {
+          "name": "NUMBERS BEFORE STRATEGY",
+          "description": "Understand the problems the client wants to solve and their desired outcomes. Agree how success will be recognised."
+        },
+        {
+          "name": "INTERFACE FOR IMPACT",
+          "description": "Carry client context across your team. Coordinate commitments and check that the work delivers outcomes the client values."
+        }
+      ],
+      "gives": "Client updates, briefs and project coordination.",
+      "gets": "Client requests, feedback and project updates.",
+      "guide_url": "https://github.com/benohanlon/ooda-harness/blob/main/roles/client-account-lead.md",
+      "png": "faceless-man-front.png",
+      "svg": "faceless-man-front.svg",
+      "role_source": "../../roles/client-account-lead.md",
+      "sha256": "5bfa8c5b793e80e8f030c082756f46cc87ad579873d773436e78ff2c0f7b132d"
+    }
+  ]
+}

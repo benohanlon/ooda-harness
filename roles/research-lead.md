@@ -1,4 +1,4 @@
-![Bateson, Research Lead. A white OODA diagram shows implicit guidance and feedback over a teal woodland ecology.](../assets/roles/research-lead-bateson.png)
+![BATESON — RESEARCH LEAD. THEORY OF MIND & WORLD MODELLING. OPERATING ACROSS DECISION CYCLES.](../brand/agent-cards/bateson-front.png)
 
 # Research Lead
 
