@@ -15,6 +15,14 @@ Recover the requested role, audience, focus, horizon and private workflow from t
 - **Check past briefings.** Follow the private Report History index to the requested streams and full dated editions. Read their cutoff, coverage, later corrections and linked reviews before comparing conclusions. State the period actually recovered and gaps. Retrieval alone does not commission a fresh briefing or send one.
 - **Review or log feedback.** Identify the edition, source, query or result being reviewed. Use the [report feedback convention](../../docs/operating-contract.md#report-feedback) to preserve the human's observation, evidence and intended change with its existing owner. A review can be recorded before a remedy is chosen.
 
+## Reconcile scheduled work
+
+Treat relevant scheduled jobs as parts of the briefing workflow. Before preparing or commissioning a briefing, reconcile its private schedule register with accessible native definitions and recent runs. Use Perception Check's [Schedule Check](../perception-check/SKILL.md#schedule-check) for that bounded review. Identify what each relevant job contributes, its accountable owner, output location, cadence/cutoff, receiving stage and delivery behaviour. Include work outside discovery when it affects the briefing's scope. If native controls are unavailable, state the register/report basis and unverified configuration.
+
+Reuse suitable collector, evaluation, reminder and role reports, preserving their dates and incomplete scope. An upstream job need not run at the briefing's cadence; check expected returns and late or missing inputs rather than treating a non-run day as failure. Check that the receiver can read the output. Avoid parallel collection or duplicate notifications where an existing job already supplies them.
+
+When jobs overlap or leave an orphaned output, decide whether to retain, adapt, consolidate or replace them against the whole workflow. Preserve useful coverage, state, history, handoffs and the commissioned delivery contract. Within existing change authority, use Create Cron Job to commission a warranted replacement and verify its handoff before retiring the superseded job; otherwise return the concrete proposed change to its owner. Preserve paused states and the human's latest model/provider/effort choices. A briefing request alone does not authorise scheduler changes.
+
 ## Assemble and challenge
 
 Use the private workflow's modules and inclusion criteria. Assess what changed, what remains outstanding, why it matters and who moves next. Include important undated promises and work waiting on others. Carry earlier unresolved items forward by their return conditions, without presenting old evidence as newly discovered.
