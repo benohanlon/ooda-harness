@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ask Maester"
+  short_description: "Curate the library and find what is worth reading"
+  default_prompt: "Use $ask-maester to inspect these materials, find relevant resources we already hold, identify worthwhile canonical additions, and curate our Grand Library."

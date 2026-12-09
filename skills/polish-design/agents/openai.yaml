@@ -1,0 +1,4 @@
+interface:
+  display_name: "Polish Design"
+  short_description: "Critique and polish visual work against its purpose"
+  default_prompt: "Use $polish-design to inspect this work, reconcile independent design critiques where useful, and carry authorised improvements through to a verified visual result."

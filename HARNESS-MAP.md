@@ -69,6 +69,12 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
     - [Skill catalogue and assembly instructions](SKILLS.md)
         - [Forwarding address for skill assembly](docs/skill-assembly-template.md)
         - [Worked assembly with supplied materials and bounds](examples/skill-materials-assembly.md)
+        - [Curate holdings and find useful reading](skills/ask-maester/SKILL.md)
+            - [Library curation and evidence coverage](skills/ask-maester/references/library-curation.md)
+            - [Find material and recommend acquisitions](skills/ask-maester/references/find-material.md)
+        - [Critique and polish visual work](skills/polish-design/SKILL.md)
+            - [Choose comparators and calibrate judgement](skills/polish-design/references/calibration-and-taste.md)
+            - [Review and proof at the destination](skills/polish-design/references/review-and-proof.md)
         - [Research practitioner evidence](skills/community-research/SKILL.md)
             - [Bundled standalone reference](skills/community-research/references/communities.md)
         - [Assess an ecosystem’s narratives and operating reality](skills/prescient/SKILL.md)
@@ -90,6 +96,8 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
         - [Canonical practitioner directory](lists/community-hubs.md)
         - [Runtime and engineering references](lists/harness-engineering-resources.md)
         - [Research sources and reading notes](lists/research-resources.md)
+        - [Design sources and specialist routes](skills/polish-design/references/design-references.md)
+        - [Reading-material discovery routes](skills/ask-maester/references/resource-routes.md)
         - [Cross-role bibliography](lists/role-resources.md)
         - [Film production references](lists/short-film-resources.md)
             - [A reusable first-cut method](docs/short-film-workflow.md)
@@ -116,6 +124,8 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
 | Create or revise scheduled work | [Create Cron Job](skills/create-cron-job/SKILL.md), with the existing method for the task being scheduled. |
 | Set up, update or recover an installation | [Getting started](docs/getting-started.md). For setup from a chat, use the [copyable bootstrap prompt](docs/bootstrap.md#copy-into-chat). |
 | Find a method or look up a maintained source | [Skills](SKILLS.md) or [Lists](LISTS.md). For example, the [Writing and Editing skill](skills/writing-and-editing/SKILL.md) leads to the [editorial standard](skills/writing-and-editing/references/EDITORIAL-STANDARDS.md), which repository guidance also cites directly. |
+| Curate the private library or choose useful reading | [Ask Maester](skills/ask-maester/SKILL.md), the configured private library home and [maintained resource routes](LISTS.md). Keep original files and source notes with their existing owners. |
+| Review or refine a visual artifact | [Polish Design](skills/polish-design/SKILL.md), the actual artwork, accepted brief and relevant approved examples. |
 | Use or adapt the visual kit | [Brand kit](brand/README.md), then the [design guidelines](brand/GUIDELINES.md) and [editable sources](brand/templates/README.md). |
 
 ## Keep the map useful
