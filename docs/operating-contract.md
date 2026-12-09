@@ -175,6 +175,14 @@ Scheduled assignments retain their contract, permissions and result destination.
 
 Creating this definition does not create a schedule, grant connector access, install skills or start agents. Record publication, installation, actual loading, execution and observed usefulness separately.
 
+### Report history
+
+For recurring briefings and reports, the private harness maintains one Report History index across producing roles and work homes. Each entry identifies the report date, owner, stream, status and a link to the full saved edition. Readers can browse chronologically and find each stream's latest report. Keep detailed source evidence with its existing owner.
+
+Save the final edition before updating its index entry and latest pointer. Preserve evidence cutoff, original source links, runtime and execution identity, including PARTIAL or BLOCKED editions. Distinguish a scheduled job, its execution and the resulting report. Deduplicate retries by edition identity and keep older backfills from replacing a newer latest edition. An index can link directly to an existing immutable revision or owned archive.
+
+Keep publication and notification delivery separately verifiable. Inspect an uncertain save or send before retrying. Record missing editions and inaccessible sources as gaps. When commissioning the retrieval route, have the intended authorised reader recover a current and an older full report, with their dates and coverage.
+
 ## Runtime acceptance
 
 For ordinary role use, verify the selected guidance, required access, authority, useful result and continuation. The additional checks below apply when establishing reciprocal paired operation or claiming its benefit. Use a suitable commissioned assignment, such as a Chief of Staff/Perception Check; no other role launch or held draft is a prerequisite. A published contract or synthetic example is not this proof.
