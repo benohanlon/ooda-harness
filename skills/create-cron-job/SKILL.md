@@ -29,6 +29,8 @@ For stateful or repeated work, define continuation, deduplication, missed-run be
 
 Choose delivery and notification behaviour explicitly. Where outputs feed another process, retain usable artifacts with timestamps, coverage and continuation; verify how the receiver consumes them. Respect required isolation from active conversations. Successful no-change monitoring may stay quiet while retaining its receipt; failure is not “nothing changed”.
 
+For recurring report streams, use the [report history convention](../../docs/operating-contract.md#report-history). Supply the producing role's archive and private index destinations, and verify an authorised consumer can retrieve a current and an older edition. Retain final report bodies and link existing source records.
+
 ## Commission and verify
 
 Within the user's authority, create or update the smallest suitable job through the supported tool. Read back its ID, instructions, effective timing/timezone, state and destination, plus any workflow settings used. Preserve a recovery route for material changes. Keep credentials in supported secret stores.
