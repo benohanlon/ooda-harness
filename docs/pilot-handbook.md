@@ -2,6 +2,8 @@
 
 This handbook is for you, the pilot.
 
+[Overview](../README.md) · [Start here: setup, updates and recovery](getting-started.md) · [Harness Map: how the parts connect](../HARNESS-MAP.md) · [Choose a role](../ROLES.md)
+
 The most important thing this harness can do for you is to maximise your freedom of action and ability to express yourself through your agentic team’s extended capabilities and fleet management.
 
 Each role is an avatar and archetype you can relate to, and an operating system for that function. Use the character to relate to the operating system you’re running: what it owns, how it works and where it picks up next time. Start with one useful role and add others when the work needs them. You set direction and retain consequential decisions. [Choose your first profile pack](../README.md#start-here-the-harness-at-a-glance) · [Team and fleet management](../README.md#build-your-agentic-team-with-fleet-management)
