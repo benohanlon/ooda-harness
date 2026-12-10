@@ -22,6 +22,8 @@ Each character gives you someone familiar to turn to. Behind the card is an oper
 
 [Browse the profile packs](https://sovereignharness.io/#profile-packs) · [Set up your first role](docs/getting-started.md)
 
+Read the [Pilot handbook](docs/pilot-handbook.md) for advice on directing your team, exploring ideas and keeping work resumable.
+
 <a name="shared-and-private-harnesses"></a>
 
 <a name="how-the-two-harnesses-fit-together"></a>

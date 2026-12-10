@@ -4,6 +4,8 @@ Use this assembly path to install the shared guidance, put it into use, or updat
 
 **Alpha:** this is a manual guide, not a one-click installer or evidence of independent installation. Creating an enduring role follows the [role assembly path](../roles/ROLE-TEMPLATE.md#assemble-this-role); installing the package alone does not start its participants.
 
+For the wider picture, open the [overview](../README.md) or [Harness Map](../HARNESS-MAP.md). For advice on directing your team, exploring ideas and keeping work resumable, use the [Pilot handbook](pilot-handbook.md).
+
 ## Choose your path
 
 **Starting from a chat?** [Bootstrap OODA Harness](bootstrap.md) supplies the short entry instruction and routes back here for the appropriate installation path. Keep the source revision and destination explicit; the bootstrap is agent-driven, not an unattended installer.
