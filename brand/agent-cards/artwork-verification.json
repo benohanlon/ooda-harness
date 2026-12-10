@@ -1,0 +1,68 @@
+{
+  "edition": "2026-12-v16-painted",
+  "receipts": [
+    {
+      "role": "harry",
+      "source_svg_sha256": "921faa34c41b591d3986cb4f3042875d9df0d6deb5ea9eb4a085e2b5162be43b",
+      "svg_sha256": "781b2f904302aae253f0ca7fd594413665da732dbb31395b165281f8ca412ea1",
+      "png_sha256": "13d656d6f08ca11a1a64763e93e84c6b9d6e7c113d1d1afff4afdfcce1a30423",
+      "art_sha256": "192b77549c6a07c23dd6b42ddfccbc07eddd884443a9db56755cbdc8480a303d",
+      "text_and_frame_identical": true
+    },
+    {
+      "role": "blake",
+      "source_svg_sha256": "76e15c64504edc8d1854dedbe251a287d2affe161e619af0c912bc439a848039",
+      "svg_sha256": "aff2c2d23bc68a6fcfcba2c34e4214e4f5e0eac142fa02fc6df555e88e821620",
+      "png_sha256": "f8ab1726ed345f1991d316491d75286f8aa776142f5b2e587f91672e2ce0b2c8",
+      "art_sha256": "3533f13bbe3204b0a649e4cc48e1e5411fd800c827358c50ba334aac25fd47ad",
+      "text_and_frame_identical": true
+    },
+    {
+      "role": "baldwin",
+      "source_svg_sha256": "5df2fbeba2cf8b93429a7d5be960043451d9a22f7b453c05ed58e75be39ec8eb",
+      "svg_sha256": "980009e6325275011cf276a3b62e2cccae081a50679589c4cdab1de81a4b14cf",
+      "png_sha256": "22bdb318fc971197be1e452b92cca405fd71c56504ba2d5b53e62cf49f184097",
+      "art_sha256": "4de9f7758484cfa83f1f9cdce7a528a35f30e6633dbc25b71db7243196d3f83a",
+      "text_and_frame_identical": true
+    },
+    {
+      "role": "bateson",
+      "source_svg_sha256": "07cdbcfa858eff1f0c7f30d698773d9cec5f1beeb6df7f2ba2f638338cdc71f5",
+      "svg_sha256": "79521a7d591f9fd5fee849c4445ac8203b1e12d95cd1abd8385202d6f816396c",
+      "png_sha256": "3afcfe84b2456c6fb70772ac515e8233899e82157a68dbe23dec48ca6531024d",
+      "art_sha256": "aafb1fe570fd109f7243816267938ec36b73893d17599ed181a4ac8a714809cb",
+      "text_and_frame_identical": true
+    },
+    {
+      "role": "odysseus",
+      "source_svg_sha256": "9be7635ccf9b60178d3b9aa59a7d36334f4f1da7795308304d93a7bbb534447a",
+      "svg_sha256": "9b87ed1741b3753c197da522da4ba4c61bb470887bc34fca5f5b911cea042dbd",
+      "png_sha256": "682a8b0cbba7b4370f03e49c07d0b556aa83c728849e43f8d13217ad85c6eee5",
+      "art_sha256": "32bacfc56bf487a486a6cc9974b320ef5ac315eba5fe9d087ca26239f28fea40",
+      "text_and_frame_identical": true
+    },
+    {
+      "role": "faceless-man",
+      "source_svg_sha256": "91d3040583317e66fffaf5fefdbd8e5e38e34cc6aa918fa02c6c7e0797cf027b",
+      "svg_sha256": "b7897a92eeabd4748b66295c445d4ee8a07dd062880047d1eb944fd33e02feba",
+      "png_sha256": "82d5f160a94816ebebedef8fa1ed55fe22fbaf0f39bb57e77eda44e30f85da1e",
+      "art_sha256": "4fe0a1d93a2ad031ae393d567d588ffa84b9c2020b391df6378ff36db560acb6",
+      "text_and_frame_identical": true
+    }
+  ],
+  "checks": {
+    "pdf_pages": 6,
+    "card_dimensions": [
+      1500,
+      2100
+    ],
+    "mobile_proofs": [
+      390,
+      546
+    ],
+    "motion_source_hashes_match": true,
+    "gif_frames": 54,
+    "gif_duration_ms": 21360,
+    "notes": "Only artwork placement/image data changed in SVGs; Odysseus art viewport expanded to the existing full illustration field to avoid empty bands. No print or cross-email-client validation."
+  }
+}

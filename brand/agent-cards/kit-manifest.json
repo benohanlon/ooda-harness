@@ -1,17 +1,20 @@
 {
   "edition": "December 2026",
-  "card_master": "v15",
+  "card_master": "v16-painted (v15 frame and wording)",
   "guide": "BRAND-GUIDE.md",
   "front_count": 6,
   "cover": {
     "file": "newsletter-cover.png",
-    "kind": "AI-assisted promotional adaptation of the existing approved cover and current card references; not a pixel-identical composite"
+    "kind": "Native composite of Star Command painted foil pack and three exact current card fronts on felt.",
+    "editable": "newsletter-cover.svg"
   },
   "motion": {
     "file": "profile-packs.gif",
     "source": "render-motion.py",
-    "purpose": "Recognise and choose roles; follow the linked collection for details"
+    "purpose": "Recognise and choose roles; follow the linked collection for details",
+    "repository_file": "../../assets/roles/profile-packs.gif"
   },
-  "approval_basis": "Ben approved v15 fronts and requested this reusable kit, GIF rebuild and targeted newsletter cover refresh.",
-  "limits": "No physical print, unfamiliar-reader or cross-email-client validation."
+  "approval_basis": "Ben approved the painted space experiment and requested all cards, harness and card brand kit updated on 10 December 2026.",
+  "limits": "No physical print, unfamiliar-reader or cross-email-client validation.",
+  "verification": "artwork-verification.json"
 }

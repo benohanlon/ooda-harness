@@ -4,3 +4,4 @@
 /README.md -text whitespace=cr-at-eol
 /assets/roles/*.md text eol=lf
 /roles/client-side-search-consultant.md text eol=lf
+/brand/agent-cards/*.pdf binary
