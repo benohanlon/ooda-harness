@@ -21,14 +21,13 @@
   ],
   "first_frame": "Harry, with other role choices visible",
   "source_pngs": {
-    "harry": "5a6db94bb1029fd4466f58abf158efd60a6d036a140349bb1c19603865268892",
-    "blake": "0634e298a077525619c09208d80570331be315a8c16dfa761052cc723987c7f3",
-    "baldwin": "4e58c24d8108420c4425107de4420f841de646137a797c13acbdf6ecccc4a984",
-    "bateson": "724dfd5754df36356fa3992f6792c31373ecceab095bd5478e498c5fdb0eadc7",
-    "odysseus": "bdf7e66f1509409bff543f2bfa82bc47cfc63ec52a74b172c7ef07e187bf25d4",
-    "faceless-man": "5bfa8c5b793e80e8f030c082756f46cc87ad579873d773436e78ff2c0f7b132d"
+    "harry": "13d656d6f08ca11a1a64763e93e84c6b9d6e7c113d1d1afff4afdfcce1a30423",
+    "blake": "f8ab1726ed345f1991d316491d75286f8aa776142f5b2e587f91672e2ce0b2c8",
+    "baldwin": "22bdb318fc971197be1e452b92cca405fd71c56504ba2d5b53e62cf49f184097",
+    "bateson": "3afcfe84b2456c6fb70772ac515e8233899e82157a68dbe23dec48ca6531024d",
+    "odysseus": "682a8b0cbba7b4370f03e49c07d0b556aa83c728849e43f8d13217ad85c6eee5",
+    "faceless-man": "82d5f160a94816ebebedef8fa1ed55fe22fbaf0f39bb57e77eda44e30f85da1e"
   },
-  "file_bytes": 7016879,
-  "status": "Rendered and observed in native Substack mobile preview; see review for limits.",
-  "review": "Encoded frames and timing inspected; rendered holds reviewed; new hosted gallery observed in native Substack mobile preview on 9 December 2026. Email-client compatibility is not established."
+  "file_bytes": 10457530,
+  "status": "Encoded frames, six holds, transition and restart samples reviewed; native Substack and cross-email-client playback not reverified for this edition."
 }

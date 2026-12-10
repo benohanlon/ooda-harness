@@ -402,5 +402,12 @@
       "bytes": 2671,
       "sha256": "a7223b128532b7782f309347bd2823f230b836071db182ca1c8c22a1a577255e"
     }
-  ]
+  ],
+  "current_portrait_cards": {
+    "edition": "2026-12-v16-painted",
+    "manifest": "brand/agent-cards/cards.json",
+    "guide": "brand/agent-cards/BRAND-GUIDE.md",
+    "kit": "brand/agent-cards/card-brand-kit-december.zip",
+    "note": "Separate current portrait edition; kit 2.2 assets and hashes above remain historical."
+  }
 }

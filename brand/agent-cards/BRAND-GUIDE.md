@@ -8,7 +8,7 @@ The full front answers: what is the function, what two principles organise it, w
 
 ## Current masters and editions
 
-The December 2026 v15 fronts are the accepted card masters. Use their SVGs for editable type/frame work and PNG/PDF exports when exact rendering matters. Preserve the named source artwork and crop unless there is an explicit reason to revise it. Earlier landscape cards, numerical ratings and rejected layouts are history, not alternative current masters.
+The December 2026 v16 painted fronts are the current accepted artwork edition. They preserve the v15 frame, live typography, wording and colour families; only the illustration layers and their crops change. Use their SVGs for editable type/frame work and PNG/PDF exports when exact rendering matters. Preserve the named source artwork and crop unless there is an explicit reason to revise it. Earlier landscape cards, numerical ratings and rejected layouts are history, not alternative current masters.
 
 Visual finish and repository access are separate. Common, silver-foil and gold editions were explored as a future distribution idea; no entitlement, private-module access, purchase or blockchain mechanism is implemented by this kit. Do not add scores, rarity promises or access claims to a card without a defined basis.
 
@@ -24,7 +24,7 @@ Do not restore “You decide”, “Open role”, Bring/Get, generic authority m
 
 ## Colour families
 
-These assignments adapt Magic's established colour language for presentation, not gameplay mechanics, mana costs, rank or measured strength. Keep substantial family colour on the frame and both colours visible on paired cards. The cream reading field, antique-metal bevels and petrol-green illustrations connect the collection.
+These assignments adapt Magic's established colour language for presentation, not gameplay mechanics, mana costs, rank or measured strength. Keep substantial family colour on the frame and both colours visible on paired cards. The cream reading field, antique-metal bevels and shared painted illustration treatment connect the collection.
 
 | Profile | Family | Frame left | Frame right | Meaning in this collection |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ These assignments adapt Magic's established colour language for presentation, no
 | Odysseus | Blue | `#286E9F` | `#286E9F` | Understanding, adaptation and dependable capability |
 | Faceless Man | White / Black | `#DED8BD` | `#29262E` | Service, commitments and client discretion |
 
-`families.json` and `colour-basis.json` preserve the detailed palette and rationale. Colour-pair marks support recognition; they do not grant permissions. Do not replace the chosen family system with a uniform green/gold outer rim. Green/gold/cream remains the surrounding promotional art language.
+`families.json` and `colour-basis.json` preserve the detailed palette and rationale. Colour-pair marks support recognition; they do not grant permissions. Do not replace the chosen family system with a uniform green/gold outer rim. Promotional packaging retains emerald foil, antique gold, a holographic compass seal and a dark felt ground. Its illustration uses the same vivid painted space palette as the cards.
 
 ## Geometry and typography
 
@@ -46,7 +46,7 @@ The master canvas is **750 × 1050**, a **5:7** front. Current raster exports ar
 | Outer material | Rounded shell with one continuous chamfered metal ring |
 | Role header | x43–707, y43–126; Georgia Bold, normally 36 units, fitted by role length within 492 units; minimum 26 |
 | Specialism | Arial Bold 20; centred baseline111 |
-| Illustration field | x45–705; y135–515, with deliberate composition-specific placement for Odysseus |
+| Illustration field | x45–705; y135–515, with a proportional crop for each illustration |
 | Name | Georgia Bold38, minimum31; baseline525 inside a shallow plaque |
 | Trait | Georgia Bold18; centred in the genuinely exposed lane below the plaque |
 | Principle panel | Interior x47–703, y578–883; separator y731 |
@@ -62,7 +62,7 @@ Fonts are referenced but not distributed. Georgia/Arial substitution can change 
 
 ## Artwork and material
 
-Keep portraits/scenes in their established engraved or printed green treatment, with recognisable facial identity or purposeful landscape. Preserve useful focal information: Baldwin's hand and board, Bateson's ecological route, Odysseus's ship/crew/destination and the Faceless Man's client-archetype composition. Preserve image sources and crop records.
+Use the approved vivid painted space treatment: angular hand-painted shapes, visible ink contours and print texture; indigo/violet shadows, cyan/teal, coral/vermilion and luminous yellow accents. Retain recognisable facial identity or the purposeful landscape. Ben approved this shift on 10 December 2026; the earlier monochrome green treatment is historical. Preserve useful focal information: Baldwin's hand and board, Bateson's ecological route, Odysseus's ship/crew/destination and the Faceless Man's client-archetype composition. Preserve image sources and crop records.
 
 Metal and foil should explain a collectible object without competing with its information. Keep reflective sleeve edges and highlights outside essential type. Never ask an image model to regenerate the complete text of an accepted full card. Edit live type and vector frame from the masters.
 
@@ -70,7 +70,7 @@ Metal and foil should explain a collectible object without competing with its in
 
 **Full fronts:** retain both principles, descriptions and concrete exchanges. Provide full-size viewing and maintained role links. A small thumbnail is for recognition, not a substitute for reading.
 
-**Newsletter/social cover:** a profile.md book plus a few recognisable roles communicates the two entry points. Harry leads the career-oriented launch; Blake and Baldwin show other functions. At feed width, names/functions and the book must survive. A promotional adaptation can simplify the information field, but should not imply that it is a complete role definition. Preserve family/portrait identity, credible geometry and clear labels. Avoid extra slogans, fake statistics or provider mastheads.
+**Newsletter/social cover:** lead with one Star Command foil profile pack and fanned Harry, Blake and Baldwin cards on dark green felt. The pack promises AI role profiles; the cards show what is inside. Keep realistic pack/card proportions, card fronts at 5:7, transparent sleeves and clear foil crimping. The pack must plausibly contain the cards. Centre INCLUDING over the three roles and set each quantity inline with its role label in white; continuation lines hang after the quantity. Harry leads, while Blake and Baldwin show other functions. At feed width, pack identity and the role labels must survive. The earlier book/cards composition remains historical; profile.md is the separate human entry point in the post. A promotional adaptation can simplify the information field, but should not imply that it is a complete role definition. Preserve family/portrait identity, credible geometry and clear labels. Avoid extra slogans, fake statistics or provider mastheads.
 
 **Sliding gallery GIF:** show a collection and help someone find a role worth exploring. Use current card faces; Harry first for this launch, with other choices visible. Keep short role labels readable independently of tiny rules text. The December motion uses three-second settled holds and approximately560ms transitions; adapt timing when there is more to read. The first frame must stand alone if an email client does not animate. Link to the interactive collection and retain a native text/button route. Do not include scaled-down webpage paragraphs or fake interactive controls in the GIF.
 
@@ -82,10 +82,18 @@ Check exact wording against maintained role sources, glyph fit, focal crops, nat
 
 Retain the prior asset when revising. Use versioned files and one visibly current manifest. An artwork release does not refresh an installed harness, appoint a role or send a newsletter.
 
+## Approved artwork production
+
+Source portraits/scenes are supplied as separate image layers. Keep important faces, hands and scene evidence inside the illustration viewport, respecting its plaque overlap. Do not regenerate the full card. The native SVG remains the owner of all wording and geometry. Odysseus fills the illustration field; the vessel, crew and destination remain visible.
+
+The visual reference is [Edge of Eternities packaging](https://magic.wizards.com/en/products/edge-of-eternities): energetic painted space illustration and coherent product hierarchy. Use original Sovereign Harness packaging, naming and compass identity; do not reproduce Magic logos, official set marks or product claims. A foil seal is decorative, not evidence of rarity or private repository access.
+
+`cards.json` identifies the current edition and front hashes. `artwork-verification.json` records the exact comparison against v15: all non-art SVG content is identical. The editable fronts, six-front PDF, set preview, newsletter cover and GIF are rebuilt from these current sources. Earlier versions remain in Git history and the retained local design record.
+
 ## Design basis and credits
 
 Ben's verbatim corrections govern this collection. Published-source design reviews applied Chris Do's purpose/hierarchy lens and examined actual MTG fronts for connected rails, material hierarchy and content-responsive spacing. These are our applications, not endorsements or claims that the named designers created this kit.
 
 Official reference fronts were examined from [Magic's 30th-anniversary article](https://magic.wizards.com/en/news/announcements/celebrate-30-years-magic-gathering-30th-anniversary-edition-2022-10-04) and the official Niambi, Teferi and Llanowar image assets. [Making Magic: Pie Fights](https://magic.wizards.com/en/news/making-magic/pie-fights-2016-11-14) supplies colour-philosophy context. The lesson is coherent relationships and differentiated families, not copying gameplay or filling every space with decoration.
 
-Credit Ben O'Hanlon and link to [OODA Harness](https://github.com/benohanlon/ooda-harness) when sharing. Preserve the existing artwork/character credits and [artwork permission](../../LICENSE). This kit is not official Magic, Hermes or Nous Research branding.
+Credit Ben O'Hanlon and link to [OODA Harness](https://github.com/benohanlon/ooda-harness) when sharing. Preserve the existing artwork/character credits and [artwork permission](https://github.com/benohanlon/ooda-harness/blob/main/LICENSE). This kit is not official Magic, Hermes or Nous Research branding.

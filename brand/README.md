@@ -27,7 +27,7 @@ Kit 2.2 adds the Faceless Man card and its editable source. The [kit 2.1 archive
 
 ## Current portrait trading cards
 
-The [December agent-card edition](agent-cards/README.md) provides six reviewed portrait fronts, role links, a PDF and editable SVG downloads. These are the current profile-pack presentations. Kit 2.2 and the landscape renderer below remain available as earlier artwork.
+The [December v16 painted agent-card edition](agent-cards/README.md) provides six portrait fronts, role links, a PDF, editable SVG downloads and the complete card brand kit. The current vivid painted illustrations preserve the v15 wording, frames and colour families. The Star Command foil-pack cover and sliding gallery use these same fronts. These are the current profile-pack presentations. Kit 2.2 and the landscape renderer below remain available as earlier artwork.
 
 ![Current six-card collection](agent-cards/six-agent-cards.png)
 
