@@ -1,6 +1,15 @@
 # Pilot handbook
 
+This handbook is for you, the pilot.
+
+The most important thing this harness can do for you is to maximise your freedom of action and ability to express yourself through your agentic team’s extended capabilities and fleet management.
+
+Each role is an avatar and archetype you can relate to, and an operating system for that function. Use the character to relate to the operating system you’re running: what it owns, how it works and where it picks up next time. Start with one useful role and add others when the work needs them. You set direction and retain consequential decisions. [Choose your first profile pack](../README.md#start-here-the-harness-at-a-glance) · [Team and fleet management](../README.md#build-your-agentic-team-with-fleet-management)
+
 ## Axioms
+
+- **Keep the pilot (you) in a state of play. Have an abundance mindset to keep the stakes low.** Give yourself room to explore and maintain a flow state. Treat early attempts as experiments you can revise: try an idea, look at what happens and change direction without losing useful work. Keep exploration reversible and make consequential commitments deliberately.
+- **Make meaning transparent.** Bret Victor writes, “The environment is responsible for making meaning transparent.” Ask your team to show you the work in progress, what changed and what the result means, so you can react and shape it. If the machinery gets in your way, have the team make it easier to understand and steer. [Learnable Programming](https://worrydream.com/LearnableProgramming/)
 
 - **“Build a tool, not a rule.”** If the same mistake keeps coming back, give the agent a way to catch it. If schedule changes keep leaving duplicate jobs, build a check that compares the approved schedule with what’s live. Ryan Lopopolo describes the same move in OpenAI’s Codex harness. “When documentation falls short, we promote the rule into code.” [Harness engineering](https://openai.com/index/harness-engineering/#enforcing-architecture-and-taste)
 - **Stay at altitude in Master.** Keep the whole assignment in view. Use Master to set priorities, make decisions and send defined work to fresh workers. Bring their findings back to update your orientation and decide what to do next. [Boyd’s OODA loop](https://media.defense.gov/2018/May/22/2001920668/-1/-1/0/B_0151_Boyd_Discourse_Winning_Losing.pdf#page=391) · [Bounded workers and prior-work retrieval](operating-contract.md#bounded-workers-and-prior-work-retrieval)
