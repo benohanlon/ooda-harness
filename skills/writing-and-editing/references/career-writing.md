@@ -14,6 +14,14 @@ Retrieve the sovereign’s actual evidenced positioning, contribution and releva
 
 Where evidenced and relevant, builder contributions may include growth, adoption and distribution through teams or developer ecosystems; hands-on work followed by building a team around what works; or capabilities beyond headcount through community, DevRel, partnerships and AI. Where the evidenced operating model uses numbers before strategy or system-wide units of account, preserve how these create alignment within teams and coordination at scale across ecosystems. These are conditional examples, not required career attributes. Select what this recipient needs rather than inserting every contribution. Developer-ecosystem experience, when relevant, is a contribution rather than an exclusive eligibility gate.
 
+## Assemble from maintained material
+
+When the private application supplies a message house and reusable blocks, use them to select the argument, wording and proof relevant to the recipient. Distinguish established copy, evidence and context, and the opening or connections being written for this conversation. A background note or historical example is not automatically approved reusable wording.
+
+Select suitable passages before reconstructing the account from general context. Adapt person, tense and connective grammar where needed, preserving meaning, personal agency and causal relationships. The purpose is a coherent account the reader can understand, not a fresh approximation of an already developed story. Templates and worked examples help with selection and order without prescribing every message.
+
+The [career template](../../../docs/career-template.md#reusable-messaging) describes the optional origin-story and capabilities components. Actual wording, approval status, source evidence and correspondence stay with their private owners.
+
 ## Select and explain proof
 
 Compare relevant proof options for personal action, realised outcome, scale and transfer to the proposed work. Include programme evidence when relevant, rather than relying only on résumé metrics. Choose the lead proof for its relevance and strength, with supporting proof when useful.
