@@ -5,7 +5,7 @@ description: Draft, edit and review prose, including advisory replies.
 
 # Writing and Editing
 
-Produce the requested communication while preserving the intended meaning, evidence and voice through revision. Apply this method to writing for the sovereign, harness documentation and the assistant's advisory replies. Read [Writing and Editorial Standards](references/EDITORIAL-STANDARDS.md) before drafting, editing or reviewing. Loading this SKILL.md does not load the reference's contents. Reuse a current read during the task; refresh it when the source changes. Read its linked career or visual reference only when relevant.
+Produce the requested communication while preserving the intended meaning, evidence and voice through revision. Apply this method to writing for the sovereign, harness documentation and the assistant's advisory replies. Read [Writing and Editorial Standards](references/EDITORIAL-STANDARDS.md) before drafting, editing or reviewing. Loading this SKILL.md does not load the reference's contents. Reuse a current read during the task; refresh it when the source changes. For career communication, use [Career writing](references/career-writing.md), including its guidance on assembling from maintained material. Read the visual reference only when relevant.
 
 ## Working method
 
