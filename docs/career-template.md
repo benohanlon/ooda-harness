@@ -10,6 +10,14 @@ Open with the work the person did and why it mattered. Use their own language. K
 
 Put proof at the turn it substantiates. A before-and-after measure, dated adoption result or recorded decision can establish scale and consequence. Preserve who acted, who decided and what the measure actually covers. Use the underlying evidence when making consequential claims. Link sources for later verification and keep the story readable on its own. [The Anatomy of Story](https://us.macmillan.com/books/9781429923705/theanatomyofstory/) · [The Moth’s storytelling guidance](https://www.themoth.org/tell-your-story/storytelling-tips-tricks)
 
+## Reusable messaging
+
+Where useful, connect the career record to a private outreach home containing the message house, developed copy, templates and worked examples. Keep the maintained wording and its status visible. The message house supplies the argument and proof; reusable blocks supply established passages; templates and examples show how those parts can serve different readers.
+
+An origin story establishes achievements and their significance. A separate capabilities companion can explain skills developed through that work and what the person can be brought in to own. It need not repeat the achievements or appear in every message.
+
+Distinguish accepted copy from supporting evidence and new conversation-specific wording. Select and connect established passages before rewriting them. Preserve personal agency, causal relationships and proof while adapting the framing to the recipient. These components are tools to draw from, not a compulsory message sequence. Keep private wording and cases in their own maintained homes.
+
 ## Write the career thesis
 
 The career thesis says what the next move should add. In `career.md`, give each active direction a short summary that tells the reader where to look, what outcome the sovereign would own and what signal makes the opportunity timely. Link a separate card when the full thesis is useful on its own, for example when an agent needs its search criteria or a person needs to revisit its evidence. Keep the full thesis with its maintained owner and link each card back to the parent. When testing a direction, compare it with dated feedback from a recruiter, colleague or hiring team. Record what their response established in the existing case. A lack of feedback leaves the thesis untested.
@@ -91,6 +99,10 @@ Keep source credentials, schedules and platform-specific calls with the worker. 
 <Show what that work made possible, who acted or decided and what resulted. Put the strongest verified proof alongside the event it explains.>
 
 <Connect that result to their current work. Include what exists or has actually happened today.>
+
+## Capabilities
+
+<Optional companion to the origin story: the combination of skills developed and exercised through that career, what those skills enable, and the work the person can own. Keep accepted wording distinct from a proposed draft.>
 
 ## Career message house
 
