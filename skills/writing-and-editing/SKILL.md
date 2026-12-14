@@ -17,6 +17,8 @@ Produce the requested communication while preserving the intended meaning, evide
 
 **Check the actual result.** Cold-read the complete deliverable as its intended recipient, checking that the words actually present establish the point, its significance and any intended response. Compare it with the sources, accepted version, corrections and applicable preferences and examples. Before handing over, ask: “Have I reconciled the material decisions and corrections? What can I remove without losing meaning, evidence, nuance or voice?” Apply the standard's editorial review and final cut to the complete draft, make the warranted improvements, then check that the cuts preserved the accepted meaning. Stop when no material improvement remains. When saving is requested, read back the saved artifact and check that the accepted changes reached it before reporting completion.
 
+When an accepted draft and revision are both available as local files, the optional [editorial checker](scripts/editorial-check/README.md) can highlight changes to figures, commitments and wording alongside the full diff. Review each change in context. If Node.js 20+ or Git is unavailable, compare the drafts directly.
+
 ## Coordination
 
 Use this shared standard alongside a specialist writing or production skill when the task needs one. Keep specialist steps in that workflow rather than repeating them here. Resolve that workflow's canonical evidence, accepted examples and acceptance criteria from the assigned role, task brief or private setup; report missing routes or access. The assigned role remains accountable for the result.
