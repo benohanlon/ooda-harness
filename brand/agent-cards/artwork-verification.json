@@ -44,10 +44,11 @@
     {
       "role": "faceless-man",
       "source_svg_sha256": "91d3040583317e66fffaf5fefdbd8e5e38e34cc6aa918fa02c6c7e0797cf027b",
-      "svg_sha256": "b7897a92eeabd4748b66295c445d4ee8a07dd062880047d1eb944fd33e02feba",
-      "png_sha256": "82d5f160a94816ebebedef8fa1ed55fe22fbaf0f39bb57e77eda44e30f85da1e",
+      "svg_sha256": "6577c0f3379c000ddc879ade5f3a27d7c2e7b277dcdcaad27c14a6e4da119955",
+      "png_sha256": "bc6a5728a5149c125b3c2eb6a3d793778bb33013cc6af2339b4e94af6f63d4f6",
       "art_sha256": "4fe0a1d93a2ad031ae393d567d588ffa84b9c2020b391df6378ff36db560acb6",
-      "text_and_frame_identical": true
+      "text_and_frame_identical": false,
+      "change": "Client Account Lead subtitle updated to VALAR DOHAERIS. All other SVG content is unchanged from the painted edition."
     }
   ],
   "checks": {
@@ -62,7 +63,7 @@
     ],
     "motion_source_hashes_match": true,
     "gif_frames": 54,
-    "gif_duration_ms": 21360,
-    "notes": "Only artwork placement/image data changed in SVGs; Odysseus art viewport expanded to the existing full illustration field to avoid empty bands. No print or cross-email-client validation."
+    "gif_duration_ms": 18360,
+    "notes": "Updated Client Account Lead subtitle. Raster differences are confined to rows 192 to 222. The camera dial uses the six current fronts."
   }
 }

@@ -18,7 +18,7 @@ Pick one role for a piece of work you already want to do. Looking for your next 
 
 Each character gives you someone familiar to turn to. Behind the card is an operating system for that function. It defines what the role owns, how it works and where it picks up next time. You can work directly with one role and add others as you need them.
 
-[![Six rotating profile packs. Baldwin, Blake, Harry, Bateson, Odysseus and the Faceless Men.](assets/roles/profile-packs.gif)](https://sovereignharness.io/#profile-packs)
+[![A dial turns through recruitment, business development, chief of staff, research, harness engineering and client accounts.](assets/roles/profile-packs.gif)](https://sovereignharness.io/#profile-packs)
 
 [Browse the profile packs](https://sovereignharness.io/#profile-packs) · [Set up your first role](docs/getting-started.md)
 

@@ -1,6 +1,6 @@
 {
   "edition": "December 2026",
-  "card_master": "v16-painted (v15 frame and wording)",
+  "card_master": "v16-painted, Client Account Lead subtitle revised 15 December 2026",
   "guide": "BRAND-GUIDE.md",
   "front_count": 6,
   "cover": {
@@ -10,8 +10,8 @@
   },
   "motion": {
     "file": "profile-packs.gif",
-    "source": "render-motion.py",
-    "purpose": "Recognise and choose roles; follow the linked collection for details",
+    "source": "render-motion.cjs",
+    "purpose": "The lens dial identifies each function as its card turns into view.",
     "repository_file": "../../assets/roles/profile-packs.gif"
   },
   "approval_basis": "Ben approved the painted space experiment and requested all cards, harness and card brand kit updated on 10 December 2026.",

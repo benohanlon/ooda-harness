@@ -34,12 +34,18 @@ Credit Ben O’Hanlon and link to [OODA Harness](https://github.com/benohanlon/o
 
 [BRAND-GUIDE.md](BRAND-GUIDE.md) consolidates the accepted role hierarchy, two principles, concrete GIVES/GETS, colour families, source identity, type and geometry. [tokens.json](tokens.json), [families.json](families.json), [colour-basis.json](colour-basis.json) and [layout contracts](layout-contracts) supply the implementation basis. These are design aids, not a new role or capability-rating system.
 
-The [newsletter cover](newsletter-cover.png) is a simplified promotional adaptation for small previews. Full fronts remain the readable role introductions. The [sliding gallery](https://github.com/benohanlon/ooda-harness/blob/main/assets/roles/profile-packs.gif) opens on Harry and gives each role a three-second hold with a short function label. [render-motion.py](render-motion.py) reproduces it from the PNG fronts with Python and the listed motion dependencies; it expects Georgia and Arial in Windows Fonts. Edit the live SVGs for card text/frame changes; the motion renderer does not rebuild the full fronts.
+The [newsletter cover](newsletter-cover.png) introduces the pack. The [camera dial](https://github.com/benohanlon/ooda-harness/blob/main/assets/roles/profile-packs.gif) turns through the six functions. Each role stays in focus for 2.5 seconds.
+
+To rebuild the GIF from the PNG fronts, install Node.js and run `npm install --no-save sharp@0.35.5` followed by `node render-motion.cjs` in this directory. The renderer writes the GIF, manifest and proofs to `motion-render/`. The dial uses [Anton glyph outlines](dial-glyphs.json) under the [Open Font License](Anton-OFL.txt).
 
 The complete ZIP contains fronts, PDF, guide, palettes, layout contracts, cover, GIF, motion source and permission. It does not bundle proprietary fonts. Existing card credits above still apply. Colour and frame references are an adaptation; no affiliation with Wizards of the Coast, Hermes or Nous Research is implied.
 
 ## Painted artwork update · 10 December 2026
 
-All six fronts use the approved painted space illustration direction. The v15 wording, typography, frames and colour families are preserved. See [artwork verification](artwork-verification.json) for source and export hashes. The [newsletter cover](newsletter-cover.png) leads with the Star Command foil pack and its three featured roles; its [editable composition](newsletter-cover.svg) is included. Character credits below/above identify the archetypes; current portraits are AI-assisted painted reinterpretations. This is not official Magic, Hermes or Nous artwork.
+All six fronts retain their painted illustrations, typography and frames. The [verification record](artwork-verification.json) includes the source and export hashes.
+
+## Client Account Lead · 15 December 2026
+
+**Valar Dohaeris** is the Faceless Man’s motto. The [role guide](https://github.com/benohanlon/ooda-harness/blob/main/roles/client-account-lead.md) explains how to assign one lead per client.
 
 The complete download also contains `profile-packs.gif` at its root for local playback. Role, setup, permission and full-download links open the maintained GitHub repository.

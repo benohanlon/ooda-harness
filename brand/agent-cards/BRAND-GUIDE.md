@@ -8,7 +8,7 @@ The full front answers: what is the function, what two principles organise it, w
 
 ## Current masters and editions
 
-The December 2026 v16 painted fronts are the current accepted artwork edition. They preserve the v15 frame, live typography, wording and colour families; only the illustration layers and their crops change. Use their SVGs for editable type/frame work and PNG/PDF exports when exact rendering matters. Preserve the named source artwork and crop unless there is an explicit reason to revise it. Earlier landscape cards, numerical ratings and rejected layouts are history, not alternative current masters.
+The December 2026 v16 painted fronts are the current accepted artwork edition. Keep the v15 frame, live typography and colour families. The Client Account Lead card carries VALAR DOHAERIS below its title. Keep the instruction to appoint one lead per client in the role guide. Use their SVGs for editable type/frame work and PNG/PDF exports when exact rendering matters. Preserve the named source artwork and crop unless there is an explicit reason to revise it. Earlier landscape cards, numerical ratings and rejected layouts are history, not alternative current masters.
 
 Visual finish and repository access are separate. Common, silver-foil and gold editions were explored as a future distribution idea; no entitlement, private-module access, purchase or blockchain mechanism is implemented by this kit. Do not add scores, rarity promises or access claims to a card without a defined basis.
 
@@ -72,7 +72,9 @@ Metal and foil should explain a collectible object without competing with its in
 
 **Newsletter/social cover:** lead with one Star Command foil profile pack and fanned Harry, Blake and Baldwin cards on dark green felt. The pack promises AI role profiles; the cards show what is inside. Keep realistic pack/card proportions, card fronts at 5:7, transparent sleeves and clear foil crimping. The pack must plausibly contain the cards. Centre INCLUDING over the three roles and set each quantity inline with its role label in white; continuation lines hang after the quantity. Harry leads, while Blake and Baldwin show other functions. At feed width, pack identity and the role labels must survive. The earlier book/cards composition remains historical; profile.md is the separate human entry point in the post. A promotional adaptation can simplify the information field, but should not imply that it is a complete role definition. Preserve family/portrait identity, credible geometry and clear labels. Avoid extra slogans, fake statistics or provider mastheads.
 
-**Sliding gallery GIF:** show a collection and help someone find a role worth exploring. Use current card faces; Harry first for this launch, with other choices visible. Keep short role labels readable independently of tiny rules text. The December motion uses three-second settled holds and approximately560ms transitions; adapt timing when there is more to read. The first frame must stand alone if an email client does not animate. Link to the interactive collection and retain a native text/button route. Do not include scaled-down webpage paragraphs or fake interactive controls in the GIF.
+**Camera dial GIF**
+
+Turn the engraved function label and the card together under a fixed index. Open on recruitment. Show the outcome above the card and keep character names on the cards. Allow 2.5 seconds to read each function and 560 ms to turn to the next one. The first frame must work on its own in email. Link the GIF to the interactive collection and include a text link.
 
 ## Review and export
 
@@ -88,7 +90,7 @@ Source portraits/scenes are supplied as separate image layers. Keep important fa
 
 The visual reference is [Edge of Eternities packaging](https://magic.wizards.com/en/products/edge-of-eternities): energetic painted space illustration and coherent product hierarchy. Use original Sovereign Harness packaging, naming and compass identity; do not reproduce Magic logos, official set marks or product claims. A foil seal is decorative, not evidence of rarity or private repository access.
 
-`cards.json` identifies the current edition and front hashes. `artwork-verification.json` records the exact comparison against v15: all non-art SVG content is identical. The editable fronts, six-front PDF, set preview, newsletter cover and GIF are rebuilt from these current sources. Earlier versions remain in Git history and the retained local design record.
+`cards.json` identifies the current edition and front hashes. `artwork-verification.json` records the front hashes and the subtitle change. The editable fronts, six-front PDF, set preview, newsletter cover and GIF are rebuilt from these current sources. Earlier versions remain in Git history and the retained local design record.
 
 ## Design basis and credits
 
