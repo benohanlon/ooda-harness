@@ -8,7 +8,7 @@ The full front answers: what is the function, what two principles organise it, w
 
 ## Current masters and editions
 
-The December 2026 v16 painted fronts are the current accepted artwork edition. Keep the v15 frame, live typography and colour families. The Client Account Lead card carries VALAR DOHAERIS below its title. Keep the instruction to appoint one lead per client in the role guide. Use their SVGs for editable type/frame work and PNG/PDF exports when exact rendering matters. Preserve the named source artwork and crop unless there is an explicit reason to revise it. Earlier landscape cards, numerical ratings and rejected layouts are history, not alternative current masters.
+The December 2026 v16 painted fronts are the current accepted artwork edition. Keep the v15 frame and colour families. Place a fitted transparent sleeve behind each front. Set each principle in sentence case on one line followed by two lines of detail. The Client Account Lead card carries VALAR DOHAERIS below its title. Keep the instruction to appoint one lead per client in the role guide. Use their SVGs for editable type/frame work and PNG/PDF exports when exact rendering matters. Preserve the named source artwork and crop unless there is an explicit reason to revise it. Earlier landscape cards, numerical ratings and rejected layouts are history, not alternative current masters.
 
 Visual finish and repository access are separate. Common, silver-foil and gold editions were explored as a future distribution idea; no entitlement, private-module access, purchase or blockchain mechanism is implemented by this kit. Do not add scores, rarity promises or access claims to a card without a defined basis.
 
@@ -18,7 +18,7 @@ Visual finish and repository access are separate. Common, silver-foil and gold e
 2. **Illustration:** preserve the selected identity and focal scene. Art and frame are separate layers.
 3. **Character name and traits:** a relatable handle and temperament, subordinate to the function.
 4. **Two core principles:** exact meaningful distinctions, each attached to its explanation.
-5. **GIVES / GETS:** tangible outputs and useful inputs. Labels share their value's first baseline; continuations hang in the value column.
+5. **GIVES / GETS:** tangible outputs and useful inputs. Keep each label and value on one line, without a full stop.
 
 Do not restore “You decide”, “Open role”, Bring/Get, generic authority modules or invented 1–5 ratings. Future evaluations must distinguish intended specialisation, common operating quality and observed results; they are not interchangeable scores.
 
@@ -74,7 +74,7 @@ Metal and foil should explain a collectible object without competing with its in
 
 **Camera dial GIF**
 
-Match the website’s 01–06 scale. Turn the numbers and grip together under the fixed orange index. Show the role on the card only. Open on recruitment. Show the outcome above the card and keep character names on the cards. Allow 2.5 seconds to read each function and 560 ms to turn to the next one. The first frame must work on its own in email. Link the GIF to the interactive collection and include a text link.
+Match the website’s 01–06 scale. Turn the numbers and grip together under the fixed orange index. Show the role on the card only. Open on recruitment. Show the outcome above the card and keep character names on the cards. Set the outcome on one line. Keep the dial close to the width of the centre card. Hold for 3.5 seconds and turn for 450 ms. The first frame must work on its own in email. Link the GIF to the interactive collection and include a text link.
 
 ## Review and export
 
@@ -90,7 +90,7 @@ Source portraits/scenes are supplied as separate image layers. Keep important fa
 
 The visual reference is [Edge of Eternities packaging](https://magic.wizards.com/en/products/edge-of-eternities): energetic painted space illustration and coherent product hierarchy. Use original Sovereign Harness packaging, naming and compass identity; do not reproduce Magic logos, official set marks or product claims. A foil seal is decorative, not evidence of rarity or private repository access.
 
-`cards.json` identifies the current edition and front hashes. `artwork-verification.json` records the front hashes and the subtitle change. The editable fronts, six-front PDF, set preview, newsletter cover and GIF are rebuilt from these current sources. Earlier versions remain in Git history and the retained local design record.
+`cards.json` identifies the current edition and front hashes. `artwork-verification.json` records the front hashes and artwork checks. The editable fronts, six-front PDF, set preview, newsletter cover and GIF are rebuilt from these current sources. Earlier versions remain in Git history and the retained local design record.
 
 ## Design basis and credits
 

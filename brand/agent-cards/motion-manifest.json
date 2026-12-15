@@ -1,16 +1,16 @@
 {
   "dimensions": [
-    735,
-    546
+    840,
+    732
   ],
   "master_dimensions": [
     840,
-    624
+    732
   ],
-  "frames": 54,
-  "duration_ms": 18360,
-  "hold_ms": 2500,
-  "transition_ms": 560,
+  "frames": 36,
+  "duration_ms": 23700,
+  "hold_ms": 3500,
+  "transition_ms": 450,
   "order": [
     "harry",
     "blake",
@@ -28,13 +28,13 @@
     "Client accounts"
   ],
   "source_pngs": {
-    "harry": "13d656d6f08ca11a1a64763e93e84c6b9d6e7c113d1d1afff4afdfcce1a30423",
-    "blake": "f8ab1726ed345f1991d316491d75286f8aa776142f5b2e587f91672e2ce0b2c8",
-    "baldwin": "22bdb318fc971197be1e452b92cca405fd71c56504ba2d5b53e62cf49f184097",
-    "bateson": "3afcfe84b2456c6fb70772ac515e8233899e82157a68dbe23dec48ca6531024d",
-    "odysseus": "682a8b0cbba7b4370f03e49c07d0b556aa83c728849e43f8d13217ad85c6eee5",
-    "faceless-man": "bc6a5728a5149c125b3c2eb6a3d793778bb33013cc6af2339b4e94af6f63d4f6"
+    "harry": "5f23ac562650e95437f9c8f8c2adc00286eb4acbb2ef8284ddeec29e981222a3",
+    "blake": "da46c2e7135de57c81bc645bb9d71bebcf2e8afcd747f46f0b5ec12b9d085e34",
+    "baldwin": "03f13b18459cba62bb0ea90413d08cdbeb369612e4f404b6e259e052d3582239",
+    "bateson": "c9585c48f46a3d619dd542ed8a4e383df06bd8b632ec46c6b5b81b0ac0957515",
+    "odysseus": "33f6af52364ef209e1935ae9079c24a6a3acad2f35bd242280f2aa1485474ad1",
+    "faceless-man": "a085f9a8207239c83dec525fded66a7e81fce5c9b7c28ae8adb50bea6bdc584e"
   },
-  "file_bytes": 8604577,
-  "sha256": "6fdb94cbf7d667947686014c424eff2dd6a4d7a19089dca634c3d08cd6aaaf30"
+  "file_bytes": 9324669,
+  "sha256": "125015b35182e75dea59ea833090636e2674b350aeae3394932cb3ffc8057d99"
 }

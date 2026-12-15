@@ -17,7 +17,7 @@ December 2026 edition. Pick a functional profile for the work you want to do. Ea
 
 The SVGs embed the artwork and retain live text. Georgia and Arial are referenced, not bundled. Font substitution may change layout. The PNGs and PDF preserve the reviewed rendering. [cards.json](cards.json) records the exact functional copy and role routes. Earlier landscape artwork and its renderer remain historical sources in the wider brand kit; they do not regenerate this portrait edition.
 
-The painted fronts retain the accepted v15 type and frame geometry. The current release was checked at full size and 390px, with source-copy and frame-preservation comparisons, focal-crop review and six-page PDF rendering. These are producer checks, not a print or reader study. The cards do not change the role contracts, appoint a role or update an installed harness.
+Each front has a removable transparent sleeve behind the frame. To export a plain card, hide the protective-sleeve group and restore the viewBox to 0 0 750 1050. The [carousel copy](carousel.json) follows the dial order in the [motion manifest](motion-manifest.json).
 
 ## Credits and permission
 
@@ -34,15 +34,15 @@ Credit Ben O’Hanlon and link to [OODA Harness](https://github.com/benohanlon/o
 
 [BRAND-GUIDE.md](BRAND-GUIDE.md) consolidates the accepted role hierarchy, two principles, concrete GIVES/GETS, colour families, source identity, type and geometry. [tokens.json](tokens.json), [families.json](families.json), [colour-basis.json](colour-basis.json) and [layout contracts](layout-contracts) supply the implementation basis. These are design aids, not a new role or capability-rating system.
 
-The [newsletter cover](newsletter-cover.png) introduces the pack. The [camera dial](https://github.com/benohanlon/ooda-harness/blob/main/assets/roles/profile-packs.gif) turns through the six functions. Each role stays in focus for 2.5 seconds.
+The [newsletter cover](newsletter-cover.png) introduces the pack. The [camera dial](https://github.com/benohanlon/ooda-harness/blob/main/assets/roles/profile-packs.gif) turns through the six functions. Each role stays in focus for 3.5 seconds.
 
-To rebuild the GIF from the PNG fronts, install Node.js and run `npm install --no-save sharp@0.35.5` followed by `node render-motion.cjs` in this directory. The renderer writes the GIF, manifest and proofs to `motion-render/`. The [glyph outlines](dial-glyphs.json) use [Anton](Anton-OFL.txt) for the outcome and [IBM Plex Mono](IBMPlexMono-OFL.txt) for the 01–06 dial. Both are licensed under the SIL Open Font License.
+To rebuild the GIF from the PNG fronts, install Node.js and run `npm install --no-save sharp@0.35.5 @napi-rs/canvas@0.1.100` followed by `node render-motion.cjs` in this directory. The renderer writes the GIF, manifest and proofs to `motion-render/`. The renderer uses [Anton](Anton-OFL.txt) for the outcome and [IBM Plex Mono](IBMPlexMono-OFL.txt) for the 01–06 dial. Both are licensed under the SIL Open Font License.
 
 The complete ZIP contains fronts, PDF, guide, palettes, layout contracts, cover, GIF, motion source and permission. It does not bundle proprietary fonts. Existing card credits above still apply. Colour and frame references are an adaptation; no affiliation with Wizards of the Coast, Hermes or Nous Research is implied.
 
 ## Painted artwork update · 10 December 2026
 
-All six fronts retain their painted illustrations, typography and frames. The [verification record](artwork-verification.json) includes the source and export hashes.
+All six fronts retain their painted illustrations and frames. The 15 December edition adds fitted sleeves and shorter headings and exchanges. The [verification record](artwork-verification.json) includes the source and export hashes.
 
 ## Client Account Lead · 15 December 2026
 

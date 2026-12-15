@@ -1,4 +1,4 @@
-![BATESON — RESEARCH LEAD. THEORY OF MIND & WORLD MODELLING. OPERATING ACROSS DECISION CYCLES.](../brand/agent-cards/bateson-front.png)
+![BATESON — RESEARCH LEAD. Theory of mind & world modelling. Operating inside decision cycles.](../brand/agent-cards/bateson-front.png)
 
 # Research Lead
 

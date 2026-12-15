@@ -1,54 +1,59 @@
 {
-  "edition": "2026-12-v16-painted",
+  "edition": "2026-12-v17-sleeved",
   "receipts": [
     {
       "role": "harry",
-      "source_svg_sha256": "921faa34c41b591d3986cb4f3042875d9df0d6deb5ea9eb4a085e2b5162be43b",
-      "svg_sha256": "781b2f904302aae253f0ca7fd594413665da732dbb31395b165281f8ca412ea1",
-      "png_sha256": "13d656d6f08ca11a1a64763e93e84c6b9d6e7c113d1d1afff4afdfcce1a30423",
+      "source_svg_sha256": "781b2f904302aae253f0ca7fd594413665da732dbb31395b165281f8ca412ea1",
+      "svg_sha256": "8bdfd418d8511f462d83998c0f791d4ac7b03d91df6023f9cea648f54da177c4",
+      "png_sha256": "5f23ac562650e95437f9c8f8c2adc00286eb4acbb2ef8284ddeec29e981222a3",
       "art_sha256": "192b77549c6a07c23dd6b42ddfccbc07eddd884443a9db56755cbdc8480a303d",
-      "text_and_frame_identical": true
+      "text_and_frame_identical": false,
+      "illustration_identical": true
     },
     {
       "role": "blake",
-      "source_svg_sha256": "76e15c64504edc8d1854dedbe251a287d2affe161e619af0c912bc439a848039",
-      "svg_sha256": "aff2c2d23bc68a6fcfcba2c34e4214e4f5e0eac142fa02fc6df555e88e821620",
-      "png_sha256": "f8ab1726ed345f1991d316491d75286f8aa776142f5b2e587f91672e2ce0b2c8",
+      "source_svg_sha256": "aff2c2d23bc68a6fcfcba2c34e4214e4f5e0eac142fa02fc6df555e88e821620",
+      "svg_sha256": "94a68ae61c3c6327982385201da4deba07d4705bfcb3016f4dc0a1863ed86487",
+      "png_sha256": "da46c2e7135de57c81bc645bb9d71bebcf2e8afcd747f46f0b5ec12b9d085e34",
       "art_sha256": "3533f13bbe3204b0a649e4cc48e1e5411fd800c827358c50ba334aac25fd47ad",
-      "text_and_frame_identical": true
+      "text_and_frame_identical": false,
+      "illustration_identical": true
     },
     {
       "role": "baldwin",
-      "source_svg_sha256": "5df2fbeba2cf8b93429a7d5be960043451d9a22f7b453c05ed58e75be39ec8eb",
-      "svg_sha256": "980009e6325275011cf276a3b62e2cccae081a50679589c4cdab1de81a4b14cf",
-      "png_sha256": "22bdb318fc971197be1e452b92cca405fd71c56504ba2d5b53e62cf49f184097",
+      "source_svg_sha256": "980009e6325275011cf276a3b62e2cccae081a50679589c4cdab1de81a4b14cf",
+      "svg_sha256": "eee8110d183f6128613ba11938aaa2b52818f4f90268e1506797a0b9970899c2",
+      "png_sha256": "03f13b18459cba62bb0ea90413d08cdbeb369612e4f404b6e259e052d3582239",
       "art_sha256": "4de9f7758484cfa83f1f9cdce7a528a35f30e6633dbc25b71db7243196d3f83a",
-      "text_and_frame_identical": true
+      "text_and_frame_identical": false,
+      "illustration_identical": true
     },
     {
       "role": "bateson",
-      "source_svg_sha256": "07cdbcfa858eff1f0c7f30d698773d9cec5f1beeb6df7f2ba2f638338cdc71f5",
-      "svg_sha256": "79521a7d591f9fd5fee849c4445ac8203b1e12d95cd1abd8385202d6f816396c",
-      "png_sha256": "3afcfe84b2456c6fb70772ac515e8233899e82157a68dbe23dec48ca6531024d",
+      "source_svg_sha256": "79521a7d591f9fd5fee849c4445ac8203b1e12d95cd1abd8385202d6f816396c",
+      "svg_sha256": "eeb3fcdff5ac6637347b5869905c79149b2ca3f25025bdc95353ae8b79d0b49d",
+      "png_sha256": "c9585c48f46a3d619dd542ed8a4e383df06bd8b632ec46c6b5b81b0ac0957515",
       "art_sha256": "aafb1fe570fd109f7243816267938ec36b73893d17599ed181a4ac8a714809cb",
-      "text_and_frame_identical": true
+      "text_and_frame_identical": false,
+      "illustration_identical": true
     },
     {
       "role": "odysseus",
-      "source_svg_sha256": "9be7635ccf9b60178d3b9aa59a7d36334f4f1da7795308304d93a7bbb534447a",
-      "svg_sha256": "9b87ed1741b3753c197da522da4ba4c61bb470887bc34fca5f5b911cea042dbd",
-      "png_sha256": "682a8b0cbba7b4370f03e49c07d0b556aa83c728849e43f8d13217ad85c6eee5",
+      "source_svg_sha256": "9b87ed1741b3753c197da522da4ba4c61bb470887bc34fca5f5b911cea042dbd",
+      "svg_sha256": "9840f825651568870219e4a106b65ccc6b4c07ad627baa32396d4ae0aa1e3a38",
+      "png_sha256": "33f6af52364ef209e1935ae9079c24a6a3acad2f35bd242280f2aa1485474ad1",
       "art_sha256": "32bacfc56bf487a486a6cc9974b320ef5ac315eba5fe9d087ca26239f28fea40",
-      "text_and_frame_identical": true
+      "text_and_frame_identical": false,
+      "illustration_identical": true
     },
     {
       "role": "faceless-man",
-      "source_svg_sha256": "91d3040583317e66fffaf5fefdbd8e5e38e34cc6aa918fa02c6c7e0797cf027b",
-      "svg_sha256": "6577c0f3379c000ddc879ade5f3a27d7c2e7b277dcdcaad27c14a6e4da119955",
-      "png_sha256": "bc6a5728a5149c125b3c2eb6a3d793778bb33013cc6af2339b4e94af6f63d4f6",
+      "source_svg_sha256": "6577c0f3379c000ddc879ade5f3a27d7c2e7b277dcdcaad27c14a6e4da119955",
+      "svg_sha256": "5e9a60911d5ccc066fb52b57dd845339d0046f12673137e1cb05087ec465d805",
+      "png_sha256": "a085f9a8207239c83dec525fded66a7e81fce5c9b7c28ae8adb50bea6bdc584e",
       "art_sha256": "4fe0a1d93a2ad031ae393d567d588ffa84b9c2020b391df6378ff36db560acb6",
       "text_and_frame_identical": false,
-      "change": "Client Account Lead subtitle updated to VALAR DOHAERIS. All other SVG content is unchanged from the painted edition."
+      "illustration_identical": true
     }
   ],
   "checks": {
@@ -62,8 +67,8 @@
       546
     ],
     "motion_source_hashes_match": true,
-    "gif_frames": 54,
-    "gif_duration_ms": 18360,
-    "notes": "Updated Client Account Lead subtitle. Raster differences are confined to rows 192 to 222. The camera dial uses the six current fronts."
+    "gif_frames": 36,
+    "gif_duration_ms": 23700,
+    "notes": "Each front retains the painted illustration. The sleeve sits behind the frame. Each principle has a one-line heading and two lines of text. Gives and Gets each fit one line."
   }
 }
