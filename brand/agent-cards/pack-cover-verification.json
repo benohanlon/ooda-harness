@@ -1,10 +1,39 @@
 {
   "date": "2026-12-15",
-  "wrapper_master": "star-command-pack-cover.png",
-  "wrapper_sha256": "04ca3e4527879e481614f731b9c7713fcaa9c513b8b47e99566ce719ee8f0191",
-  "generator": "Built-in Imagegen, accepted painted bridge version 08; no regeneration during rollout.",
-  "method": "Native SVG composition; approved master embedded unchanged; output pixels outside the wrapper field copied exactly from each existing banner.",
-  "card_edition": "2026-12-v17-sleeved",
+  "revision": "09-colour-integrated-bridge",
+  "wrapper_sha256": "88e4069c28593b4d96baf19cd850073a42b9f19dfda9ca1541e767a501e2c347",
+  "exports": [
+    {
+      "file": "newsletter-cover.png",
+      "dimensions": [
+        1800,
+        900
+      ],
+      "sha256": "62ec575dea851b271b4005e2a9376b42202d3751867aa0f15e14354d3bd13eee",
+      "pixel_protected_from_x": 650,
+      "background": "preserved"
+    },
+    {
+      "file": "star-command-build-your-ai-team.png",
+      "dimensions": [
+        1800,
+        900
+      ],
+      "sha256": "abdab810b26908d77e79328f6f78edddab7a89b1bca889e105bd78a7033f7171",
+      "pixel_protected_from_x": null,
+      "background": "#0b1029"
+    },
+    {
+      "file": "profile-pack-cover-navy.png",
+      "dimensions": [
+        1773,
+        887
+      ],
+      "sha256": "b7f9fa137811cde3bd7c6cd4f7924fc994ca7220a9f57bdc13a6a069e74a5d88",
+      "pixel_protected_from_x": 615,
+      "background": "preserved"
+    }
+  ],
   "preserved_files": {
     "baldwin-front.png": "03f13b18459cba62bb0ea90413d08cdbeb369612e4f404b6e259e052d3582239",
     "baldwin-front.svg": "eee8110d183f6128613ba11938aaa2b52818f4f90268e1506797a0b9970899c2",
@@ -24,49 +53,6 @@
     "six-agent-cards.png": "f2da6253e670a15c0ffedaa4c00df23606539024acd4e30744a874342897e80f",
     "../../assets/roles/profile-packs.gif": "125015b35182e75dea59ea833090636e2674b350aeae3394932cb3ffc8057d99"
   },
-  "exports": [
-    {
-      "file": "newsletter-cover.png",
-      "width": 1800,
-      "height": 900,
-      "source_sha256": "e881b515df349a00ebd231747e88507cdfb6e5d37d985da861ca91e6ccb634f5",
-      "sha256": "0afcef6cb8ed5d73fb4e4846c378c7b5ececbb48fea0f1eb4a321920324fb3a6",
-      "pixel_identical_protected_region": [
-        650,
-        0,
-        1800,
-        900
-      ],
-      "cards_copy_and_marks_preserved": true
-    },
-    {
-      "file": "star-command-build-your-ai-team.png",
-      "width": 1800,
-      "height": 900,
-      "source_sha256": "7cb37eb1ecb618ec1801a60e0388f93e8a816ff9e436012519849f584708f3ed",
-      "sha256": "abbcfaa7f750afa0cadc8c5d30722cc7a79bc3b2dc1d8704797d569dceef35ae",
-      "pixel_identical_protected_region": [
-        650,
-        0,
-        1800,
-        900
-      ],
-      "cards_copy_and_marks_preserved": true
-    },
-    {
-      "file": "profile-pack-cover-navy.png",
-      "width": 1773,
-      "height": 887,
-      "source_sha256": "2f00197bf7a41e039001ac8ffd6ce842e6facffd9bb4ec46b36adb5852423d23",
-      "sha256": "c3c3f6c34d4fc06eb87099a7ed762f26c6ed49c9e628489319f1ed0cadb74a73",
-      "pixel_identical_protected_region": [
-        615,
-        0,
-        1773,
-        887
-      ],
-      "cards_copy_and_marks_preserved": true
-    }
-  ],
-  "limits": "Standalone wrapper is a flattened generated illustration. Composite SVGs preserve separate elements. No physical print or email-client delivery claim."
+  "method": "Built-in Imagegen colour/texture refinement; native SVG assembly preserves all non-wrapper image layers and wording. Website background changed to exact page navy. Newsletter/profile export pixels outside wrapper field preserved.",
+  "limits": "Flattened generated wrapper, with composition and letterforms visually checked; no pixel-identity claim for regenerated wrapper type."
 }
