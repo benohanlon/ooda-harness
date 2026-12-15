@@ -103,3 +103,7 @@ Credit Ben O'Hanlon and link to [OODA Harness](https://github.com/benohanlon/ood
 ## Star Command wrapper · 15 December 2026
 
 The accepted wrapper master is [star-command-pack-cover.png](star-command-pack-cover.png), with a reusable [SVG presentation](star-command-pack-cover.svg). Its source hash and output checks are in [pack-cover-verification.json](pack-cover-verification.json). The website/social composite is [star-command-build-your-ai-team.png](star-command-build-your-ai-team.png), with its [native SVG composition](star-command-build-your-ai-team.svg). The standalone master is a flattened illustration, including its lettering; the composite SVG keeps cards and promotional copy separate. This wrapper release preserves the v17 card edition, PDF, card gallery and motion.
+
+## Pack colour integration · 15 December 2026
+
+The current wrapper is revision 09. Stronger violet shadows, cyan scanning light and selective coral paint connect its existing fleet composition to the approved card and eye artwork. Red-orange title, gold seals, fleet and compact crew remain. The website compatibility banner uses exact page navy (#0b1029); the newsletter and profile compositions keep their existing grounds. Card masters, sleeves, wording and compatibility marks are unchanged.

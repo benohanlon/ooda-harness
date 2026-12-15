@@ -53,3 +53,7 @@ The complete download also contains `profile-packs.gif` at its root for local pl
 ## Star Command wrapper · 15 December 2026
 
 The [current wrapper](star-command-pack-cover.png) combines the approved retro space-age composition and red-orange title with the painted artwork family. The [compatibility banner](star-command-build-your-ai-team.png) and [newsletter cover](newsletter-cover.png) retain their existing card faces, sleeves and copy. Native SVG composites and the wrapper are included in the complete download. The six v17 cards, their PDF and the numbered gallery are unchanged. See [cover verification](pack-cover-verification.json).
+
+## Pack colour integration · 15 December 2026
+
+The current wrapper is revision 09. Stronger violet shadows, cyan scanning light and selective coral paint connect its existing fleet composition to the approved card and eye artwork. Red-orange title, gold seals, fleet and compact crew remain. The website compatibility banner uses exact page navy (#0b1029); the newsletter and profile compositions keep their existing grounds. Card masters, sleeves, wording and compatibility marks are unchanged.
