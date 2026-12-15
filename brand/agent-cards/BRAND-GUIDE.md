@@ -74,7 +74,7 @@ Metal and foil should explain a collectible object without competing with its in
 
 **Camera dial GIF**
 
-Turn the engraved function label and the card together under a fixed index. Open on recruitment. Show the outcome above the card and keep character names on the cards. Allow 2.5 seconds to read each function and 560 ms to turn to the next one. The first frame must work on its own in email. Link the GIF to the interactive collection and include a text link.
+Match the website’s 01–06 scale. Turn the numbers and grip together under the fixed orange index. Show the role on the card only. Open on recruitment. Show the outcome above the card and keep character names on the cards. Allow 2.5 seconds to read each function and 560 ms to turn to the next one. The first frame must work on its own in email. Link the GIF to the interactive collection and include a text link.
 
 ## Review and export
 

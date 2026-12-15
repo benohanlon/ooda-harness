@@ -16,8 +16,8 @@ const roles=[
 const W=840,H=624,S=2,w=W*S,h=H*S;
 const wrap=n=>(n%6+6)%6;
 const texture=async (s,W,H)=>sharp(Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="'+W*S+'" height="'+H*S+'" viewBox="0 0 '+W+' '+H+'">'+s+'</svg>')).ensureAlpha().raw().toBuffer();
-function type(t,cx,base,size,fill,space=0){
- const f=fonts['Anton-Regular'];
+function type(t,cx,base,size,fill,space=0,font='Anton-Regular'){
+ const f=fonts[font];
  const chars = [...t.replaceAll('’',"'")].map(c=>f[c.charCodeAt(0)]);
  const scale=size/42;
  let left=cx-(chars.reduce((s,g)=>s+g.width*scale+space,0)-space)/2;
@@ -35,12 +35,11 @@ for(let y=0;y<h;y++)for(let x=0;x<w;x++){
  const i=(y*w+x)*3;
  bg[i]=10+23*f;bg[i+1]=15+41*f;bg[i+2]=38+63*f;
 }
-const cards=[],labels=[],titles=[];
+const cards=[],titles=[];
 async function init(){
- for(const [id,label,title] of roles){
+ for(const [id,,title] of roles){
   cards.push(await sharp(root+id+'-front.png').resize(580,812).ensureAlpha().raw().toBuffer());
   titles.push(await texture(type(title,420,54,42,'#90e4ef'),840,64));
-  labels.push(await texture(type(label.toUpperCase(),183,34,28,'#ffdfaa',1.3),366,42));
  }
 }
 // Project each card onto a tangent plane. Invert the projection per column.
@@ -68,49 +67,38 @@ function faces(buf,pos){
   }
  }
 }
-// Use the same fractional role index for the barrel, engraved labels and knurling.
-function ring(buf,pos){
- const radius=393, step=.84, ribCount=30;
- for(let x=0;x<w;x++){
-  const dx=x/S-420;
-  if(Math.abs(dx)>=radius)continue;
-  const a=Math.asin(dx/radius), mark=a/step+pos, m=Math.round(mark), delta=mark-m;
-  const rib=(mark*ribCount%1+1)%1,light=.13+.87*Math.pow(Math.cos(a),1.85);
-  const spec=.62+.38*Math.cos(6*a+.86), edge=Math.min(1,(radius-Math.abs(dx))/12);
-  const cover=labels[wrap(m)],tx=Math.floor((183+delta*step*radius*1.02)*S);
-  for(let y=490*S;y<610*S;y++){
-   const v=y/S-490;
-   if((v<9||v>111)&&edge<.98 && (1-edge)**2+((v<9?9-v:v-111)/9)**2>1)continue;
-   let q=0;
-   if(v<3)q=v<1?92:40;
-   else if(v<68)q=14+v*.45+spec*10;
-   else if(v<71)q=v<69?122:6;
-   else if(v<115){
-    q=(rib<.32?6:rib<.45?184:rib<.59?107:rib<.79?58:29)*(.95+.27*spec)*(1-.56*(v-71)/44);
-    if(v<73)q*=1.35;
-   }else q=v<117?6:v<119?66:24;
-   const i=(y*w+x)*3;
-   q*=light;
-   buf[i]=Math.min(255,3+.78*q);buf[i+1]=Math.min(255,6+.94*q);buf[i+2]=Math.min(255,12+1.21*q);
-   if(v>=7&&v<49&&tx>=0&&tx<366*S)blend(buf,i,cover,((v-7)*S*366*S+tx)*4,Math.min(1,light*1.12)*Math.min(1,edge*1.1));
-   if(v>=48&&v<67){
-    const k=Math.round(delta*20),dist=Math.abs(delta*20-k);
-    const major=k===0, len=major?18:k%5===0?13:7;
-    if(v>=67-len&&dist<(major?.085:.043)){
-     const color=major?[255,152,64]:[169,196,226];
-     for(let c=0;c<3;c++)buf[i+c]=color[c]*light;
-    }
-   }
-  }
+// Use the same projected 01–06 scale, grip and fixed index as the website.
+async function ring(buf,pos){
+ const r=256, step=Math.PI/roles.length, x=m=>r+r*Math.sin((m-pos)*step);
+ const gradient=(name,vertical,stops)=>'<linearGradient id="'+name+'" x2="'+(vertical?0:1)+'" y2="'+(vertical?1:0)+'">'+stops.map(([offset,color,alpha=1])=>
+  '<stop offset="'+offset+'" stop-color="#'+color+'" stop-opacity="'+alpha+'"/>').join('')+'</linearGradient>';
+ const metal=gradient('metal',true,[[0,'8192b5'],[.03,'1b2542'],[.12,'070c1c'],[.48,'26334e'],[.49,'7685a1'],[.51,'040817'],[.54,'10182b'],[.57,'526484'],[.94,'141e34'],[.96,'070c19'],[1,'64769b']]);
+ const shade=gradient('shade',false,[[0,'02040a',.99],[.12,'030618',.47],[.35,'a5d9ff',.07],[.65,'031026',0],[.88,'030618',.47],[1,'02040a',.99]]);
+ const rect=(x,y,w,h,c)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`;
+ const shell='<rect width="512" height="72" rx="8" ry="16"';
+ let svg='<defs>'+metal+shade+'<clipPath id="edge">'+shell+'/></clipPath></defs><g transform="translate(36 491) scale(1.5)" clip-path="url(#edge)">'+shell+' fill="url(#metal)"/>';
+ const start=Math.ceil((pos-3)*10);
+ for(let i=start;i<start+60;i++){
+  const m=i/10, major=i%10===0, len=major?10:i%5===0?7:4;
+  svg+=rect(Math.round(x(m)),35-len,major?2:1,len,major?'#ecf6ff':'#9eacc4');
+  if(!major)continue;
+  const fill=m===Math.round(pos)?'#ffab5d':'#ecf6ff';
+  const text=String(wrap(m)+1).padStart(2,'0');
+  svg+=`<g transform="translate(${x(m)} 21) scale(${Math.cos((m-pos)*step)} 1)" stroke="${fill}" stroke-width="2.3">${type(text,0,0,16,fill,0,'IBMPlexMono-Regular')}</g>`;
  }
- for(let y=0;y<12*S;y++)for(let x=-12*S+y;x<=12*S-y;x++){
-   const i=(((486*S+y)*w)+420*S+x)*3;
-   buf[i]=255;buf[i+1]=152;buf[i+2]=70;
+ const ribs=Math.round(r*step/8);
+ for(let i=Math.ceil((pos-3)*ribs);i<(pos+3)*ribs;i++){
+  const left=x(i/ribs),width=x((i+1)/ribs)-left;
+  if(width<=0)continue;
+  svg+=rect(left,39,width*.42,29,'#040715')+rect(left+width*.42,40,width*.13,27,'#a0b6d5')+rect(left+width*.8,40,width*.2,28,'#10172d');
  }
+ svg+=shell+' fill="url(#shade)"/><path d="M250 0h12l-6 7z" fill="#ff9847"/></g>';
+ const dial=await texture(svg,W,H);
+ for(let i=w*491*S;i<w*600*S;i++)blend(buf,i*3,dial,i*4);
 }
 async function render(pos){
  const buf=Buffer.from(bg),nearest=Math.round(pos),delta=pos-nearest;
- faces(buf,pos);ring(buf,pos);
+ faces(buf,pos);await ring(buf,pos);
  const title=titles[wrap(nearest)],alpha=1-Math.abs(delta)**2*4;
  for(let i=0;i<w*64*S;i++)blend(buf,i*3,title,i*4,1,alpha);
  return sharp(buf,{raw:{width:w,height:h,channels:3}}).resize(W,H).raw().toBuffer();

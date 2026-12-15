@@ -11,7 +11,7 @@
   "motion": {
     "file": "profile-packs.gif",
     "source": "render-motion.cjs",
-    "purpose": "The lens dial identifies each function as its card turns into view.",
+    "purpose": "The numbered lens dial tracks the six cards in the same order as the website.",
     "repository_file": "../../assets/roles/profile-packs.gif"
   },
   "approval_basis": "Ben approved the painted space experiment and requested all cards, harness and card brand kit updated on 10 December 2026.",

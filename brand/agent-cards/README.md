@@ -36,7 +36,7 @@ Credit Ben O’Hanlon and link to [OODA Harness](https://github.com/benohanlon/o
 
 The [newsletter cover](newsletter-cover.png) introduces the pack. The [camera dial](https://github.com/benohanlon/ooda-harness/blob/main/assets/roles/profile-packs.gif) turns through the six functions. Each role stays in focus for 2.5 seconds.
 
-To rebuild the GIF from the PNG fronts, install Node.js and run `npm install --no-save sharp@0.35.5` followed by `node render-motion.cjs` in this directory. The renderer writes the GIF, manifest and proofs to `motion-render/`. The dial uses [Anton glyph outlines](dial-glyphs.json) under the [Open Font License](Anton-OFL.txt).
+To rebuild the GIF from the PNG fronts, install Node.js and run `npm install --no-save sharp@0.35.5` followed by `node render-motion.cjs` in this directory. The renderer writes the GIF, manifest and proofs to `motion-render/`. The [glyph outlines](dial-glyphs.json) use [Anton](Anton-OFL.txt) for the outcome and [IBM Plex Mono](IBMPlexMono-OFL.txt) for the 01–06 dial. Both are licensed under the SIL Open Font License.
 
 The complete ZIP contains fronts, PDF, guide, palettes, layout contracts, cover, GIF, motion source and permission. It does not bundle proprietary fonts. Existing card credits above still apply. Colour and frame references are an adaptation; no affiliation with Wizards of the Coast, Hermes or Nous Research is implied.
 
