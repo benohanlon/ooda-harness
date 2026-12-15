@@ -1,6 +1,6 @@
 {
   "edition": "December 2026",
-  "card_master": "v16-painted (v15 frame and wording)",
+  "card_master": "2026-12-v17-sleeved",
   "guide": "BRAND-GUIDE.md",
   "front_count": 6,
   "cover": {
@@ -10,11 +10,12 @@
   },
   "motion": {
     "file": "profile-packs.gif",
-    "source": "render-motion.py",
-    "purpose": "Recognise and choose roles; follow the linked collection for details",
-    "repository_file": "../../assets/roles/profile-packs.gif"
+    "source": "render-motion.cjs",
+    "purpose": "The numbered lens dial tracks the six cards in the same order as the website.",
+    "repository_file": "../../assets/roles/profile-packs.gif",
+    "labels": "carousel.json"
   },
-  "approval_basis": "Ben approved the painted space experiment and requested all cards, harness and card brand kit updated on 10 December 2026.",
+  "approval_basis": "15 December 2026. Six sleeved cards, compact typography and a card-width numbered dial.",
   "limits": "No physical print, unfamiliar-reader or cross-email-client validation.",
   "verification": "artwork-verification.json"
 }

@@ -1,6 +1,6 @@
 {
-  "edition": "2026-12-v16-painted",
-  "date": "2026-12-10",
+  "edition": "2026-12-v17-sleeved",
+  "date": "2026-12-15",
   "scope": "Presentation fronts for existing functional role definitions; no performance ratings or runtime installation.",
   "cards": [
     {
@@ -10,21 +10,21 @@
       "specialism": "CLIENT-LED",
       "abilities": [
         {
-          "name": "UNDERSTAND THE PROBLEMS THEY WANT TO SOLVE",
-          "description": "Understand the organisation, the people making the decision and what they are trying to accomplish."
+          "name": "Understand the problems they want to solve",
+          "description": "Find out who makes the hiring decision, what they need and how they’ll judge success."
         },
         {
-          "name": "CONNECT YOUR WORK TO THEIR DESIRED OUTCOMES",
-          "description": "Draw from your body of work to show how you could contribute, with evidence that makes the value credible."
+          "name": "Connect the work to outcomes that matter",
+          "description": "Show how you solved a similar problem and what changed as a result. Back it up with evidence."
         }
       ],
-      "gives": "Tailored applications, cover letters and résumés.",
-      "gets": "Alerts, triggers, emails and social intelligence.",
+      "gives": "CVs, applications and speculative cover letters",
+      "gets": "Alerts, triggers, emails and social intelligence",
       "guide_url": "https://github.com/benohanlon/ooda-harness/blob/main/roles/client-side-search-consultant.md#try-harry-on-one-company",
       "png": "harry-front.png",
       "svg": "harry-front.svg",
       "role_source": "../../roles/client-side-search-consultant.md",
-      "sha256": "13d656d6f08ca11a1a64763e93e84c6b9d6e7c113d1d1afff4afdfcce1a30423"
+      "sha256": "5f23ac562650e95437f9c8f8c2adc00286eb4acbb2ef8284ddeec29e981222a3"
     },
     {
       "id": "baldwin",
@@ -33,21 +33,21 @@
       "specialism": "OODA LOOPS",
       "abilities": [
         {
-          "name": "METACOGNITION",
-          "description": "Examine how the team thinks, decides and learns. Challenge assumptions, connect insights across roles and improve the approach."
+          "name": "Metacognition",
+          "description": "Challenge assumptions, compare what your team has learnt and change course when needed."
         },
         {
-          "name": "AGENTIC TEAM & FLEET MANAGEMENT",
-          "description": "Coordinate agents across projects. Keep ownership, progress, dependencies and blockers aligned with your intended outcomes."
+          "name": "Agentic team & fleet management",
+          "description": "Track who owns each task, what’s blocking progress and which decisions need your attention."
         }
       ],
-      "gives": "Briefings, project management and team operations.",
-      "gets": "Priorities, updates, issues, tasks and results.",
+      "gives": "Briefings, priorities and project updates",
+      "gets": "Team reports, deadlines and commitments",
       "guide_url": "https://github.com/benohanlon/ooda-harness/blob/main/roles/chief-of-staff.md",
       "png": "baldwin-front.png",
       "svg": "baldwin-front.svg",
       "role_source": "../../roles/chief-of-staff.md",
-      "sha256": "22bdb318fc971197be1e452b92cca405fd71c56504ba2d5b53e62cf49f184097"
+      "sha256": "03f13b18459cba62bb0ea90413d08cdbeb369612e4f404b6e259e052d3582239"
     },
     {
       "id": "bateson",
@@ -56,21 +56,21 @@
       "specialism": "ECOLOGY OF MIND",
       "abilities": [
         {
-          "name": "THEORY OF MIND & WORLD MODELLING",
-          "description": "Investigate how people make sense of the world, and how perspectives, relationships and circumstances shape their decisions."
+          "name": "Theory of mind & world modelling",
+          "description": "Check your assumptions about what people want against what they say and the choices they make."
         },
         {
-          "name": "OPERATING ACROSS DECISION CYCLES",
-          "description": "Use that understanding to inform when and how to act. Observe responses, test your interpretation and revise the approach."
+          "name": "Operating inside decision cycles",
+          "description": "Identify who can act, when they’ll decide and what could change their minds."
         }
       ],
-      "gives": "Research briefs, evidence reviews and recommendations.",
-      "gets": "Questions, sources, prior findings and feedback.",
+      "gives": "Research briefs and recommendations",
+      "gets": "Questions, sources, prior findings and feedback",
       "guide_url": "https://github.com/benohanlon/ooda-harness/blob/main/roles/research-lead.md",
       "png": "bateson-front.png",
       "svg": "bateson-front.svg",
       "role_source": "../../roles/research-lead.md",
-      "sha256": "3afcfe84b2456c6fb70772ac515e8233899e82157a68dbe23dec48ca6531024d"
+      "sha256": "c9585c48f46a3d619dd542ed8a4e383df06bd8b632ec46c6b5b81b0ac0957515"
     },
     {
       "id": "blake",
@@ -79,21 +79,21 @@
       "specialism": "ALWAYS BE CLOSING",
       "abilities": [
         {
-          "name": "WINNERS PUT UP THE NUMBERS",
-          "description": "Turn your contribution into worthwhile business. Shape offers around desired outcomes and help you pitch, negotiate and close."
+          "name": "Winners put up the numbers",
+          "description": "Show a client or funder what your work could deliver. Put a price on it and make the case."
         },
         {
-          "name": "RELATIONAL CAPITAL",
-          "description": "Earn trust by being useful. Develop reciprocal relationships, introductions and a reputation for following through."
+          "name": "Relational capital",
+          "description": "Build trust through useful introductions and follow through on your commitments."
         }
       ],
-      "gives": "Offers, outreach, pitches and proposals.",
-      "gets": "Leads, triggers, emails and relationship intelligence.",
+      "gives": "Offers, outreach, pitches and proposals",
+      "gets": "Leads, introductions and funding calls",
       "guide_url": "https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md",
       "png": "blake-front.png",
       "svg": "blake-front.svg",
       "role_source": "../../roles/head-of-business-development.md",
-      "sha256": "f8ab1726ed345f1991d316491d75286f8aa776142f5b2e587f91672e2ce0b2c8"
+      "sha256": "da46c2e7135de57c81bc645bb9d71bebcf2e8afcd747f46f0b5ec12b9d085e34"
     },
     {
       "id": "odysseus",
@@ -102,50 +102,50 @@
       "specialism": "EXTENDED CAPABILITIES",
       "abilities": [
         {
-          "name": "MAXIMISING FREEDOM OF ACTION",
-          "description": "Keep your options open. Reduce technical friction, preserve the ability to change course and keep the harness dependable."
+          "name": "Maximising freedom of action",
+          "description": "Build tools your team can reuse and keep the option to switch models as your needs change."
         },
         {
-          "name": "PROTECT THE MEANS OF COGNITION",
-          "description": "Keep tools, methods and memory under your control. Preserve private context, portability and recovery as the harness changes."
+          "name": "Protect the means of cognition",
+          "description": "Keep your methods, memory and tools under your control so you can recover if you lose access."
         }
       ],
-      "gives": "Tools, integrations, automations and repairs.",
-      "gets": "Feature requests, issues, logs and release notes.",
+      "gives": "Tools, integrations, automations and repairs",
+      "gets": "Feature requests, issues, logs and release notes",
       "guide_url": "https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-harness-engineering.md",
       "png": "odysseus-front.png",
       "svg": "odysseus-front.svg",
       "role_source": "../../roles/head-of-harness-engineering.md",
-      "sha256": "682a8b0cbba7b4370f03e49c07d0b556aa83c728849e43f8d13217ad85c6eee5"
+      "sha256": "33f6af52364ef209e1935ae9079c24a6a3acad2f35bd242280f2aa1485474ad1"
     },
     {
       "id": "faceless-man",
       "name": "FACELESS MAN",
       "role": "CLIENT ACCOUNT LEAD",
-      "specialism": "ONE INSTANCE PER CLIENT",
+      "specialism": "VALAR DOHAERIS",
       "abilities": [
         {
-          "name": "NUMBERS BEFORE STRATEGY",
-          "description": "Understand the problems the client wants to solve and their desired outcomes. Agree how success will be recognised."
+          "name": "Numbers before strategy",
+          "description": "Agree which results matter to your client and how you’ll measure them before you plan the work."
         },
         {
-          "name": "INTERFACE FOR IMPACT",
-          "description": "Carry client context across your team. Coordinate commitments and check that the work delivers outcomes the client values."
+          "name": "Interface for impact",
+          "description": "Keep your team up to date on client priorities and check that the work delivers what you agreed."
         }
       ],
-      "gives": "Client updates, briefs and project coordination.",
-      "gets": "Client requests, feedback and project updates.",
+      "gives": "Client updates, briefs and project coordination",
+      "gets": "Client requests, feedback and project updates",
       "guide_url": "https://github.com/benohanlon/ooda-harness/blob/main/roles/client-account-lead.md",
       "png": "faceless-man-front.png",
       "svg": "faceless-man-front.svg",
       "role_source": "../../roles/client-account-lead.md",
-      "sha256": "82d5f160a94816ebebedef8fa1ed55fe22fbaf0f39bb57e77eda44e30f85da1e"
+      "sha256": "a085f9a8207239c83dec525fded66a7e81fce5c9b7c28ae8adb50bea6bdc584e"
     }
   ],
   "artwork": {
     "edition": "Painted space · December 2026",
     "approval": "Ben: “love it, let’s update all”; “inc in harness and brandkit for ards?”",
-    "scope": "Illustration layers only. v15 frame, typography, wording and colour families preserved.",
+    "scope": "Painted fronts with a removable clear sleeve. Two sentence-case headings, two lines of detail each and one line per exchange.",
     "reference": "https://magic.wizards.com/en/products/edge-of-eternities",
     "method": "AI-assisted painted illustrations; native SVG assembly and PNG rendering."
   }

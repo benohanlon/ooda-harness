@@ -1,4 +1,4 @@
-![HARRY — RECRUITER. UNDERSTAND THE PROBLEMS THEY WANT TO SOLVE. CONNECT YOUR WORK TO THEIR DESIRED OUTCOMES.](../brand/agent-cards/harry-front.png)
+![HARRY — RECRUITER. Understand the problems they want to solve. Connect the work to outcomes that matter.](../brand/agent-cards/harry-front.png)
 
 # Client-Side Search Consultant
 
