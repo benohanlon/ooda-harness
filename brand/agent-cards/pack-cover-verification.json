@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-15",
+  "wrapper_master": "star-command-pack-cover.png",
+  "wrapper_sha256": "04ca3e4527879e481614f731b9c7713fcaa9c513b8b47e99566ce719ee8f0191",
+  "generator": "Built-in Imagegen, accepted painted bridge version 08; no regeneration during rollout.",
+  "method": "Native SVG composition; approved master embedded unchanged; output pixels outside the wrapper field copied exactly from each existing banner.",
+  "card_edition": "2026-12-v17-sleeved",
+  "preserved_files": {
+    "baldwin-front.png": "03f13b18459cba62bb0ea90413d08cdbeb369612e4f404b6e259e052d3582239",
+    "baldwin-front.svg": "eee8110d183f6128613ba11938aaa2b52818f4f90268e1506797a0b9970899c2",
+    "bateson-front.png": "c9585c48f46a3d619dd542ed8a4e383df06bd8b632ec46c6b5b81b0ac0957515",
+    "bateson-front.svg": "eeb3fcdff5ac6637347b5869905c79149b2ca3f25025bdc95353ae8b79d0b49d",
+    "blake-front.png": "da46c2e7135de57c81bc645bb9d71bebcf2e8afcd747f46f0b5ec12b9d085e34",
+    "blake-front.svg": "94a68ae61c3c6327982385201da4deba07d4705bfcb3016f4dc0a1863ed86487",
+    "cards.json": "d4d6c705fca7bd1d41daf639d0b93df9d46dfd6037fbfcc166de2790905d5c29",
+    "faceless-man-front.png": "a085f9a8207239c83dec525fded66a7e81fce5c9b7c28ae8adb50bea6bdc584e",
+    "faceless-man-front.svg": "5e9a60911d5ccc066fb52b57dd845339d0046f12673137e1cb05087ec465d805",
+    "harry-front.png": "5f23ac562650e95437f9c8f8c2adc00286eb4acbb2ef8284ddeec29e981222a3",
+    "harry-front.svg": "8bdfd418d8511f462d83998c0f791d4ac7b03d91df6023f9cea648f54da177c4",
+    "motion-manifest.json": "3cc5ec144d5fc8f3cb0ebb6d305cc98cdaf8283d46d03c65df248ec17f4e5626",
+    "odysseus-front.png": "33f6af52364ef209e1935ae9079c24a6a3acad2f35bd242280f2aa1485474ad1",
+    "odysseus-front.svg": "9840f825651568870219e4a106b65ccc6b4c07ad627baa32396d4ae0aa1e3a38",
+    "six-agent-cards.pdf": "cfb53cd28b424bc1245f7fdb57da88baf985e6502670d018b2fe0bfaa0196d93",
+    "six-agent-cards.png": "f2da6253e670a15c0ffedaa4c00df23606539024acd4e30744a874342897e80f",
+    "../../assets/roles/profile-packs.gif": "125015b35182e75dea59ea833090636e2674b350aeae3394932cb3ffc8057d99"
+  },
+  "exports": [
+    {
+      "file": "newsletter-cover.png",
+      "width": 1800,
+      "height": 900,
+      "source_sha256": "e881b515df349a00ebd231747e88507cdfb6e5d37d985da861ca91e6ccb634f5",
+      "sha256": "0afcef6cb8ed5d73fb4e4846c378c7b5ececbb48fea0f1eb4a321920324fb3a6",
+      "pixel_identical_protected_region": [
+        650,
+        0,
+        1800,
+        900
+      ],
+      "cards_copy_and_marks_preserved": true
+    },
+    {
+      "file": "star-command-build-your-ai-team.png",
+      "width": 1800,
+      "height": 900,
+      "source_sha256": "7cb37eb1ecb618ec1801a60e0388f93e8a816ff9e436012519849f584708f3ed",
+      "sha256": "abbcfaa7f750afa0cadc8c5d30722cc7a79bc3b2dc1d8704797d569dceef35ae",
+      "pixel_identical_protected_region": [
+        650,
+        0,
+        1800,
+        900
+      ],
+      "cards_copy_and_marks_preserved": true
+    },
+    {
+      "file": "profile-pack-cover-navy.png",
+      "width": 1773,
+      "height": 887,
+      "source_sha256": "2f00197bf7a41e039001ac8ffd6ce842e6facffd9bb4ec46b36adb5852423d23",
+      "sha256": "c3c3f6c34d4fc06eb87099a7ed762f26c6ed49c9e628489319f1ed0cadb74a73",
+      "pixel_identical_protected_region": [
+        615,
+        0,
+        1773,
+        887
+      ],
+      "cards_copy_and_marks_preserved": true
+    }
+  ],
+  "limits": "Standalone wrapper is a flattened generated illustration. Composite SVGs preserve separate elements. No physical print or email-client delivery claim."
+}

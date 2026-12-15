@@ -35,7 +35,7 @@ These assignments adapt Magic's established colour language for presentation, no
 | Odysseus | Blue | `#286E9F` | `#286E9F` | Understanding, adaptation and dependable capability |
 | Faceless Man | White / Black | `#DED8BD` | `#29262E` | Service, commitments and client discretion |
 
-`families.json` and `colour-basis.json` preserve the detailed palette and rationale. Colour-pair marks support recognition; they do not grant permissions. Do not replace the chosen family system with a uniform green/gold outer rim. Promotional packaging retains emerald foil, antique gold, a holographic compass seal and a dark felt ground. Its illustration uses the same vivid painted space palette as the cards.
+`families.json` and `colour-basis.json` preserve the detailed palette and rationale. Colour-pair marks support recognition; they do not grant permissions. Do not replace the chosen family system with a uniform green/gold outer rim. The current Star Command wrapper uses dark navy foil, warm gold details and red-orange angular cinema lettering. Its monumental planet, scanning fleet and compact crew combine a retro space-age composition with the collection’s angular painted shapes, indigo/violet shadows and selective cyan/coral light. Keep the existing card faces, sleeves, compatibility marks, promotional wording and ground when replacing the wrapper in an established composite. Earlier emerald-wrapper exports remain historical.
 
 ## Geometry and typography
 
@@ -99,3 +99,7 @@ Ben's verbatim corrections govern this collection. Published-source design revie
 Official reference fronts were examined from [Magic's 30th-anniversary article](https://magic.wizards.com/en/news/announcements/celebrate-30-years-magic-gathering-30th-anniversary-edition-2022-10-04) and the official Niambi, Teferi and Llanowar image assets. [Making Magic: Pie Fights](https://magic.wizards.com/en/news/making-magic/pie-fights-2016-11-14) supplies colour-philosophy context. The lesson is coherent relationships and differentiated families, not copying gameplay or filling every space with decoration.
 
 Credit Ben O'Hanlon and link to [OODA Harness](https://github.com/benohanlon/ooda-harness) when sharing. Preserve the existing artwork/character credits and [artwork permission](https://github.com/benohanlon/ooda-harness/blob/main/LICENSE). This kit is not official Magic, Hermes or Nous Research branding.
+
+## Star Command wrapper · 15 December 2026
+
+The accepted wrapper master is [star-command-pack-cover.png](star-command-pack-cover.png), with a reusable [SVG presentation](star-command-pack-cover.svg). Its source hash and output checks are in [pack-cover-verification.json](pack-cover-verification.json). The website/social composite is [star-command-build-your-ai-team.png](star-command-build-your-ai-team.png), with its [native SVG composition](star-command-build-your-ai-team.svg). The standalone master is a flattened illustration, including its lettering; the composite SVG keeps cards and promotional copy separate. This wrapper release preserves the v17 card edition, PDF, card gallery and motion.

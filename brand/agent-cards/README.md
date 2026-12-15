@@ -49,3 +49,7 @@ All six fronts retain their painted illustrations and frames. The 15 December ed
 **Valar Dohaeris** is the Faceless Man’s motto. The [role guide](https://github.com/benohanlon/ooda-harness/blob/main/roles/client-account-lead.md) explains how to assign one lead per client.
 
 The complete download also contains `profile-packs.gif` at its root for local playback. Role, setup, permission and full-download links open the maintained GitHub repository.
+
+## Star Command wrapper · 15 December 2026
+
+The [current wrapper](star-command-pack-cover.png) combines the approved retro space-age composition and red-orange title with the painted artwork family. The [compatibility banner](star-command-build-your-ai-team.png) and [newsletter cover](newsletter-cover.png) retain their existing card faces, sleeves and copy. Native SVG composites and the wrapper are included in the complete download. The six v17 cards, their PDF and the numbered gallery are unchanged. See [cover verification](pack-cover-verification.json).

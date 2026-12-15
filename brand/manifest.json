@@ -408,6 +408,11 @@
     "manifest": "brand/agent-cards/cards.json",
     "guide": "brand/agent-cards/BRAND-GUIDE.md",
     "kit": "brand/agent-cards/card-brand-kit-december.zip",
-    "note": "Separate current portrait edition; kit 2.2 assets and hashes above remain historical."
+    "note": "Separate current portrait edition; kit 2.2 assets and hashes above remain historical.",
+    "pack_cover": {
+      "revision": "2026-12-15-painted-retro-space-age",
+      "source": "brand/agent-cards/star-command-pack-cover.png",
+      "verification": "brand/agent-cards/pack-cover-verification.json"
+    }
   }
 }
