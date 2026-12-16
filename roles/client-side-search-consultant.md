@@ -2,6 +2,8 @@
 
 # Client-Side Search Consultant
 
+[All six profiles](../ROLES.md#meet-the-team)
+
 ## Definition
 
 A client-side search consultant represents an executive in the market for senior appointments, including mandates that take shape before a formal search. A team may feel the need for leadership before a sponsor is ready to make the case. Approvers decide whether to back the appointment. Recruiters and introducers can open doors and put their credibility behind a candidate. The consultant assesses what the organisation needs, what the executive can deliver and whether the appointment would give them the authority and resources to do it.

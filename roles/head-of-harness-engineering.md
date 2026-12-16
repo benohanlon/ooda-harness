@@ -2,6 +2,8 @@
 
 # Head of Harness Engineering
 
+[All six profiles](../ROLES.md#meet-the-team)
+
 ## Definition
 
 A head of harness engineering owns the technical design, integration and upkeep of the harness for the sovereign and their team. Role leads decide what their workflows need. Users show where the work stalls, and maintainers need to be able to diagnose, update and recover it. Engineering weighs those needs when deciding what to reuse, adapt or build. A provider change, failed handoff or recurring workaround can shift that decision. The role checks the result where people actually use it and carries the change through to a maintainable handover.

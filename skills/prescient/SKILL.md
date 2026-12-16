@@ -5,6 +5,8 @@ description: Run a PRESCIENT Narrative Assessment Report on a blockchain or deve
 
 # PRESCIENT
 
+[Browse the latest OODA skills on GitHub](https://github.com/benohanlon/ooda-harness/blob/main/SKILLS.md)
+
 Identify the belief that most shapes how people see an ecosystem, what sustains it, and where the evidence cuts against it. Keep what the project says, what participants believe, and what can be independently observed distinct throughout the report.
 
 1. **Set the scope.** Identify the ecosystem, the decision the assessment informs, the review window and the as-of date. Distinguish the protocol, token, foundation and connected products where those boundaries change the answer. If the timeframe is implicit, state the one you chose.

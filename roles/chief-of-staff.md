@@ -2,6 +2,8 @@
 
 # Chief of Staff
 
+[All six profiles](../ROLES.md#meet-the-team)
+
 ## Definition
 
 A chief of staff is the principal’s trusted adviser and interface to the team. The role maintains situational awareness across priorities, commitments and dependencies, coordinates specialists, and follows through on decisions. In an agentic team, that includes fleet management for subagents. The principal sets direction and retains consequential decisions. Specialists bring their judgement and own delivery in their domains. When evidence changes, priorities conflict or a commitment slips, the chief of staff brings the right people together and brings the principal the choices that require their judgement. The role uses metacognition to examine how the team reached its conclusions and adjust its approach as evidence and responses come in.

@@ -2,6 +2,8 @@
 
 # Head of Business Development
 
+[All six profiles](../ROLES.md#meet-the-team)
+
 ## Definition
 
 A head of business development is accountable for developing client work, partnerships and funding that advance the organisation or principal they serve. Buyers need confidence that an offer will solve a problem worth paying for. Partners look for a contribution that advances a shared aim. Funders weigh fit, evidence and delivery risk. Connectors can open doors and put their credibility behind an introduction. The role finds opportunities where those interests align and carries them through to commercial decisions and results.

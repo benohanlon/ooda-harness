@@ -1,5 +1,26 @@
 # Roles
 
+## Meet the team
+
+Choose a name in the table below. Give your AI the profile, your question and the material it needs. For a first task, [try a prompt](README.md#try-a-role-in-your-usual-ai).
+
+<p align="center">
+  <img src="brand/agent-cards/six-agent-cards.png" width="480" alt="The six Star Command cards for Harry, Blake, Baldwin, Bateson, Odysseus and the Faceless Man">
+</p>
+
+| Profile | What do you want to do? |
+| --- | --- |
+| [Harry · Recruiter](roles/client-side-search-consultant.md) | Find out where you could help a company before it advertises a job. |
+| [Blake · Business development](roles/head-of-business-development.md) | Find prospective clients or assess a funding opportunity. |
+| [Baldwin · Chief of Staff](roles/chief-of-staff.md) | See which decisions need your attention across projects. |
+| [Bateson · Research Lead](roles/research-lead.md) | Investigate a question and weigh the evidence. |
+| [Odysseus · Harness Engineering](roles/head-of-harness-engineering.md) | Build and maintain your AI setup. |
+| [Faceless Man · Client Account Lead](roles/client-account-lead.md) | Track what you’ve promised a client across their projects. |
+
+[All roles and responsibilities](#agreed-responsibilities) · [Browse skills](SKILLS.md) · [Download the cards and artwork](brand/agent-cards/README.md) · [Back to OODA](README.md)
+
+## Shared role definitions
+
 Roles carry continuing responsibility for outcomes. This directory summarises the shared role types in OODA Harness. The [common operating contract](docs/operating-contract.md) and [role template](roles/ROLE-TEMPLATE.md) supply the shared method and structure. [Chief of Staff](roles/chief-of-staff.md), [Client-Side Search Consultant](roles/client-side-search-consultant.md), [Head of Business Development](roles/head-of-business-development.md), [Research Lead](roles/research-lead.md) and [Head of Harness Engineering](roles/head-of-harness-engineering.md) are accepted reusable references for private specialisation. Other role definitions retain their recorded status. Loading, paired execution and comparative benefit require evidence from the particular deployment; this catalogue does not establish them.
 
 The [README](README.md) introduces the wider operating model. The [ecology of mind](docs/ecology-of-mind.md) explains the atomic role, its constituent contributions and the wider feedback circuit. [SKILLS.md](SKILLS.md) maps shared methods and their implementation status.

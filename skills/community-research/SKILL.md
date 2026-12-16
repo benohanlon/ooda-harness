@@ -5,6 +5,8 @@ description: Investigate what practitioners and communities say about a harness-
 
 # Community Research
 
+[Browse the latest OODA skills on GitHub](https://github.com/benohanlon/ooda-harness/blob/main/SKILLS.md)
+
 Answer a bounded harness-engineering question using relevant practitioner discussions, primary resources and contrary evidence. Use for requests such as “What does the community say?” about agent roles, evaluations, skills, context, memory or runtime methods. Any assigned role may use it. Research Lead maintains the method.
 
 ## Inputs and scope

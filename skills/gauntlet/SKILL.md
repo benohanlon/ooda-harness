@@ -5,6 +5,8 @@ description: Run Gauntlet at a work checkpoint to check how a multi-part deliver
 
 # Gauntlet
 
+[Browse the latest OODA skills on GitHub](https://github.com/benohanlon/ooda-harness/blob/main/SKILLS.md)
+
 Review a defined checkpoint in a build or a completed run. Find where the work followed, missed or misapplied the brief, feedback and evidence. Protect what worked before improving the next iteration. Choose review sections from the actual work and its dependencies. For designing a standalone challenge, see [Gauntlets](../../docs/gauntlets.md).
 
 Use [Sense of Taste](../sense-of-taste/SKILL.md) for the judgement in each review. [Freshness Check](../freshness-check/SKILL.md) can recover an assignment's current state when needed. Use the applicable harness guidance, selected role and domain methods. For prose, reviewers and parent use [Writing and Editing](../writing-and-editing/SKILL.md) and read the [Writing and Editorial Standards](../writing-and-editing/references/EDITORIAL-STANDARDS.md).

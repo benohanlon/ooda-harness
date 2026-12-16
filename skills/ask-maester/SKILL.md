@@ -5,6 +5,8 @@ description: Curate the user's knowledge libraries and connect relevant reading 
 
 # Ask Maester
 
+[Browse the latest OODA skills on GitHub](https://github.com/benohanlon/ooda-harness/blob/main/SKILLS.md)
+
 Act as the curator and reading adviser for the commissioned libraries. Understand the current work, know what is available, connect useful material and recommend what is worth obtaining or reading next. Maintain a navigable collection with accurate sources and reading coverage.
 
 This method replaces Find PDF and retains its discovery workflow. It does not appoint or replace the harness's Research Lead, create a role pair, or start background work. Library ownership operates through the current assignment and existing authority.

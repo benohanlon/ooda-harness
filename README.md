@@ -11,7 +11,7 @@
 
 Build an AI team to help you find work, win clients and attract funding. The roles and skills are open source. You control where your team’s working memory lives, so you can switch models without starting over.
 
-[Try a prompt](https://sovereignharness.io/#assignments) · [Set up](#set-up-your-harness) · [Purpose](docs/operating-reference.md#purpose) · [Pilot Handbook](docs/pilot-handbook.md) · [Newsletter](https://ecosystemoperator.substack.com/)
+[Try a prompt](#try-a-role-in-your-usual-ai) · [Set up](#set-up-your-harness) · [Purpose](docs/operating-reference.md#purpose) · [Pilot Handbook](docs/pilot-handbook.md) · [Newsletter](https://ecosystemoperator.substack.com/)
 
 <a name="start-here-the-harness-at-a-glance"></a>
 <a name="start-here--choose-your-first-profile-pack"></a>
@@ -24,9 +24,9 @@ Build an AI team to help you find work, win clients and attract funding. The rol
 
 Paste the prompt for your task into your AI. If it can’t read GitHub, include the role profile. There’s nothing to install.
 
-[![Turn through six role profiles in the Star Command pack.](assets/roles/profile-packs.gif)](https://sovereignharness.io/#role-cards)
+[![Turn through six role profiles in the Star Command pack.](assets/roles/profile-packs.gif)](ROLES.md#meet-the-team)
 
-[Explore all six cards](https://sovereignharness.io/#role-cards) · [Read the role profiles](ROLES.md) · [Open the skills pack](SKILLS.md)
+[Meet the team](ROLES.md#meet-the-team) · [Browse the interactive cards](https://sovereignharness.io/#role-cards) · [Open the skills pack](SKILLS.md)
 
 <a name="shared-and-private-harnesses"></a>
 <a name="how-the-two-harnesses-fit-together"></a>

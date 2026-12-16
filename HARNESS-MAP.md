@@ -120,6 +120,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
 | Look up a harness term | [Glossary](docs/glossary.md): OODA, enabling constraints, building blocks, source authority and assembly. |
 | Work in this repository | [Repository instructions](AGENTS.md), then [shared judgement guidance](SOUL.md). |
 | Check what is current before resuming or acting | [Freshness Check](skills/freshness-check/SKILL.md) and the [shared checkpoint rule](docs/operating-contract.md#freshness-check). Follow the private map or project README to the records that own the current decision. |
+| Choose a role | [Meet the team](ROLES.md#meet-the-team) to compare the six profiles, or [browse all responsibilities](ROLES.md#agreed-responsibilities). |
 | Understand how roles work together | [Ecology of mind](docs/ecology-of-mind.md), then the [shared operating contract](docs/operating-contract.md). |
 | Assemble a private role or map its work | [Role catalogue](ROLES.md) → [role template](roles/ROLE-TEMPLATE.md) → the relevant [work-home](roles/ROLE-TEMPLATE.md#work-repository-readme), [stakeholder map](docs/stakeholder-map-template.md) or [profile](docs/stakeholder-profile-template.md) convention. |
 | Assemble audience-led career messaging | [Reusable messaging components](docs/career-template.md#reusable-messaging) and [career-writing guidance](skills/writing-and-editing/references/career-writing.md#assemble-from-maintained-material). The private application supplies its message house, accepted blocks, templates and cases. |
@@ -130,7 +131,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
 | Find a method or look up a maintained source | [Skills](SKILLS.md) or [Lists](LISTS.md). For example, the [Writing and Editing skill](skills/writing-and-editing/SKILL.md) leads to the [editorial standard](skills/writing-and-editing/references/EDITORIAL-STANDARDS.md), which repository guidance also cites directly. |
 | Curate the private library or choose useful reading | [Ask Maester](skills/ask-maester/SKILL.md), the configured private library home and [maintained resource routes](LISTS.md). Keep original files and source notes with their existing owners. |
 | Review or refine a visual artifact | [Polish Design](skills/polish-design/SKILL.md), the actual artwork, accepted brief and relevant approved examples. |
-| Use or adapt the visual kit | [Brand kit](brand/README.md), then the [design guidelines](brand/GUIDELINES.md) and [editable sources](brand/templates/README.md). |
+| Use or adapt the visual kit | [Current cards and artwork](brand/agent-cards/README.md) · [Brand kit](brand/README.md) · [November design guidelines](brand/GUIDELINES.md) · [Editable sources](brand/templates/README.md). |
 
 ## Keep the map useful
 
