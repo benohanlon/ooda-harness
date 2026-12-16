@@ -116,6 +116,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
 | If you’re trying to… | Start here |
 | --- | --- |
 | Direct your team, explore an idea or brief a fresh worker | [Pilot handbook](docs/pilot-handbook.md), with advice for you as the pilot and routes to setup and the shared operating rules. |
+| Set up my private harness | [Copy the starter](https://github.com/benohanlon/sovereign-harness-template) and select **Private**, or [connect an existing home](docs/getting-started.md#create-or-connect-your-private-harness). The [private home guide](docs/private-harness-template.md) shows where to put each record. |
 | Look up a harness term | [Glossary](docs/glossary.md): OODA, enabling constraints, building blocks, source authority and assembly. |
 | Work in this repository | [Repository instructions](AGENTS.md), then [shared judgement guidance](SOUL.md). |
 | Check what is current before resuming or acting | [Freshness Check](skills/freshness-check/SKILL.md) and the [shared checkpoint rule](docs/operating-contract.md#freshness-check). Follow the private map or project README to the records that own the current decision. |
