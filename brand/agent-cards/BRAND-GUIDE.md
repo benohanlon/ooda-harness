@@ -70,7 +70,7 @@ Metal and foil should explain a collectible object without competing with its in
 
 **Full fronts:** retain both principles, descriptions and concrete exchanges. Provide full-size viewing and maintained role links. A small thumbnail is for recognition, not a substitute for reading.
 
-**Newsletter/social cover:** lead with one Star Command foil profile pack and fanned Harry, Blake and Baldwin cards on dark green felt. The pack promises AI role profiles; the cards show what is inside. Keep realistic pack/card proportions, card fronts at 5:7, transparent sleeves and clear foil crimping. The pack must plausibly contain the cards. Centre INCLUDING over the three roles and set each quantity inline with its role label in white; continuation lines hang after the quantity. Harry leads, while Blake and Baldwin show other functions. At feed width, pack identity and the role labels must survive. The earlier book/cards composition remains historical; profile.md is the separate human entry point in the post. A promotional adaptation can simplify the information field, but should not imply that it is a complete role definition. Preserve family/portrait identity, credible geometry and clear labels. Avoid extra slogans, fake statistics or provider mastheads.
+**Newsletter and social cover** — Use the same navy banner on the web and in the newsletter. Preserve the three original sleeved cards and their proportions. Keep the invitation white and the cut headline cyan.
 
 **Camera dial GIF**
 
@@ -104,6 +104,6 @@ Credit Ben O'Hanlon and link to [OODA Harness](https://github.com/benohanlon/ood
 
 The accepted wrapper master is [star-command-pack-cover.png](star-command-pack-cover.png), with a reusable [SVG presentation](star-command-pack-cover.svg). Its source hash and output checks are in [pack-cover-verification.json](pack-cover-verification.json). The website/social composite is [star-command-build-your-ai-team.png](star-command-build-your-ai-team.png), with its [native SVG composition](star-command-build-your-ai-team.svg). The standalone master is a flattened illustration, including its lettering; the composite SVG keeps cards and promotional copy separate. This wrapper release preserves the v17 card edition, PDF, card gallery and motion.
 
-## Pack colour integration · 15 December 2026
+## Star Command AI Team · 16 December 2026
 
-The current wrapper is revision 09. Stronger violet shadows, cyan scanning light and selective coral paint connect its existing fleet composition to the approved card and eye artwork. Red-orange title, gold seals, fleet and compact crew remain. The website compatibility banner uses exact page navy (#0b1029); the newsletter and profile compositions keep their existing grounds. Card masters, sleeves, wording and compatibility marks are unchanged.
+The wrapper reads Sovereign Harness, Star Command, AI Team, Profile Pack and Alpha Testing. The [banner](star-command-build-your-ai-team.png) and [newsletter cover](newsletter-cover.png) use the same artwork. The Hermes wing and name come first in the compatibility row. The label uses [Oswald Light](Oswald-OFL.txt). This arrangement is our own and implies no endorsement.

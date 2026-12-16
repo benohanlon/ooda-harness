@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-15",
-  "revision": "09-colour-integrated-bridge",
-  "wrapper_sha256": "88e4069c28593b4d96baf19cd850073a42b9f19dfda9ca1541e767a501e2c347",
+  "date": "2026-12-16",
+  "revision": "2026-12-16-star-command-D-oswald",
+  "wrapper_sha256": "f5622f9aeba43b3c394aee1c6ee55a2ee3895aa9f926d594af797c9c6a47ebd9",
   "exports": [
     {
       "file": "newsletter-cover.png",
@@ -9,9 +9,8 @@
         1800,
         900
       ],
-      "sha256": "62ec575dea851b271b4005e2a9376b42202d3751867aa0f15e14354d3bd13eee",
-      "pixel_protected_from_x": 650,
-      "background": "preserved"
+      "sha256": "38196ca81127503c42b72ec5647dbf721f12b6d87489d5011571dc2282b7ffbf",
+      "background": "#0b1029"
     },
     {
       "file": "star-command-build-your-ai-team.png",
@@ -19,19 +18,17 @@
         1800,
         900
       ],
-      "sha256": "abdab810b26908d77e79328f6f78edddab7a89b1bca889e105bd78a7033f7171",
-      "pixel_protected_from_x": null,
+      "sha256": "38196ca81127503c42b72ec5647dbf721f12b6d87489d5011571dc2282b7ffbf",
       "background": "#0b1029"
     },
     {
       "file": "profile-pack-cover-navy.png",
       "dimensions": [
-        1773,
-        887
+        1800,
+        900
       ],
-      "sha256": "b7f9fa137811cde3bd7c6cd4f7924fc994ca7220a9f57bdc13a6a069e74a5d88",
-      "pixel_protected_from_x": 615,
-      "background": "preserved"
+      "sha256": "38196ca81127503c42b72ec5647dbf721f12b6d87489d5011571dc2282b7ffbf",
+      "background": "#0b1029"
     }
   ],
   "preserved_files": {
@@ -53,6 +50,6 @@
     "six-agent-cards.png": "f2da6253e670a15c0ffedaa4c00df23606539024acd4e30744a874342897e80f",
     "../../assets/roles/profile-packs.gif": "125015b35182e75dea59ea833090636e2674b350aeae3394932cb3ffc8057d99"
   },
-  "method": "Built-in Imagegen colour/texture refinement; native SVG assembly preserves all non-wrapper image layers and wording. Website background changed to exact page navy. Newsletter/profile export pixels outside wrapper field preserved.",
-  "limits": "Flattened generated wrapper, with composition and letterforms visually checked; no pixel-identity claim for regenerated wrapper type."
+  "method": "Approved AI Team wrapper and native SVG layout D. All three card faces and four icon sources match the previous compatibility banner. Oswald Light at weight 300.",
+  "limits": "Custom compatibility label. The wrapper lettering is part of the illustration."
 }
