@@ -4,7 +4,7 @@
 
 ![Sovereign OODA Harness. A mint and petrol-teal eye reflects the surrounding world. There's something in you that the world needs. Counter-revolutionary manoeuvre warfare. Cognitive superiority within the distributed mind.](assets/sovereign-ooda-cover.jpg)
 
-**Public alpha.** To build your own Sovereign Harness, open [sovereign-harness-template](https://github.com/benohanlon/sovereign-harness-template), choose **Use this template** and select **Private**. Add your context, chosen roles and working memory there. Pick one profile pack, try it on a real task and [tell us how it went](https://github.com/benohanlon/ooda-harness/issues).
+**Public alpha.** [Try a prompt](https://sovereignharness.io/#assignments) in your usual AI. No installation required. To build your own Sovereign Harness, open [sovereign-harness-template](https://github.com/benohanlon/sovereign-harness-template), choose **Use this template** and select **Private**. Add your context, chosen roles and working memory there. [Tell us how it went](https://github.com/benohanlon/ooda-harness/issues).
 
 ## Own your intelligence
 
@@ -14,15 +14,17 @@ Sovereign Harness is a personal AI operating system and second brain. Keep worki
 
 ## Start here · Choose your first profile pack
 
-Pick one role for a piece of work you already want to do. Looking for your next senior role? Start with Harry to find opportunities before they’re advertised. Developing client work? Start with Blake to decide which opportunity to pursue and what to do next.
+- **Find work.** [Ask Harry to investigate one company](roles/client-side-search-consultant.md#try-harry-on-one-company) before a vacancy appears.
+- **Win clients.** [Show Blake a problem you’ve solved](roles/head-of-business-development.md#win-clients) and find organisations facing it today.
+- **Find funding.** [Give Blake a project brief](roles/head-of-business-development.md#find-funding) and check which calls you qualify for.
 
 Each character gives you someone familiar to turn to. Behind the card is an operating system for that function. It defines what the role owns, how it works and where it picks up next time. You can work directly with one role and add others as you need them.
 
 [![A dial turns through recruitment, business development, chief of staff, research, harness engineering and client accounts.](assets/roles/profile-packs.gif)](https://sovereignharness.io/#profile-packs)
 
-[Browse the profile packs](https://sovereignharness.io/#profile-packs) · [Set up your first role](docs/getting-started.md)
+[Browse the profile packs](https://sovereignharness.io/#profile-packs) · [Give a role a project](docs/pilot-handbook.md#from-a-first-prompt-to-a-project) · [Set up the harness](docs/getting-started.md)
 
-Read the [Pilot handbook](docs/pilot-handbook.md) for advice on directing your team, exploring ideas and keeping work resumable.
+Read the [Pilot handbook](docs/pilot-handbook.md) for advice on directing your team, exploring ideas and keeping work resumable. [Frequently asked questions](docs/pilot-handbook.md#faq)
 
 <a name="shared-and-private-harnesses"></a>
 

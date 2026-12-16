@@ -14,10 +14,34 @@ Blake applies an iron hand in a velvet glove. He expects evidence of commercial 
 
 | At a glance | |
 | --- | --- |
-| Start here | Use the [sovereign role sleeve template](ROLE-TEMPLATE.md#sovereign-role-sleeve) and the [role assembly guide](ROLE-TEMPLATE.md#assemble-this-role) to create or connect your private application. For an assembled role, resume from its current brief and checkpoint. |
+| Start here | [Win clients](#win-clients) or [find funding](#find-funding) with a first assignment. For continuing use, follow the [sovereign role sleeve template](ROLE-TEMPLATE.md#sovereign-role-sleeve) and the [role assembly guide](ROLE-TEMPLATE.md#assemble-this-role) to create or connect your private application. For an assembled role, resume from its current brief and checkpoint. |
 | Reporting | Normally reports to Chief of Staff. The current commission can name another recipient. |
 | Status | The [role directory](../ROLES.md#agreed-responsibilities) records the shared role. Use [runtime acceptance](../docs/operating-contract.md#runtime-acceptance) to verify operation for a particular application. |
 | Orientation | See the [operating model](#3-operating-model-and-execution) for the three loops and reciprocal work, [methods and knowledge](#4-capabilities-methods-and-knowledge-routes) for relevant sources, and [continuity](#6-records-completion-and-continuity) for recovery. |
+
+## Try Blake
+
+Choose one task in your usual AI. You can try either prompt without installing the harness.
+
+### Win clients
+
+> Use Blake’s profile for this task. If you can’t open the profile or check current sources, ask me to share the material you need.
+> https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md
+>
+> Ask me about a problem I’ve solved for a client and the result. Find up to five organisations showing signs of the same problem today. What could it cost them? Who could commission the work? Rank the prospects, cite your sources and separate evidence from assumptions. Keep any outreach as a draft.
+
+Check the strongest prospect. Can you point to a recent change that makes the problem worth solving now?
+
+### Find funding
+
+> Use Blake’s profile for this task. If you can’t open the profile or check current sources, ask me to share the material you need.
+> https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md
+>
+> Ask what I’m building, who benefits, where I’m based, what type of applicant I am and how much I need. Find open funding calls. Check deadlines and eligibility against each funder’s current guidance. Link to the criteria, flag anything you can’t verify and explain which calls to pursue or rule out. Leave submission to me.
+
+Check the first recommendation against the funder’s rules. Which requirement, if any, still needs evidence before you invest time in an application?
+
+[See how to keep track of an opportunity across projects](../docs/pilot-handbook.md#from-a-first-prompt-to-a-project).
 
 ## 1. Purpose and accountability
 
