@@ -21,11 +21,12 @@ Blake applies an iron hand in a velvet glove. He expects evidence of commercial 
 
 ## Try Blake
 
-Choose one task in your usual AI. Attach this profile or paste its text if your AI can’t read the link. If it can’t search current sources, supply the relevant pages. You can try either prompt without installing the harness.
+Choose one task in your usual AI. You can try either prompt without installing the harness.
 
 ### Win clients
 
-> Use Blake’s profile for this task. https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md
+> Use Blake’s profile for this task. If you can’t open the profile or check current sources, ask me to share the material you need.
+> https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md
 >
 > Ask me about a problem I’ve solved for a client and the result. Find up to five organisations showing signs of the same problem today. What could it cost them? Who could commission the work? Rank the prospects, cite your sources and separate evidence from assumptions. Keep any outreach as a draft.
 
@@ -33,7 +34,8 @@ Check the strongest prospect. Can you point to a recent change that makes the pr
 
 ### Find funding
 
-> Use Blake’s profile for this task. https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md
+> Use Blake’s profile for this task. If you can’t open the profile or check current sources, ask me to share the material you need.
+> https://github.com/benohanlon/ooda-harness/blob/main/roles/head-of-business-development.md
 >
 > Ask what I’m building, who benefits, where I’m based, what type of applicant I am and how much I need. Find open funding calls. Check deadlines and eligibility against each funder’s current guidance. Link to the criteria, flag anything you can’t verify and explain which calls to pursue or rule out. Leave submission to me.
 
