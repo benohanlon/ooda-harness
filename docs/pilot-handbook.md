@@ -26,11 +26,11 @@ Save the decision in a private project file. For example, give Harry access to a
 
 > **8 January 2027 · Northbank**
 >
-> A former colleague offered to introduce me to the adoption lead on 12 January. Wait for the introduction so we don’t approach the same person twice. No vacancy confirmed. If it hasn’t arrived by 13 January, I’ll decide whether to follow up.
+> A former colleague offered to introduce me to the adoption lead on 12 January. Hold all outreach to Northbank until I give the go-ahead so we don’t approach the same person twice. No vacancy confirmed. If it hasn’t arrived by 13 January, I’ll decide whether to follow up.
 
 Open **Harry: Applications 02** and ask, *“What did we decide about Northbank, why and what happens next? Show me the source.”* Harry should cite the note, explain why you’re waiting and flag 13 January for your decision. If the chat can’t read the note, attach it or give the project access.
 
-If [Blake](../roles/head-of-business-development.md#try-blake) also sees a potential client in Northbank, share the decision with **Blake: Master** before starting **Blake: Client Proposals 01**. Ask Blake to check the note before proposing an approach. He should flag the pending introduction. You can keep the rest of the conversation private.
+If [Blake](../roles/head-of-business-development.md#try-blake) also sees a potential client in Northbank, share the decision with **Blake: Master** before starting **Blake: Client Proposals 01**. Ask Blake to check the note before proposing an approach. He should flag the pending introduction and wait for your go-ahead. You can keep the rest of the conversation private.
 
 [Frequently asked questions](#faq) · [Set up the full harness](getting-started.md)
 
