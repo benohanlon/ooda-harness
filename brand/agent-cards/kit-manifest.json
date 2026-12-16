@@ -5,14 +5,15 @@
   "front_count": 6,
   "cover": {
     "file": "newsletter-cover.png",
-    "kind": "Native composite of Star Command painted foil pack and three exact current card fronts on felt.",
+    "kind": "Star Command AI Team profile pack with three sleeved cards on navy.",
     "editable": "newsletter-cover.svg",
     "wrapper": "star-command-pack-cover.png",
     "wrapper_presentation": "star-command-pack-cover.svg",
-    "revision": "2026-12-15-colour-integrated-09",
+    "revision": "2026-12-16-star-command-D-oswald",
     "compatibility_banner": "star-command-build-your-ai-team.png",
     "compatibility_editable": "star-command-build-your-ai-team.svg",
-    "verification": "pack-cover-verification.json"
+    "verification": "pack-cover-verification.json",
+    "font_licence": "Oswald-OFL.txt"
   },
   "motion": {
     "file": "profile-packs.gif",
