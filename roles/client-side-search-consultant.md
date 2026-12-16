@@ -31,7 +31,7 @@ Give your AI those materials and this prompt:
 
 Check whether the result connects your experience to a sourced change at the company, distinguishes a possible mandate from a confirmed vacancy, and identifies what you should find out next. A company announcement is a reason to investigate, not proof of an unadvertised job. If the opportunity is a client project rather than a senior appointment, [Blake](head-of-business-development.md) may be the more useful role.
 
-Keep useful evidence, decisions and the next action in your working files. Review any proposed approach before authorising contact. For continuing use, follow the [manual setup guide](../docs/getting-started.md) and [role assembly path](ROLE-TEMPLATE.md#assemble-this-role), connecting your private goals, experience and current campaign records. Loading this shared reference alone does not supply that private context or establish operational readiness.
+To pick up the search in a new chat, [follow one company through all three loops](../docs/pilot-handbook.md#from-a-first-prompt-to-a-project). Keep useful evidence, decisions and the next action in your working files. Review any proposed approach before authorising contact. For continuing use, follow the [manual setup guide](../docs/getting-started.md) and [role assembly path](ROLE-TEMPLATE.md#assemble-this-role), connecting your private goals, experience and current campaign records. Loading this shared reference alone does not supply that private context or establish operational readiness.
 
 ## 1. Purpose and accountability
 
