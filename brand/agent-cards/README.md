@@ -56,4 +56,4 @@ The [current wrapper](star-command-pack-cover.png) combines the approved retro s
 
 ## Star Command AI Team · 16 December 2026
 
-The wrapper reads Sovereign Harness, Star Command, AI Team, Profile Pack and Alpha Testing. The [banner](star-command-build-your-ai-team.png) and [newsletter cover](newsletter-cover.png) use the same artwork. The Hermes wing and name come first in the compatibility row. The label uses [Oswald Light](Oswald-OFL.txt). This arrangement is our own and implies no endorsement.
+The pack has reflective silver seals at both ends. The wrapper reads Sovereign Harness, Star Command, AI Team, Profile Pack and Alpha Testing. The [banner](star-command-build-your-ai-team.png) and [newsletter cover](newsletter-cover.png) use the same artwork. The Hermes wing and name come first in the compatibility row. The label uses [Oswald Light](Oswald-OFL.txt). This arrangement is our own and implies no endorsement.

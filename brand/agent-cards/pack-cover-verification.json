@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
-  "revision": "2026-12-16-star-command-ice-blue",
-  "wrapper_sha256": "f5622f9aeba43b3c394aee1c6ee55a2ee3895aa9f926d594af797c9c6a47ebd9",
+  "revision": "2026-12-16-star-command-silver-seals",
+  "wrapper_sha256": "372c7ab6e6717f074ea70939e438b1e869d91295fd5f06fda4fc2f816cc08954",
   "exports": [
     {
       "file": "newsletter-cover.png",
@@ -9,7 +9,7 @@
         1800,
         900
       ],
-      "sha256": "9c78269c1bb0b059e3080962a624c055ccc0cab9c91a30b709cf48faba503c47",
+      "sha256": "728de015f94583601f4d49119b4dbcf557f54ccf6a66e9b126821645cb4362ca",
       "background": "#0b1029"
     },
     {
@@ -18,7 +18,7 @@
         1800,
         900
       ],
-      "sha256": "9c78269c1bb0b059e3080962a624c055ccc0cab9c91a30b709cf48faba503c47",
+      "sha256": "728de015f94583601f4d49119b4dbcf557f54ccf6a66e9b126821645cb4362ca",
       "background": "#0b1029"
     },
     {
@@ -27,7 +27,7 @@
         1800,
         900
       ],
-      "sha256": "9c78269c1bb0b059e3080962a624c055ccc0cab9c91a30b709cf48faba503c47",
+      "sha256": "728de015f94583601f4d49119b4dbcf557f54ccf6a66e9b126821645cb4362ca",
       "background": "#0b1029"
     }
   ],
@@ -48,7 +48,7 @@
     "six-agent-cards.pdf": "cfb53cd28b424bc1245f7fdb57da88baf985e6502670d018b2fe0bfaa0196d93",
     "six-agent-cards.png": "f2da6253e670a15c0ffedaa4c00df23606539024acd4e30744a874342897e80f"
   },
-  "method": "Approved AI Team wrapper and native SVG layout D. All three card faces and four icon sources match the previous compatibility banner. Oswald Light at weight 300. The cover headline and six GIF titles share one metallic ice-blue gradient. The red wrapper title stays flat.",
+  "method": "Approved AI Team wrapper and native SVG layout D. All three card faces and four icon sources match the previous compatibility banner. Oswald Light at weight 300. The cover headline and six GIF titles share one metallic ice-blue gradient. The red wrapper title stays flat. Silver foil replaces the top and bottom gold seals. The printed artwork, card sleeves and GIF are unchanged.",
   "limits": "Custom compatibility label. The wrapper lettering is part of the illustration.",
   "motion": {
     "motion-manifest.json": "31037f27fcf9d70b650364dd6a82a4ca08750239a5ded32ec5810f128e7d7fcd",
