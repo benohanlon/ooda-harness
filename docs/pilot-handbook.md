@@ -2,11 +2,37 @@
 
 This handbook is for you, the pilot.
 
-[Overview](../README.md) · [Start here: setup, updates and recovery](getting-started.md) · [Harness Map: how the parts connect](../HARNESS-MAP.md) · [Choose a role](../ROLES.md)
+[Overview](../README.md) · [Start here: setup, updates and recovery](getting-started.md) · [Harness Map: how the parts connect](../HARNESS-MAP.md) · [Choose a role](../ROLES.md) · [Worked example](#from-a-first-prompt-to-a-project) · [FAQ](#faq)
 
 The most important thing this harness can do for you is to maximise your freedom of action and ability to express yourself through your agentic team’s extended capabilities and fleet management.
 
 Each role is an avatar and archetype you can relate to, and an operating system for that function. Use the character to relate to the operating system you’re running: what it owns, how it works and where it picks up next time. Start with one useful role and add others when the work needs them. You set direction and retain consequential decisions. [Choose your first profile pack](../README.md#start-here-the-harness-at-a-glance) · [Team and fleet management](../README.md#build-your-agentic-team-with-fleet-management)
+
+## From a first prompt to a project
+
+[Choose a prompt](https://sovereignharness.io/#assignments) to try one assignment in the AI you already use. If you want to keep working with that role, give it a project. Here’s how that works with [Harry](../roles/client-side-search-consultant.md#try-harry-on-one-company), your recruiter, and a fictional company called Northbank.
+
+Attach Harry’s profile to the project. In the project instructions, name the role, say what you want to achieve and reserve decisions about contacting people for yourself. Use **Harry: Master** to set priorities and review findings. Open **Harry: Applications 01** to investigate Northbank.
+
+### One company, three loops
+
+- **Open loop.** Harry spots Northbank’s announcement that it will launch a developer platform. You’ve helped developers adopt similar products. Who will lead adoption? Harry checks whether Northbank has advertised a role.
+- **Closed loop.** You add Northbank to your shortlist. When you ask Harry to check again, he finds a partner pilot with a launch date. What would Northbank need in place by then?
+- **Network loop.** From the contacts you share, Harry identifies a former colleague on the pilot. You ask her who owns adoption. She offers to introduce you to the lead next Tuesday.
+
+### Pick up where you left off
+
+Save the decision in a private project file. For example, give Harry access to a note called `Northbank.md`.
+
+> **8 January 2027 · Northbank**
+>
+> A former colleague offered to introduce me to the adoption lead on 12 January. Wait for the introduction so we don’t approach the same person twice. No vacancy confirmed. If it hasn’t arrived by 13 January, I’ll decide whether to follow up.
+
+Open **Harry: Applications 02** and ask, *“What did we decide about Northbank, why and what happens next? Show me the source.”* Harry should cite the note, explain why you’re waiting and flag 13 January for your decision. If the chat can’t read the note, attach it or give the project access.
+
+If [Blake](../roles/head-of-business-development.md#try-blake) also sees a potential client in Northbank, share the decision with **Blake: Master** before starting **Blake: Client Proposals 01**. Ask Blake to check the note before proposing an approach. He should flag the pending introduction. You can keep the rest of the conversation private.
+
+[Frequently asked questions](#faq) · [Set up the full harness](getting-started.md)
 
 ## Axioms
 
@@ -30,3 +56,31 @@ Give the worker the current brief, latest checkpoint, relevant feedback, source 
 Keep a short checkpoint with the work. Record the current decision, why it matters, what changed, what is still uncertain, where the evidence lives and who moves next. Link to the original discussion when its wording or reasoning matters. A fresh worker can start from the checkpoint and retrieve the relevant part of the conversation on demand. [Work, checkpoints and restoration](operating-contract.md#work-checkpoints-and-restoration)
 
 Have the worker return its result and evidence to Master. Reconcile it against the brief and update the work record so the next worker starts from the latest verified state. Use [Freshness Check](../skills/freshness-check/SKILL.md) when returning to work that has moved on. Use [Gauntlet](../skills/gauntlet/SKILL.md) when a multi-part deliverable needs an independent review against the original brief and feedback.
+
+## FAQ
+
+### Does trying a prompt install a role?
+
+No. It gives your AI instructions for that assignment. For a continuing project, attach the profile and tell your AI when to use it. A chat name helps you find the work. The project instructions tell your AI what to do.
+
+### Do I need the whole harness?
+
+No. Start with a prompt or a project. Use [Getting started](getting-started.md) when you want to connect your private context, roles and tools in a compatible harness.
+
+### How do I continue across chats?
+
+Save the decision, evidence and next action where the next chat can read them. Ask it to cite the record before continuing. [Try the Northbank check](#pick-up-where-you-left-off).
+
+### Does a profile include its skills?
+
+A profile can recommend a method. Check which [skills](../SKILLS.md) your harness can actually use. Install or enable any missing skill you need, then try it on a small task.
+
+### Do I need a CRM?
+
+No. One shared project file can be enough. If you use a CRM such as [Twenty](https://twenty.com/), you can add selected LinkedIn connections or relevant email history. Choose which records your AI can read. Importing contacts into a CRM doesn’t give your AI access to them.
+
+### How do I keep my information private?
+
+Keep your goals, contacts and decisions in your [private harness](../README.md#shared-and-private-harnesses) or private project files. Check what your AI provider receives before you share a file. Give each role only the information and permissions it needs.
+
+Still have a question? [Ask in GitHub Issues](https://github.com/benohanlon/ooda-harness/issues). Issues here are public. Leave out names, private correspondence and client details. We’ll add recurring questions and answers to this FAQ.
