@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "revision": "2026-12-16-star-command-D-oswald",
+  "revision": "2026-12-16-star-command-ice-blue",
   "wrapper_sha256": "f5622f9aeba43b3c394aee1c6ee55a2ee3895aa9f926d594af797c9c6a47ebd9",
   "exports": [
     {
@@ -9,7 +9,7 @@
         1800,
         900
       ],
-      "sha256": "38196ca81127503c42b72ec5647dbf721f12b6d87489d5011571dc2282b7ffbf",
+      "sha256": "9c78269c1bb0b059e3080962a624c055ccc0cab9c91a30b709cf48faba503c47",
       "background": "#0b1029"
     },
     {
@@ -18,7 +18,7 @@
         1800,
         900
       ],
-      "sha256": "38196ca81127503c42b72ec5647dbf721f12b6d87489d5011571dc2282b7ffbf",
+      "sha256": "9c78269c1bb0b059e3080962a624c055ccc0cab9c91a30b709cf48faba503c47",
       "background": "#0b1029"
     },
     {
@@ -27,7 +27,7 @@
         1800,
         900
       ],
-      "sha256": "38196ca81127503c42b72ec5647dbf721f12b6d87489d5011571dc2282b7ffbf",
+      "sha256": "9c78269c1bb0b059e3080962a624c055ccc0cab9c91a30b709cf48faba503c47",
       "background": "#0b1029"
     }
   ],
@@ -43,13 +43,15 @@
     "faceless-man-front.svg": "5e9a60911d5ccc066fb52b57dd845339d0046f12673137e1cb05087ec465d805",
     "harry-front.png": "5f23ac562650e95437f9c8f8c2adc00286eb4acbb2ef8284ddeec29e981222a3",
     "harry-front.svg": "8bdfd418d8511f462d83998c0f791d4ac7b03d91df6023f9cea648f54da177c4",
-    "motion-manifest.json": "3cc5ec144d5fc8f3cb0ebb6d305cc98cdaf8283d46d03c65df248ec17f4e5626",
     "odysseus-front.png": "33f6af52364ef209e1935ae9079c24a6a3acad2f35bd242280f2aa1485474ad1",
     "odysseus-front.svg": "9840f825651568870219e4a106b65ccc6b4c07ad627baa32396d4ae0aa1e3a38",
     "six-agent-cards.pdf": "cfb53cd28b424bc1245f7fdb57da88baf985e6502670d018b2fe0bfaa0196d93",
-    "six-agent-cards.png": "f2da6253e670a15c0ffedaa4c00df23606539024acd4e30744a874342897e80f",
-    "../../assets/roles/profile-packs.gif": "125015b35182e75dea59ea833090636e2674b350aeae3394932cb3ffc8057d99"
+    "six-agent-cards.png": "f2da6253e670a15c0ffedaa4c00df23606539024acd4e30744a874342897e80f"
   },
-  "method": "Approved AI Team wrapper and native SVG layout D. All three card faces and four icon sources match the previous compatibility banner. Oswald Light at weight 300.",
-  "limits": "Custom compatibility label. The wrapper lettering is part of the illustration."
+  "method": "Approved AI Team wrapper and native SVG layout D. All three card faces and four icon sources match the previous compatibility banner. Oswald Light at weight 300. The cover headline and six GIF titles share one metallic ice-blue gradient. The red wrapper title stays flat.",
+  "limits": "Custom compatibility label. The wrapper lettering is part of the illustration.",
+  "motion": {
+    "motion-manifest.json": "31037f27fcf9d70b650364dd6a82a4ca08750239a5ded32ec5810f128e7d7fcd",
+    "../../assets/roles/profile-packs.gif": "7c4835b417c9006a984f90e5b9206a749ea4792b8c6a751c4ac99e7dd88e0ac5"
+  }
 }

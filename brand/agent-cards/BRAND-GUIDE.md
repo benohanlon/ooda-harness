@@ -70,7 +70,7 @@ Metal and foil should explain a collectible object without competing with its in
 
 **Full fronts:** retain both principles, descriptions and concrete exchanges. Provide full-size viewing and maintained role links. A small thumbnail is for recognition, not a substitute for reading.
 
-**Newsletter and social cover** — Use the same navy banner on the web and in the newsletter. Preserve the three original sleeved cards and their proportions. Keep the invitation white and the cut headline cyan.
+**Newsletter and social cover** — Use the same navy banner on the web and in the newsletter. Preserve the three original sleeved cards and their proportions. Keep the invitation white and the Star Command lettering flat red. Use the same metallic ice blue for Build Your AI Team and the six carousel headings.
 
 **Camera dial GIF**
 
@@ -102,7 +102,7 @@ Credit Ben O'Hanlon and link to [OODA Harness](https://github.com/benohanlon/ood
 
 ## Star Command wrapper · 15 December 2026
 
-The accepted wrapper master is [star-command-pack-cover.png](star-command-pack-cover.png), with a reusable [SVG presentation](star-command-pack-cover.svg). Its source hash and output checks are in [pack-cover-verification.json](pack-cover-verification.json). The website/social composite is [star-command-build-your-ai-team.png](star-command-build-your-ai-team.png), with its [native SVG composition](star-command-build-your-ai-team.svg). The standalone master is a flattened illustration, including its lettering; the composite SVG keeps cards and promotional copy separate. This wrapper release preserves the v17 card edition, PDF, card gallery and motion.
+The accepted wrapper master is [star-command-pack-cover.png](star-command-pack-cover.png), with a reusable [SVG presentation](star-command-pack-cover.svg). Its source hash and output checks are in [pack-cover-verification.json](pack-cover-verification.json). The website/social composite is [star-command-build-your-ai-team.png](star-command-build-your-ai-team.png), with its [native SVG composition](star-command-build-your-ai-team.svg). The standalone master is a flattened illustration, including its lettering; the composite SVG keeps cards and promotional copy separate. This wrapper release preserves the v17 card edition, PDF, card gallery and motion timing.
 
 ## Star Command AI Team · 16 December 2026
 

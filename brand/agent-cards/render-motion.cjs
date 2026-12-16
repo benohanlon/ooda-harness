@@ -37,13 +37,11 @@ for(let y=0;y<h;y++)for(let x=0;x<w;x++){
 }
 const cards=[],heads=[];
 const labels=require('./carousel.json');
-const {createCanvas, GlobalFonts}=require('@napi-rs/canvas');
-GlobalFonts.registerFromPath(path.join(__dirname,'Anton-Regular.ttf'),'Anton');
 async function init(){
  for(const [id] of roles){
-  const can=createCanvas(w,52*S), ctx=can.getContext('2d');
-  ctx.font='64px Anton';ctx.textAlign='center';ctx.fillStyle='#8bdfea';ctx.fillText(labels[cards.length][0],w/2,79);
-  heads.push(ctx.getImageData(0,0,w,52*S).data);
+  const title=fs.readFileSync(path.join(__dirname,'motion-titles',id+'.svg'));
+  if (!title.toString().includes('<title>'+labels[cards.length][0]+'</title>')) throw Error('Check the title artwork for '+id);
+  heads.push(await sharp(title).ensureAlpha().raw().toBuffer());
   cards.push(await sharp(frontFile(id)).resize(1260,1764).ensureAlpha().raw().toBuffer());
  }
 }
