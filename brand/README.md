@@ -1,35 +1,33 @@
-# Sovereign OODA Harness — brand kit
+# Sovereign Harness artwork
 
-![OODA cover: an oblique mint eye with the message There's something in you that the world needs](../assets/sovereign-ooda-cover.jpg)
+[![A painted cyan and violet eye. There’s something in you that the world needs.](../assets/sovereign-harness-painted-share-v3.jpg)](https://sovereignharness.io/)
 
-**Kit 2.2 · 20 November 2026**
+[Download the December card kit](https://github.com/benohanlon/ooda-harness/raw/refs/heads/main/brand/agent-cards/card-brand-kit-december.zip) · [Card guide](agent-cards/BRAND-GUIDE.md) · [Browse the profile packs](https://sovereignharness.io/#profile-packs)
+
+The [painted eye](../assets/sovereign-harness-painted-share-v3.jpg) is the 1200 × 630 cover for OODA Harness and the sharing image for [Sovereign Harness](https://sovereignharness.io/).
 
 When sharing artwork, role cards or brand kits, credit Ben O’Hanlon and link to [OODA Harness](https://github.com/benohanlon/ooda-harness). See the [artwork permission](../LICENSE).
 
-[Download kit 2.2](downloads/sovereign-ooda-brand-kit-v2.2.zip?raw=true) · [Design guidelines](GUIDELINES.md) · [Editable sources and rendering](templates/README.md) · [Artwork prompts](PROMPTS.md)
+## Current portrait trading cards
 
-One visual language connects the harness cover, character cards and architecture illustrations: dark petrol teal, pale mint, restrained orange, fine print texture and clear type hierarchy. Ben selected this direction from the Blake card and requested the wider kit update. Nous Research / Hermes informed the visual direction; these are OODA production choices, not official third-party brand specifications.
+The [December v17 collection](agent-cards/README.md) includes six sleeved cards, role links, a [PDF](agent-cards/six-agent-cards.pdf) and [editable fronts](https://github.com/benohanlon/ooda-harness/raw/refs/heads/main/brand/agent-cards/editable-fronts.zip). The [Star Command cover](agent-cards/newsletter-cover.png) shows Harry, Blake and Baldwin. The [numbered dial](../assets/roles/profile-packs.gif) cycles through all six roles.
 
-The eye remains the human centre: there is something in you that the world needs. Character cards express each role's temperament. Diagrams explain relationships. Their different purposes keep distinct layouts within the same family.
+![Current six-card collection](agent-cards/six-agent-cards.png)
 
 ## Cover and layouts
 
+The November 2026 archive preserves the photographic eye, landscape cards and their original [design guidelines](GUIDELINES.md), [rendering instructions](templates/README.md) and [artwork prompts](PROMPTS.md).
+
 | Asset | Format | Source or export |
 | --- | --- | --- |
-| Repository cover | 1280 × 640 JPEG | [JPEG](../assets/sovereign-ooda-cover.jpg?raw=true) |
+| November cover | 1280 × 640 JPEG | [JPEG](../assets/sovereign-ooda-cover.jpg?raw=true) |
 | Lossless cover export | 1280 × 640 PNG | [PNG](assets/sovereign-ooda-cover-master.png?raw=true) |
 | Cover and alternative layouts | Live SVG, four formats | [Sources and previews](templates/README.md) |
-| Current kit | Sources, fonts, guides and exports | [ZIP](downloads/sovereign-ooda-brand-kit-v2.2.zip?raw=true) |
+| Kit 2.2 archive | Sources, fonts, guides and exports | [ZIP](downloads/sovereign-ooda-brand-kit-v2.2.zip?raw=true) |
 
 The full title, five-line pupil statement, strategic labels and cognitive footer are retained. Cover text is live in the SVG source. The clean eye is a separately generated, mint/teal photographic layer. Its print texture and geometry are reviewed visually; it is not a pixel-identical recolouring of the old image.
 
 Kit 2.2 adds the Faceless Man card and its editable source. The [kit 2.1 archive](downloads/sovereign-ooda-brand-kit-v2.1.zip?raw=true) introduced the destination URL. The [kit 2.0 archive](downloads/sovereign-ooda-brand-kit-v2.0.zip?raw=true) retains the preceding treatment. The 22 October cover and kit remain in Git history and the retained [v1.3 download](downloads/sovereign-ooda-brand-kit-v1.3.zip?raw=true). The earlier clean-eye source and prompt have an explicit [history home](history/v1.3/README.md). They are historical, not the current palette. A source or branding update does not refresh any installed harness or GitHub repository-setting social preview.
-
-## Current portrait trading cards
-
-The [December v16 painted agent-card edition](agent-cards/README.md) provides six portrait fronts, role links, a PDF, editable SVG downloads and the complete card brand kit. The current vivid painted illustrations preserve the v15 wording, frames and colour families. The Star Command foil-pack cover and sliding gallery use these same fronts. These are the current profile-pack presentations. Kit 2.2 and the landscape renderer below remain available as earlier artwork.
-
-![Current six-card collection](agent-cards/six-agent-cards.png)
 
 ## Earlier landscape character cards
 
@@ -61,7 +59,7 @@ These are illustrations, not canonical architecture or operating instructions. [
 
 Both distinguish ordinary single-owner work from selective paired evaluation or high-value work. They do not establish runtime participation or benefit. The new vector sources keep labels and connectors maintainable.
 
-## Colour and type
+## Kit 2.2 colour and type
 
 ![Shared production colours](previews/colour-system.png)
 
@@ -69,10 +67,10 @@ Both distinguish ordinary single-owner work from selective paired evaluation or 
 
 **IBM Plex Mono** carries headers and metadata; **Barlow Condensed** carries character names, role titles and quotations; **Inter Bold** carries the central human statement and diagram hierarchy. Font files are bundled with their licences in [fonts](fonts/README.md). The palette, role of each colour, sizes and spacing are in [tokens](tokens.json) and the [guidelines](GUIDELINES.md).
 
-## Maintenance
+## Maintaining the archive
 
 Edit the data and SVG sources, then rebuild and inspect the exports. Do not use a new full-card image generation for a wording or spacing change: that reintroduces variation. Image generation is for the photographic/illustrative layer. Compare the collection at common size and at its intended viewing size. Preserve previous accepted work in version history.
 
 [Manifest and checksums](manifest.json) · [Reusable prompts](PROMPTS.md) · [Rendering instructions](templates/README.md).
 
-Created by Ben O’Hanlon, author of [The Ecosystem Operator](https://ecosystemoperator.substack.com/). Creator credit stays in metadata and accompanying text. A visible **sovereignharness.io** footer directs people to the project on all current shareable artwork, including the cover. Keep source-film/photo credits intact. [Public destination](https://sovereignharness.io/) is hosted separately from the private harness source.
+Created by Ben O’Hanlon, author of [The Ecosystem Operator](https://ecosystemoperator.substack.com/). Creator credit stays in metadata and accompanying text. The November cover includes a **sovereignharness.io** footer. Keep source-film/photo credits intact. [Public destination](https://sovereignharness.io/) is hosted separately from the private harness source.

@@ -1,4 +1,6 @@
-# Editable OODA artwork
+# Editable OODA artwork · November 2026 archive
+
+For the December portrait cards and Star Command cover, use the [current card guide](../agent-cards/BRAND-GUIDE.md).
 
 The editable artwork uses live SVG type and separate generated photographic layers. This makes copy, font weights, colours and spacing reproducible across the collection.
 
@@ -16,7 +18,7 @@ The editable artwork uses live SVG type and separate generated photographic laye
 
 ## Edit and render
 
-Use the repository checkout or extract [kit 2.2](../downloads/sovereign-ooda-brand-kit-v2.2.zip), keeping the brand and assets directories together. Install bundled TTFs when editing in a desktop vector editor. The renderer embeds the fonts automatically and makes no remote font or image requests.
+To rebuild the archived artwork separately, extract [kit 2.2](../downloads/sovereign-ooda-brand-kit-v2.2.zip), keeping the brand and assets directories together. Install bundled TTFs when editing in a desktop vector editor. The renderer embeds the fonts automatically and makes no remote font or image requests.
 
 Requirements: Python 3 (standard library only), Node.js and the pinned Playwright package. From this directory:
 
@@ -32,7 +34,7 @@ On Windows, use the available Python 3 command or its absolute executable path. 
 
 The renderer checks font loading, canvas boundaries, card-column overflow and the exact complete cover copy. It exports the layouts, lossless master, specimens and galleries. Review the resulting images visually: those checks do not establish composition quality or diagram correctness.
 
-The canonical role PNGs remain under assets/roles; diagram PNGs remain under brand/assets. Profile-pack numbers are artwork identifiers only. Research, Engineering and Client Account Lead use role labels. Harry's regular setup and bold second line share one font family and size.
+The landscape role PNGs remain under assets/roles; diagram PNGs remain under brand/assets. Profile-pack numbers are artwork identifiers only. Research, Engineering and Client Account Lead use role labels. Harry's regular setup and bold second line share one font family and size.
 
 ## Sources and review
 

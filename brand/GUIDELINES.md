@@ -1,10 +1,12 @@
-# OODA design guidelines
+# OODA design guidelines · November 2026 archive
+
+For the December portrait cards and Star Command cover, use the [current card guide](agent-cards/BRAND-GUIDE.md).
 
 Kit 2.2 · 20 November 2026. The collection includes the Faceless Man Client Account Lead card and uses Ben’s selected character-card direction throughout. It supersedes the old green/gold/bone palette for current production; prior work remains in Git history and the v1.3 archive.
 
 ## Purpose and visual identity
 
-Use the [current cover](../assets/sovereign-ooda-cover.jpg) and [character collection](previews/profile-cards.png) together as references. The family combines dark petrol teal, luminous mint, restrained orange, tactile print detail and disciplined typography. Nous Research / Hermes is an influence, not a licence to add third-party marks or claim official brand specifications.
+Use the [November cover](../assets/sovereign-ooda-cover.jpg) and [character collection](previews/profile-cards.png) together as references. The family combines dark petrol teal, luminous mint, restrained orange, tactile print detail and disciplined typography. Nous Research / Hermes is an influence, not a licence to add third-party marks or claim official brand specifications.
 
 Preserve each image's job and meaning. The eye carries human agency and the surrounding world. Baldwin counsels personal responsibility. Blake brings commercial accountability. Harry represents the sovereign's candidate interests. Bateson's woodland expresses ecology and relationships. Odysseus's ship, red cheek, distant Ithaca and hearth smoke express resourcefulness and homecoming. Architecture illustrations explain relationships governed by the written contracts.
 

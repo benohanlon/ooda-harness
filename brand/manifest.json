@@ -2,11 +2,11 @@
   "brand": "Sovereign OODA Harness",
   "kit_version": "2.2",
   "prepared_on": "2026-11-20",
-  "status": "Faceless Man Client Account Lead card and editable source added",
+  "status": "November 2026 archive. The assets list records files inside the kit 2.2 ZIP.",
   "asset_paths_relative_to": "repository root",
   "selection": "Ben selected the mint/teal/orange character-card direction and requested the OODA kit and graphics be updated.",
   "production": "Image-tool artwork layers; native SVG type/geometry; bundled local OFL fonts; checked Chromium exports.",
-  "destination": "https://sovereignharness.io/; displayed as sovereignharness.io on current shareable artwork",
+  "destination": "https://sovereignharness.io/",
   "numbering": "001 Baldwin, 002 Blake, 003 Harry; Research, Engineering and Client Account Lead unnumbered.",
   "attribution": "Ben O’Hanlon; retained film/photo credits on character cards. No invented photographer or quoted role copy.",
   "archive": "brand/downloads/sovereign-ooda-brand-kit-v2.2.zip",
@@ -404,7 +404,7 @@
     }
   ],
   "current_portrait_cards": {
-    "edition": "2026-12-v16-painted",
+    "edition": "2026-12-v17-sleeved",
     "manifest": "brand/agent-cards/cards.json",
     "guide": "brand/agent-cards/BRAND-GUIDE.md",
     "kit": "brand/agent-cards/card-brand-kit-december.zip",
@@ -413,6 +413,22 @@
       "revision": "2026-12-16-star-command-silver-seals",
       "source": "brand/agent-cards/star-command-pack-cover.png",
       "verification": "brand/agent-cards/pack-cover-verification.json"
-    }
+    },
+    "downloads": [
+      {
+        "file": "brand/agent-cards/card-brand-kit-december.zip",
+        "sha256": "36121da8e64a98ce33d8e74240680678281873669e2f8a8b09a77ab853cdb835"
+      },
+      {
+        "file": "brand/agent-cards/editable-fronts.zip",
+        "sha256": "13fa1a2933bf814fb1c3b9535ba28c61b523ae81213e143f0a6eebfecf95df70"
+      }
+    ]
+  },
+  "current_cover": {
+    "file": "assets/sovereign-harness-painted-share-v3.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha256": "ba7d25c6cf484875bfb6c250992ca9e8bd025d33c89e9e1ec2f311c8ea09458d"
   }
 }

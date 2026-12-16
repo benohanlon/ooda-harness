@@ -2,7 +2,7 @@
 
 <a name="sovereign-ooda-harness"></a>
 
-![Sovereign OODA Harness. A mint and petrol-teal eye reflects the surrounding world. There's something in you that the world needs. Counter-revolutionary manoeuvre warfare. Cognitive superiority within the distributed mind.](assets/sovereign-ooda-cover.jpg)
+[![A painted cyan and violet eye. There’s something in you that the world needs.](assets/sovereign-harness-painted-share-v3.jpg)](https://sovereignharness.io/)
 
 **Public alpha.** [Try a prompt](https://sovereignharness.io/#assignments) in your usual AI. No installation required. To build your own Sovereign Harness, open [sovereign-harness-template](https://github.com/benohanlon/sovereign-harness-template), choose **Use this template** and select **Private**. Add your context, chosen roles and working memory there. [Tell us how it went](https://github.com/benohanlon/ooda-harness/issues).
 

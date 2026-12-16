@@ -1,4 +1,6 @@
-# OODA artwork production briefs
+# OODA artwork production briefs · November 2026 archive
+
+For the December portrait cards and Star Command cover, use the [current card guide](agent-cards/BRAND-GUIDE.md).
 
 Use [guidelines](GUIDELINES.md), [tokens](tokens.json) and the relevant current artwork as the brief. The photographic layer and live type are separate. Copy or spacing changes belong in SVG/data, not a full-card generation.
 
