@@ -10,7 +10,7 @@
 
 [Download the interactive map](assets/harness-map/explorer.html?raw=1) · [Follow the role route (GIF)](assets/harness-map/overview.gif). Open the downloaded HTML to browse the page index and explore the full Graphify network.
 
-**Visual snapshot.** The interactive explorer covers 95 OODA pages at `cec5c33` (17 December 2026). The private team is illustrative. The overview image and GIF show the November role route. Use the component overview and task routes below for current navigation.
+**Visual snapshot.** The interactive explorer covers 98 OODA pages at `8fa51b0` (17 December 2026). The private team is illustrative. The overview image and GIF show the November role route. Use the component overview and task routes below for current navigation.
 
 ## The double helix
 
@@ -95,6 +95,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
             - [Gauntlet examples and research](skills/gauntlet/references/research.md)
         - [Writing and editing method](skills/writing-and-editing/SKILL.md)
             - [Maintained standard](skills/writing-and-editing/references/EDITORIAL-STANDARDS.md)
+            - [Brevity is King for a final cut or argument check](skills/brevity-is-king/SKILL.md)
             - [Career guidance](skills/writing-and-editing/references/career-writing.md)
             - [Diagram guidance](skills/writing-and-editing/references/visual-communication.md)
     - [Maintained collection catalogue](LISTS.md)

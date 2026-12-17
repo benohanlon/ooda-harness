@@ -101,8 +101,46 @@ function difference(left, right) {
 
 const show = (items) => items.map((m) => `L${m.line}: ${m.value}`).join('; ') || '—';
 
+// Inspect unmasked text. A joiner in a word, emoji or quotation can be intentional.
+const FORMAT_NAMES = new Map([
+  [0x00a0, 'no-break space'], [0x00ad, 'soft hyphen'], [0x200b, 'zero-width space'],
+  [0x200c, 'zero-width non-joiner'], [0x200d, 'zero-width joiner'],
+  [0x202f, 'narrow no-break space'], [0x2060, 'word joiner'], [0xfeff, 'embedded BOM'],
+]);
+
+function formatLocations(text) {
+  const map = new Map();
+  let line = 1, column = 0;
+  for (const ch of normal(text)) {
+    if (ch === '\n') { line++; column = 0; continue; }
+    column++;
+    if (!/[\p{Cf}\u00a0\u202f]/u.test(ch)) continue;
+    const code = ch.codePointAt(0);
+    if (!map.has(code)) map.set(code, { count: 0, locations: [] });
+    const entry = map.get(code);
+    entry.count++;
+    if (entry.locations.length < 12) entry.locations.push('L' + line + ':' + column);
+  }
+  return map;
+}
+
+function formatFindings(original, edited) {
+  const before = formatLocations(original), after = formatLocations(edited);
+  const describe = (e) => e ? e.locations.join(', ') +
+    (e.count > e.locations.length ? ' (' + e.count + ' total)' : '') : '—';
+  return [...new Set([...before.keys(), ...after.keys()])].map((code) => ({
+    kind: 'integrity',
+    finding: 'U+' + code.toString(16).toUpperCase().padStart(4, '0') + ' ' +
+      (FORMAT_NAMES.get(code) || (/\p{Bidi_Control}/u.test(String.fromCodePoint(code))
+        ? 'bidirectional control' : 'format character')),
+    change: before.has(code) ? (after.has(code) ? 'In both drafts' : 'Original only') : 'Edited only',
+    original: describe(before.get(code)), edited: describe(after.get(code)),
+    review: 'Check line and code point column. Preserve intentional language, layout and emoji.',
+  }));
+}
+
 export function compare(original, edited, protectedText = []) {
-  const findings = [];
+  const findings = formatFindings(original, edited);
   const before = inventory(original);
   const after = inventory(edited);
   const explanations = {
@@ -124,7 +162,7 @@ export function compare(original, edited, protectedText = []) {
   }
   for (const value of new Set(protectedText)) {
     if (!value.trim()) throw new Error('Protected text must not be empty.');
-    const word = /[\p{L}\p{N}_]/u;
+    const word = /[\p{L}\p{M}\p{N}_]/u;
     const first = Array.from(value)[0], last = Array.from(value).at(-1);
     const occurrence = (text) => {
       const result = [];
@@ -233,6 +271,7 @@ export function report(findings, diff, originalName, editedName, fingerprints) {
     '', 'Content checks compare document-wide counts. Repeated values show all candidate lines. Consult the diff to locate the change. Reordering alone does not trigger these checks.',
     '', '## Review coverage', '',
     '| Area | What this run establishes |', '| --- | --- |',
+    '| Text integrity | Scanned both complete texts for Unicode format characters and selected spaces. No authorship, metadata or statistical watermark check. |',
     '| Selected wording and content inventories | Scanned as listed above. Code, blockquotes and YAML front matter are excluded. Direct double-quoted passages are compared as quoted wording and excluded from style checks. Names and phrases require --protect. |',
     '| Original brief, recipient and relevant resources/instructions | Not checked by this tool. Use the current task and the sources selected through Writing and Editing. A source listing or retrieval does not prove application. |',
     '| Argument, causality, attribution, metric scope, voice and genre | Not assessed. Read the whole draft in context and use the relevant specialist guidance. A pattern match alone does not justify an edit. |',
@@ -297,7 +336,8 @@ export function main(args) {
     if (fs.statSync(p).size > 2 * 1024 * 1024) throw new Error('Inputs must be at most 2 MiB each.');
     const bytes = fs.readFileSync(p);
     if (bytes.includes(0)) throw new Error('Inputs must be UTF-8 text, not binary files.');
-    return { bytes, text: new TextDecoder('utf-8', { fatal: true }).decode(bytes), sha256: createHash('sha256').update(bytes).digest('hex') };
+    // Leave signature handling to normal() so a second U+FEFF stays visible.
+    return { bytes, text: new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(bytes), sha256: createHash('sha256').update(bytes).digest('hex') };
   };
   const original = read(originalPath), edited = read(editedPath);
   const findings = compare(original.text, edited.text, protectedText);

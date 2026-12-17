@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brevity is King"
+  short_description: "Check the argument and cut only what adds nothing"
+  default_prompt: "Use $brevity-is-king to check the structure and cut surplus words without changing my meaning or voice."
