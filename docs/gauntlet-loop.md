@@ -12,7 +12,7 @@ Give the lead the goal, reference and constraints. Let it identify parts that ca
 
 ## Run and judge
 
-The critic returns a verdict, the most consequential gap and the evidence that exposed it. The builder revises the work. The next critic inspects the revision under the same conditions. In the setup-guide example, return the first instruction where a new user gets stuck, then repeat the setup from that point of failure in a clean environment.
+The critic returns a verdict, the most consequential gap and the evidence that exposed it. The builder revises the work. The next critic inspects the revision under the same conditions. In the setup-guide example, identify the first instruction where a new user gets stuck. Have the next critic start the revised guide from the beginning in a clean environment. Check the earlier failure and the final installation.
 
 Keep the artifact and comparison results together so the owner can inspect progress. Stop when the work meets the agreed bar, further gains cease to matter, the owner intervenes or the available budget is spent. If separate parts pass, check that the assembled result still works for its intended user.
 
