@@ -12,6 +12,47 @@ const script = fileURLToPath(new URL('./editorial-check.mjs', import.meta.url));
 const content = (a, b, protect = []) => compare(a, b, protect).filter((f) => f.kind === 'content');
 const has = (findings, label) => findings.some((f) => f.finding === label);
 
+const integrity = (a, b) => compare(a, b).filter((f) => f.kind === 'integrity');
+
+test('explains an invisible change to a protected acronym', () => {
+  const changes = compare('OODA', 'O\u200bODA', ['OODA']);
+  assert.ok(has(changes, 'Protected text count changed'));
+  const f = changes.find((row) => row.kind === 'integrity');
+  assert.equal(f.finding, 'U+200B zero-width space');
+  assert.equal(f.edited, 'L1:2');
+  assert.equal(f.change, 'Edited only');
+});
+
+test('locates removed and embedded format characters in raw code point columns', () => {
+  const rows = integrity('\ufeffA\r\n> 🦊\u00ad\u202e', 'A\n> 🦊\ufeff');
+  assert.equal(rows.length, 3);
+  assert.equal(rows[0].original, 'L2:4');
+  assert.equal(rows[0].change, 'Original only');
+  assert.equal(rows[1].finding, 'U+202E bidirectional control');
+  assert.equal(rows[2].edited, 'L2:4');
+});
+
+test('keeps valid multilingual text and emoji intact during single-file review', () => {
+  const input = 'می\u200cروم 👩\u200d💻 10\u202f000\u00a0€';
+  const rows = integrity(input, input);
+  assert.equal(rows.length, 4);
+  assert.ok(rows.every((r) => r.change === 'In both drafts' && r.original === r.edited));
+  assert.equal(integrity('Café 東京', 'Café 東京').length, 0);
+});
+
+test('a combining accent cannot silently extend a protected name', () => {
+  const accented = 'Jose\u0301';
+  assert.ok(has(compare('Jose', accented, ['Jose']), 'Protected text count changed'));
+  assert.throws(() => compare(accented, accented, ['Jose']), /not found/u);
+  assert.deepEqual(compare(accented, accented, [accented]), []);
+});
+
+test('bounds repeated locations without hiding the count', () => {
+  const [f] = integrity('', '\u2060'.repeat(100));
+  assert.match(f.edited, /L1:12 \(100 total\)$/u);
+  assert.doesNotMatch(f.edited, /L1:13/u);
+});
+
 test('flags the agreed quantity, certainty, name, quotation and URL changes', () => {
   const original = fs.readFileSync(new URL('./examples/original.md', import.meta.url), 'utf8');
   const edited = fs.readFileSync(new URL('./examples/edited.md', import.meta.url), 'utf8');
@@ -221,6 +262,18 @@ test('CLI refuses two output names pointing to the same file before writing', (t
   fs.linkSync(out, path.join(f.dir, 'review.diff'));
   assert.equal(f.run('--out', out).status, 2);
   assert.equal(fs.readFileSync(out, 'utf8'), 'prior report');
+});
+
+test('CLI inspects a single draft without stripping a second BOM or editing the file', (t) => {
+  const f = fixture(t);
+  const input = '\ufeff\ufeffO\u200bODA\r\n👩\u200d💻';
+  fs.writeFileSync(f.original, input);
+  const result = spawnSync(process.execPath, [script, f.original, f.original], { encoding: 'utf8', windowsHide: true });
+  assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stdout, /U\+FEFF embedded BOM.*L1:1/u);
+  assert.match(result.stdout, /U\+200B zero-width space.*L1:3/u);
+  assert.match(result.stdout, /U\+200D zero-width joiner.*L2:2/u);
+  assert.equal(fs.readFileSync(f.original, 'utf8'), input);
 });
 
 test('CLI exposes input failures and prints explicit limits for an empty report', (t) => {

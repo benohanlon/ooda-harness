@@ -44,6 +44,18 @@ Style observations distinguish an existing pattern from a newly introduced one a
 
 The Markdown masking is deliberately limited: it excludes fenced/indented code, single-line inline code, blockquotes and leading YAML front matter. Direct double-quoted passages are compared as quoted wording and excluded from style checks. It is not a complete Markdown parser. Prose inside HTML, complex nested lists and unusual quote conventions may need manual review.
 
+## Inspect invisible characters
+
+The comparison also checks the complete text, including code and quotations, for Unicode format characters (Cf), no-break spaces and narrow no-break spaces. A leading UTF-8 byte order mark is treated as an encoding signature. For a single draft, supply the same file twice.
+
+    node editorial-check.mjs draft.md draft.md
+
+For example, a zero-width space between the two O characters in OODA on the first line appears as U+200B at L1:2. If a protected phrase fails in the original, inspect that file without the protection option first.
+
+Locations count from one in Unicode code points, including combining marks. Each character has up to 12 locations per file and a total if there are more. “In both drafts” records presence only. Inspect the locations for movement or changes in count.
+
+The checker never edits the files. Preserve joiners in names, scripts and emoji, direction controls and intentional spacing. Only correct a confirmed paste error in an editable passage, then verify the result. Keep quotations exact. This check cannot establish authorship, inspect file metadata or detect or remove a statistical watermark.
+
 ## Use with Writing and Editing
 
 When comparing two local drafts would help, run this command against the accepted original and draft. If Node or Git is unavailable, compare the drafts directly. Inspect the table with the diff. Apply the existing skill's checks for the brief, reader, evidence, meaning and voice. An empty report does not establish editorial acceptance. This tool can miss a polished rewrite that keeps the numbers but loses the author's point.
