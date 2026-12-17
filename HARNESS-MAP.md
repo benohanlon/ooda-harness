@@ -10,7 +10,7 @@
 
 [Download the interactive map](assets/harness-map/explorer.html?raw=1) · [Follow the role route (GIF)](assets/harness-map/overview.gif). Open the downloaded HTML to browse the page index and explore the full Graphify network.
 
-**Visual snapshot:** the interactive explorer and illustrations reflect the November 2026 map; the explorer's shared-source links select revision `38b29abd`. They do not automatically track repository changes. Use the component overview and task routes below for current navigation.
+**Visual snapshot.** The interactive explorer covers 95 OODA pages at `cec5c33` (17 December 2026). The private team is illustrative. The overview image and GIF show the November role route. Use the component overview and task routes below for current navigation.
 
 ## The double helix
 
