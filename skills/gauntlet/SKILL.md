@@ -72,7 +72,7 @@ When revision is authorised, use the [Gauntlet Loop](../../docs/gauntlet-loop.md
 1. **Challenge.** Return the most consequential evidenced gap, the comparison that exposed it and what must survive to the authorised builder.
 2. **Repair.** Change the cause at its owner. Identify the revised version. The builder checks the repair and any previously passing behaviour it could disturb.
 3. **Reassess independently.** Give a fresh critic the same request, reference, constraints and success criteria. Withhold the proposed fix and prior verdict. Replay the failed case and a previous success. If the basis changed, say why and revisit the affected comparisons.
-4. **Check the whole.** Follow the normal entry point to the result in the intended environment. Reopen sections and handoffs affected by changed dependencies. Reuse still-valid findings. If another material defect emerges, return it to step 1 within the stop conditions below.
+4. **Check the whole.** Follow the normal entry point to the result in the intended environment. Reopen sections and handoffs affected by changed dependencies. Reuse still-valid findings. If a material defect remains or emerges, return the highest-priority one to step 1 unless a stop condition applies.
 
 Stop when the standard is met, further gains cease to matter, the owner intervenes, the budget ends or progress requires new evidence, access or a decision. A stop leaves unmet conditions visible. A builder’s check alone leaves independent reassessment open.
 
@@ -86,7 +86,7 @@ Lead with the reviewed version, the decision it supports and the decisive eviden
 
 Give one concrete next action. In a direct review, “begin” takes up that action when scope, destination and authority are clear. Existing approvals still apply.
 
-In a commissioned loop, return the verdict, evidence, open checks and recommended action to the commissioning agent. It can proceed, commission another pass or refer a reserved decision to its owner within the delegation. If ownership transfers, [follow the handoff](../../docs/loops.md#design-a-loop) until accepted or declined. Keep it open if confirmation is unavailable. Record what the evidence changed or justified retaining when known.
+In a commissioned loop, return the verdict, evidence, open checks and recommended action to the commissioning agent. Within its delegation, it can proceed, commission a repair and fresh reassessment, or refer a reserved decision to its owner. If ownership transfers, [follow the handoff](../../docs/loops.md#design-a-loop) until accepted or declined. Keep it open if confirmation is unavailable. Record what the evidence changed or justified retaining when known.
 
 For continuing work, keep the exact revision, findings, remaining checks and next owner in the existing record when authorised. Verify that another worker can resume from it. Keep a reproducible case when a failure merits replay and confirm the lesson on comparable work before making it standing guidance.
 
