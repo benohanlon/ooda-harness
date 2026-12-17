@@ -309,11 +309,11 @@ Do not replace accurate terminology merely to create variation. Simplify the und
 
 ### Mandatory final cut
 
-Run this after meaning, evidence, structure and any ask are settled. This is a deletion pass, not another rewrite.
+Once meaning, evidence, structure and any ask are settled, make one deletion pass. [Brevity is King](../../brevity-is-king/SKILL.md) can perform this pass. Keep surviving words in order and adjust only punctuation, spacing and capitalisation at a join.
 
 Remove wording that does not materially improve the piece’s purpose, meaning, evidence, narrative progression or readability. For outreach, prioritise relevance, credibility and ease of reply. Preserve deliberate scene-setting, metaphor and repetition when they perform a clear job.
 
-Delete or rewrite:
+Consider cutting the following where nothing important would be lost.
 
 - throat-clearing, scene-setting and generic pleasantries that delay the point;
 - generic networking language such as “compare notes”, “pick your brain”, “would love to chat”, “keep me in mind” or “I came across X and like Y” when the real intent can be stated directly;
@@ -322,16 +322,16 @@ Delete or rewrite:
 - a second sentence that merely restates the first in more abstract language;
 - a closing sentence that adds ceremony but no decision, question or useful next step.
 
-Check these drafting constraints once: direct ownership, immediate intent, concrete evidence, preserved argument, accurate confidence and natural warmth. Revise only wording that fails those tests.
+Check these drafting constraints once: direct ownership, immediate intent, concrete evidence, preserved argument, accurate confidence and natural warmth. Restore any deletion that fails those tests. Flag problems that require fresh wording for an authorised edit.
 
 For outreach, ask these questions where they fit the message’s purpose. An application follow-up may deliberately close by respecting the process; do not force a question into the author’s chosen close:
 
-1. What problem am I saying they may have?
+1. What might the reader recognise as relevant? Have I assumed a problem they have never described?
 2. What have I done that makes that claim worth reading?
 3. Is it obvious that I may want to work with them when that is the intent?
 4. Can they answer the final question directly?
 
-If a sentence does not serve the message’s purpose, evidence or deliberate relationship intent, cut it. Prefer an ordinary concrete sentence over a more polished one. Do not add replacement prose merely because something was deleted. Once the deadwood is gone, stop.
+If a sentence does not serve the message’s purpose, evidence or deliberate relationship intent, cut it. Stop when the next cut would weaken the piece.
 
 ## Basis
 

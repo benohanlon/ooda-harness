@@ -95,6 +95,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
             - [Gauntlet examples and research](skills/gauntlet/references/research.md)
         - [Writing and editing method](skills/writing-and-editing/SKILL.md)
             - [Maintained standard](skills/writing-and-editing/references/EDITORIAL-STANDARDS.md)
+            - [Brevity is King for a final cut or argument check](skills/brevity-is-king/SKILL.md)
             - [Career guidance](skills/writing-and-editing/references/career-writing.md)
             - [Diagram guidance](skills/writing-and-editing/references/visual-communication.md)
     - [Maintained collection catalogue](LISTS.md)
