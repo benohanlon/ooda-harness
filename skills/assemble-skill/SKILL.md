@@ -72,6 +72,7 @@ Sketch the shortest path from a likely request to the material that resolves it.
 
 - Put the outcome and the most useful material near the top. Name sections after decisions or work. Use a table for alternatives and stable labels when people need to discuss individual components.
 - Keep maintained material with its owner. Link the relevant passage or example at the point of use. A single template can support two different closing questions.
+- Ask which decisions a future maintainer would struggle to reconstruct. Where it helps, link the original source, explain what you adopted or changed and point to a worked example or a test that could expose a regression. A short [resource index](references/research.md) can serve several decisions. Keep private evidence with its authorised owner.
 - Write instructions for choices the materials leave open. Keep optional research out of a straightforward execution path.
 - Follow the [package guidance](../../SKILLS.md#package-the-method) for discovery, dependencies and handoffs. Put reusable design and synthetic examples in shared sources. Keep personal material, correspondence and account details private.
 
@@ -95,3 +96,5 @@ For a substantial checkpoint, [Gauntlet](../gauntlet/SKILL.md) challenges the so
 Use the [revision loop](../gauntlet/SKILL.md#revision-loop) for consequential changes. Reproduce the problem, revise the skill and have a fresh critic try the same request and a previous success. Check the [whole path](#review-an-existing-skill) again if a dependency changed. Did the change save the user a correction? Did it preserve useful judgement? See the [worked comparison](examples/revising-an-introduction.md#what-to-test).
 
 Return the skill or preview, the consequential decisions and the checks that support them. Distinguish a valid package from a successful trial and from [verified use on the target host](../../SKILLS.md#bind-and-verify-in-the-runtime). Keep corrections and test results with the existing owner. The assignment determines publication, installation and action authority.
+
+[Design sources and decisions](references/research.md) · [Worked example](examples/revising-an-introduction.md) · [Evaluation cases](examples/revising-an-introduction.md#what-to-test)

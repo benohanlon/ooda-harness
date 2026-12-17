@@ -90,4 +90,4 @@ In a commissioned loop, return the verdict, evidence, open checks and recommende
 
 For continuing work, keep the exact revision, findings, remaining checks and next owner in the existing record when authorised. Verify that another worker can resume from it. Keep a reproducible case when a failure merits replay and confirm the lesson on comparable work before making it standing guidance.
 
-[Research and implementation references](references/research.md) · [Skill catalogue](../../SKILLS.md)
+[Research and implementation references](references/research.md) · [Design decisions and replay](references/research.md#design-decisions-and-replay) · [Skill catalogue](../../SKILLS.md)
