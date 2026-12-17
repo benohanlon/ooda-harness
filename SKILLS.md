@@ -4,6 +4,7 @@ This catalogue lists the reusable skills packaged at this OODA Harness revision.
 
 | Skill | Purpose | Coordination |
 | --- | --- | --- |
+| [Assemble a Skill](skills/assemble-skill/SKILL.md) | Turn a recurring task or a correction into a reusable method and try it on real requests. | The task owner supplies the accepted decisions and judges the trial. See the [worked redesign](skills/assemble-skill/examples/revising-an-introduction.md). |
 | [Create Cron Job](skills/create-cron-job/SKILL.md) | Commission scheduled work, verify execution and delivery, and reconcile its operational record. | The commissioning owner selects the runtime and task method; the skill retains canonical scheduling guidance. |
 | [Deploy Harness](skills/deploy-harness/SKILL.md) | Install, refresh or recover the shared foundation and the recipient’s private connection in selected profiles or workspaces. | Head of Harness Engineering maintains the method. The current commission selects targets and accepted sources. |
 | [Freshness Check](skills/freshness-check/SKILL.md) | Get a chat or assignment current. Recover the focus, what changed, what is still open and where to pick up. | Each role checks the sources it relies on and keeps material changes with their owners. |
@@ -36,6 +37,8 @@ Ask “Ask Maester what we already hold that could improve this work” for a fo
 [LISTS.md](LISTS.md) routes to the packaged community directory, selected research resources and existing editorial references. Load resources when the assignment calls for them. Required package references and cross-skill dependencies must be available in the actual deployment; a link alone does not load them.
 
 ## Assembly
+
+Use [Assemble a Skill](skills/assemble-skill/SKILL.md) to develop or revise a method. The [worked redesign](skills/assemble-skill/examples/revising-an-introduction.md) follows a correction from the first draft to a set of tests.
 
 A skill gives an agent a reusable way to produce an outcome. Start with the decision or work someone needs, who benefits, and the evidence that would show a useful result. Use the current assignment and role contract to supply authority and accountability.
 

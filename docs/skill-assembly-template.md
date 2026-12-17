@@ -1,6 +1,6 @@
 # Assemble an OODA skill
 
-The maintained instructions are under [Assembly in the skill catalogue](../SKILLS.md#assembly).
+Use [Assemble a Skill](../skills/assemble-skill/SKILL.md) to design and test a method. See the [worked redesign](../skills/assemble-skill/examples/revising-an-introduction.md) or go straight to the [assembly guidance](../SKILLS.md#assembly).
 
 ## Package the method
 
