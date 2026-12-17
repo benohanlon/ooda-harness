@@ -130,7 +130,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
 | Find past reports and compare insights over time | The private harness's Report Log index, following the [shared retention and retrieval convention](docs/operating-contract.md#report-log). Producing roles retain their full editions and original evidence. |
 | Create or revise scheduled work | [Create Cron Job](skills/create-cron-job/SKILL.md), with the existing method for the task being scheduled. |
 | Set up, update or recover an installation | [Getting started](docs/getting-started.md). For setup from a chat, use the [copyable bootstrap prompt](docs/bootstrap.md#copy-into-chat). |
-| Turn recurring work into a skill or repair one that has drifted | [Assemble a Skill](skills/assemble-skill/SKILL.md) and the [assembly guidance](SKILLS.md#assembly). |
+| Build or review a skill as the harness changes | [Assemble a Skill](skills/assemble-skill/SKILL.md) and the [assembly guidance](SKILLS.md#assembly). |
 | Find a method or look up a maintained source | [Skills](SKILLS.md) or [Lists](LISTS.md). For example, the [Writing and Editing skill](skills/writing-and-editing/SKILL.md) leads to the [editorial standard](skills/writing-and-editing/references/EDITORIAL-STANDARDS.md), which repository guidance also cites directly. |
 | Curate the private library or choose useful reading | [Ask Maester](skills/ask-maester/SKILL.md), the configured private library home and [maintained resource routes](LISTS.md). Keep original files and source notes with their existing owners. |
 | Review or refine a visual artifact | [Polish Design](skills/polish-design/SKILL.md), the actual artwork, accepted brief and relevant approved examples. |
