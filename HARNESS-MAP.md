@@ -68,6 +68,8 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
             - [Commission a configured role group](docs/bootstrap-group.md)
             - [Reusable group settings template](docs/eval-group-template.md)
     - [Skill catalogue and assembly instructions](SKILLS.md)
+        - [Assemble a Skill](skills/assemble-skill/SKILL.md)
+            - [Worked redesign of an introduction skill](skills/assemble-skill/examples/revising-an-introduction.md)
         - [Forwarding address for skill assembly](docs/skill-assembly-template.md)
         - [Worked assembly with supplied materials and bounds](examples/skill-materials-assembly.md)
         - [Curate holdings and find useful reading](skills/ask-maester/SKILL.md)
@@ -88,7 +90,9 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
         - [Orient to current work and evidence](skills/perception-check/SKILL.md)
             - [Synthetic role walkthrough](examples/perception-check-role.md)
         - [Review bounded work against its brief](skills/sense-of-taste/SKILL.md)
-        - [Gauntlet for multi-part work checkpoints](skills/gauntlet/SKILL.md)
+        - [Gauntlet for independent review of decisions, sources and results](skills/gauntlet/SKILL.md)
+            - [Revision and independent reassessment](docs/gauntlet-loop.md)
+            - [Gauntlet examples and research](skills/gauntlet/references/research.md)
         - [Writing and editing method](skills/writing-and-editing/SKILL.md)
             - [Maintained standard](skills/writing-and-editing/references/EDITORIAL-STANDARDS.md)
             - [Career guidance](skills/writing-and-editing/references/career-writing.md)
@@ -128,6 +132,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
 | Find past reports and compare insights over time | The private harness's Report Log index, following the [shared retention and retrieval convention](docs/operating-contract.md#report-log). Producing roles retain their full editions and original evidence. |
 | Create or revise scheduled work | [Create Cron Job](skills/create-cron-job/SKILL.md), with the existing method for the task being scheduled. |
 | Set up, update or recover an installation | [Getting started](docs/getting-started.md). For setup from a chat, use the [copyable bootstrap prompt](docs/bootstrap.md#copy-into-chat). |
+| Build or review a skill as the harness changes | [Assemble a Skill](skills/assemble-skill/SKILL.md) and the [assembly guidance](SKILLS.md#assembly). |
 | Find a method or look up a maintained source | [Skills](SKILLS.md) or [Lists](LISTS.md). For example, the [Writing and Editing skill](skills/writing-and-editing/SKILL.md) leads to the [editorial standard](skills/writing-and-editing/references/EDITORIAL-STANDARDS.md), which repository guidance also cites directly. |
 | Curate the private library or choose useful reading | [Ask Maester](skills/ask-maester/SKILL.md), the configured private library home and [maintained resource routes](LISTS.md). Keep original files and source notes with their existing owners. |
 | Review or refine a visual artifact | [Polish Design](skills/polish-design/SKILL.md), the actual artwork, accepted brief and relevant approved examples. |

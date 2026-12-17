@@ -1,55 +1,93 @@
 ---
 name: gauntlet
-description: Run Gauntlet at a work checkpoint to check how a multi-part deliverable applied its brief, feedback and source material. Use independent subagents, then reconcile findings, repair regressions and verify the whole.
+description: Independently review work and the decisions behind it against the original brief, feedback, sources, prior versions and harness standards. Use at a checkpoint or for repeated review of authorised revisions.
 ---
 
 # Gauntlet
 
-[Browse the latest OODA skills on GitHub](https://github.com/benohanlon/ooda-harness/blob/main/SKILLS.md)
+How well did we listen? What did we use, overlook or lose, and what difference did it make to the result?
 
-Review a defined checkpoint in a build or a completed run. Find where the work followed, missed or misapplied the brief, feedback and evidence. Protect what worked before improving the next iteration. Choose review sections from the actual work and its dependencies. For designing a standalone challenge, see [Gauntlets](../../docs/gauntlets.md).
+Review the work and the decisions that produced it. Give independent reviewers enough scope to discover evidence the builder or coordinator missed. Preserve what worked. Use the findings to decide what to keep, recover or change.
 
-Use [Sense of Taste](../sense-of-taste/SKILL.md) for the judgement in each review. [Freshness Check](../freshness-check/SKILL.md) can recover an assignment's current state when needed. Use the applicable harness guidance, selected role and domain methods. For prose, reviewers and parent use [Writing and Editing](../writing-and-editing/SKILL.md) and read the [Writing and Editorial Standards](../writing-and-editing/references/EDITORIAL-STANDARDS.md).
+[Establish the record](#1-establish-the-record-before-delegating) · [Independent reviews](#2-give-every-material-section-an-independent-reviewer) · [Reconcile](#3-reconcile-the-whole-and-recheck-the-affected-work) · [Revision loop](#revision-loop) · [Verdict](#4-return-a-verdict-and-one-next-action)
+
+A [checkpoint](../../docs/gauntlets.md) supports a decision on the reviewed version. A read-only review ends with a verdict. When the assignment includes revision, bring consequential repairs back for independent assessment.
 
 ## 1. Establish the record before delegating
 
-- Identify the work, checkpoint and version under review. Recover the original brief, required materials, expected access, constraints and prior accepted version or observed baseline. Open the originals and the actual result. Check the relevant chats, decisions, attachments and work records that can change the judgement. Preserve a revision or a before-state record if a repair would overwrite material evidence.
-- Collect **all in-scope user feedback verbatim, newest to oldest**. Preserve dates, source locators and context needed to understand each instruction. Read this record before assigning reviewers. Mark accepted directions, explicit supersessions, unresolved questions and ideas the user was exploring. Apply later corrections within their intended scope and preserve earlier decisions that still govern. Distinguish guidance and evidence available when the original agent acted from what later feedback requires now. Record archive or retrieval gaps explicitly.
-- Verify the source and access routes the assignment called for. Record what the original run actually used, what the reviewing context can now read or execute, and which checks remain blocked. A documented permission, available connector or source link is a route to check. Assess whether the original run's evidence shows that it retrieved and applied the material. Give each reviewer only the relevant evidence it is authorised to receive.
+Identify the intended user, outcome, decision owner, authority and effort available. Name the exact version, an inspectable standard of success and a prior result worth protecting. Open the original brief and actual work. Preserve the before-state if a repair could obscure it. Use [Freshness Check](../freshness-check/SKILL.md) where work has moved on.
+
+Collect and read **all in-scope user feedback verbatim, newest to oldest**. Keep dates, locators and enough context to distinguish decisions, corrections, questions and ideas under exploration. Apply each correction within its scope. Keep earlier decisions that still hold. Separate what the builder could know then from what the user wants now. Record gaps in the available history.
+
+Check the expected access, materials, selected role, relevant private guidance and specialist methods. Compare what the original run demonstrably used with what a reviewer can reach now. Start from the known record and give source reviewers the question and authorised routes beyond that selection.
 
 ## 2. Give every material section an independent reviewer
 
-Give each module or section a narrow, bounded assignment and a dedicated subagent. A module can be a stage of a workflow, a deliverable or a dependency such as access. Track which sections are assigned, returned or blocked. Run in batches when the work exceeds available slots. Give cross-module seams an explicit owner. For each section, derive a few observable checks from the brief and accepted feedback. Include the intended result, constraints and behaviour that should survive. Use a named, accessible comparison when it would make a qualitative judgement clearer. Keep that basis stable for the review pass. Record changes to it and revisit the affected findings.
+Assign a dedicated fresh subagent to each material section, including workflow stages and dependencies that affect the outcome. Name an owner for issues spanning sections. Track coverage and batch assignments when slots are limited.
 
-Supply each reviewer with the overall purpose, its module and deliverable version, the original brief and relevant sources, the full wording of applicable feedback in order, the baseline and the governing standards. Give direct source locators, permitted access, return format and an effort bound. Start in a fresh context with the review brief and sources, withholding inherited builder discussion and prior verdicts where the runtime allows. If a source bundles a verdict with the evidence, give the reviewer exact evidence ranges and mark where the verdict begins. Reviewers record an initial judgement from the originals and actual work before opening that verdict. Report earlier exposure when it limits independence. Review assignments are read-only unless explicitly commissioned to repair.
+### Challenge the evidence
 
-Each reviewer accounts for every material check, with evidence for the observed result, including passes. For an unverified check, state what is missing. Check coverage before drawing a verdict.
+Where an omission could change the judgement, give each relevant source its own focused reader. Select by the question the source can answer. Keep the search within the authorised task. For example, a recording may preserve intent, a working document the agreed passage, and a later conversation a correction.
 
-For consequential findings, ask for:
+| Perspective | What to investigate |
+| --- | --- |
+| Original sources and [living memory](../../docs/ecology-of-mind.md#memory-workers-and-useful-retrieval) | Look for relevant conversations, recordings, decisions, attachments, prior cases and lessons beyond the handover. Which original changes the judgement? What evidence challenges it? |
+| Guidance and chronology | Give a separate reader the verbatim record when intent evolved. Replay it oldest first to explain how decisions changed. Check against the latest directions. Flag unresolved conflicts and proposed ideas that became requirements without agreement. |
+| Versions and dependencies | Compare the accepted baseline, consequential intermediate versions and current result. Trace lost meaning, attribution, links, examples and handoffs. Identify useful cuts, deliberate removals and what a stronger assembly could recover. |
+| Standards and orientation | Use [SOUL](../../SOUL.md), the selected brief and relevant methods. Point to the decision, passage or action that demonstrates application or departure. Explain what difference it makes. |
 
-- The applicable instruction or feedback, the exact place in the current work and how it was applied. Cite the observed outcome separately from the source or execution trace. For consequential actions, inspect the resulting state and any unintended material effects in the intended account or environment. Use existing evidence or a safe authorised check when repeating the original action would change live state.
-- What to preserve, what was omitted or misapplied, what regressed against an identified baseline and what could only be partly verified. Say whether a source was unavailable, available and overlooked, read but misapplied, or its use could not be established. Cite observations for these distinctions.
-- Examine additions as well as omissions: has the work, or this review, introduced unnecessary work, restrictions or commitments? Ground material obligations in the governing requirements, the user's actual choices or a justified necessity for a truthful, useful result. Remove unsupported additions, preserve chosen commitments and distinguish optional improvements from acceptance requirements.
-- The consequence and the smallest change that delivers the intended outcome at the required quality. If the work technically meets the brief but would still fail its intended reader or user, show where and how. Say what check would show the repair worked when behaviour changes. Name any access or authority gap and, for consequential uncertainty, what evidence would change the judgement.
+Feed recovered evidence back while the work is live. If it changes the brief or a test, update the record and reopen just the affected reviews. Record the change so the comparison remains interpretable.
 
-If subagents are unavailable, complete useful direct checks and state which independent reviews are outstanding. Report the checkpoint as partial.
+### Review the work
+
+Give each reviewer the purpose, exact version, bounded question, relevant originals, applicable verbatim feedback, authorised access, baseline, expected return and effort limit. Derive observable checks from the brief, including a behaviour that must survive. Share only material the reviewer may receive. Reviewers work read-only unless explicitly commissioned to repair. The builder’s authority stays with the builder.
+
+Use [Sense of Taste](../sense-of-taste/SKILL.md). Read cold as the intended recipient, then test the strongest plausible objection. Withhold the builder’s rationale and earlier verdicts until the reviewer forms an initial judgement. Where they share a file with the evidence, identify the evidence range. Disclose limits on independence.
+
+For prose, reviewers and parent use [Writing and Editing](../writing-and-editing/SKILL.md) and read the [Writing and Editorial Standards](../writing-and-editing/references/EDITORIAL-STANDARDS.md). Compare the actual wording with the intended argument, voice, agency and evidence. For example, did a shorter draft keep the figure but lose who acted, what was measured or why it mattered? Recover the supported claim and keep the useful cut.
+
+**Reviewer return.** Lead with a verdict on the assigned question and the most consequential evidenced gap, or explain why the section passes. Account for each material check, including passes and gaps. Show the applicable instruction or evidence, where it appears in the result, the consequence and the smallest warranted repair or reason to leave it alone. Distinguish unavailable evidence, overlooked material, misapplication and unknown use. Support claims of regression with an earlier result.
+
+For actions, verify the resulting state and unintended effects in the intended account or environment. Use existing evidence or a safe authorised test if repeating the action would change live state. If independent reviewers are unavailable, complete useful direct checks, name the outstanding reviews and report partial coverage.
 
 ## 3. Reconcile the whole and recheck the affected work
 
-The parent reads every return, opens the decisive original evidence and traces material feedback to its disposition in the assembled work. Check for steering that arrived during the review. Resolve contradictions against the evidence and retain material uncertainty. Review the assembled result against the original brief, including behaviour that depends on more than one section. Reuse an earlier review when its work, evidence and acceptance basis still apply. Reopen an affected section or seam when a changed dependency can alter its finding.
+At every checkpoint, including read-only reviews, the parent reads every return, checks coverage and opens the decisive originals. Follow a normal request through the assembled work and its handoffs. Check behaviour that depends on several individually sound sections. Trace each material correction to the result. Reconcile conflicts against evidence, check for new steering and retain meaningful uncertainty. Challenge unnecessary additions, restrictions and work introduced by either the builder or the review.
 
-Judge your own process. Where did the agent lose the brief, overlook an available source, misread a correction, fail to execute or fail to verify? Distinguish observed failures from inferred causes. Assess impact and identify the repair, including whether earlier good work would be lost by changing it. Preserve sound parts and choose between a local edit, reassembly, a rewrite or a refactor based on the observed failure.
+Use [OODA](../../docs/ecology-of-mind.md#loops-within-loops-across-overlapping-relationships) to locate the cause of a material failure. Apply the same questions to the review itself.
 
-Apply repairs within the current assignment's authority. Recheck the affected result in the intended environment and any previously passing behaviour the change could disturb. End the pass when the material findings are resolved or further work needs new evidence, access or a decision. Keep the review within the agreed effort.
+| Question | What could change? |
+| --- | --- |
+| Observe — What was available and what did we miss? | Check whether a shared search or handover excluded a decisive source. |
+| Orient — How did we interpret it? | Revisit the framing if a correction about length became permission to change the claim. |
+| Decide — Why did we choose this approach? | Compare alternatives. Recover a stronger earlier passage when it still serves the current purpose. |
+| Act — What actually happened? | Verify the user’s result. A correct draft may still have reached the wrong destination. |
 
-If work continues across sessions, leave the exact revision in the existing work record when authorised, together with verified findings, unresolved issues and the next check. Verify that the route opens the reviewed result and identifies the next decision without relying on chat history. For a consequential, reproducible regression, consider keeping a small case with the original input, required access, expected outcome and what should still work. Confirm the lesson on a comparable run before promoting it into standing guidance.
+Distinguish observations from inferred causes. If the review exposed a mistaken assumption, change the question and revisit decisions that depended on it. Preserve sound work. Choose a local edit, reassembly, rewrite or refactor according to the failure. A missing instruction and a failure to apply an existing one call for different remedies.
 
-See [Research and implementation references](references/research.md) when choosing an evaluator, a replayable check or a runtime for longer review work.
+### Revision loop
+
+When revision is authorised, use the [Gauntlet Loop](../../docs/gauntlet-loop.md). Parallel reviews of one version form one pass. A further pass examines a revision.
+
+1. **Challenge.** Return the most consequential evidenced gap, the comparison that exposed it and what must survive to the authorised builder.
+2. **Repair.** Change the cause at its owner. Identify the revised version. The builder checks the repair and any previously passing behaviour it could disturb.
+3. **Reassess independently.** Give a fresh critic the same request, reference, constraints and success criteria. Withhold the proposed fix and prior verdict. Replay the failed case and a previous success. If the basis changed, say why and revisit the affected comparisons.
+4. **Check the whole.** Follow the normal entry point to the result in the intended environment. Reopen sections and handoffs affected by changed dependencies. Reuse still-valid findings. If a material defect remains or emerges, return the highest-priority one to step 1 unless a stop condition applies.
+
+Stop when the standard is met, further gains cease to matter, the owner intervenes, the budget ends or progress requires new evidence, access or a decision. A stop leaves unmet conditions visible. A builder’s check alone leaves independent reassessment open.
 
 ## 4. Return a verdict and one next action
 
-Lead with the verdict for the reviewed version. Use **Ready to submit** when submission is the next step and material acceptance conditions are verified. For an intermediate checkpoint, name what the work is ready for. Use **Needs rework** when further changes are needed. Name the appropriate repair, such as reassembly, refactoring, rewriting or refinement, and what must survive it. Use **Blocked** when missing evidence, access or a decision prevents the next material step. Say who can unblock it. A partial review cannot clear an unverified material condition.
+Lead with the reviewed version, the decision it supports and the decisive evidence. Say what survived, what changed between passes, what was verified and what remains open. A partial review cannot clear an unverified material condition.
 
-Give the decisive evidence, any repairs you verified and one concrete next action. Name the artifact and destination when recommending submission. Name the changes and how to verify them when recommending rework. For a direct review, a reply of **begin** takes up that single stated action when the destination and authority are clear. Follow any existing approval requirements and resolve material ambiguity before acting.
+- **Ready to submit** when submission is next and material conditions are verified. Name the artifact and destination. For an intermediate checkpoint, say which next step is ready.
+- **Needs rework** when a repair is warranted. Name the change, what must survive and how to verify it.
+- **Blocked** when evidence, access or a decision prevents progress. Name who can unblock it.
 
-When commissioned by another agent in a loop, return the same verdict, evidence, open checks and recommended action through the agreed handover route. The commissioning agent decides whether to proceed, commission a revision or seek the decision owner's approval, according to its authority.
+Give one concrete next action. In a direct review, “begin” takes up that action when scope, destination and authority are clear. Existing approvals still apply.
+
+In a commissioned loop, return the verdict, evidence, open checks and recommended action to the commissioning agent. Within its delegation, it can proceed, commission a repair and fresh reassessment, or refer a reserved decision to its owner. If ownership transfers, [follow the handoff](../../docs/loops.md#design-a-loop) until accepted or declined. Keep it open if confirmation is unavailable. Record what the evidence changed or justified retaining when known.
+
+For continuing work, keep the exact revision, findings, remaining checks and next owner in the existing record when authorised. Verify that another worker can resume from it. Keep a reproducible case when a failure merits replay and confirm the lesson on comparable work before making it standing guidance.
+
+[Research and implementation references](references/research.md) · [Skill catalogue](../../SKILLS.md)

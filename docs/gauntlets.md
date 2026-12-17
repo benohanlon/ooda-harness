@@ -2,6 +2,8 @@
 
 In OODA, a gauntlet is a set of challenges used to judge a piece of work or a system against a stated standard. One pass produces evidence and a verdict. The owner can accept the result, decline it or commission a revision. A [loop](loops.md) forms when the verdict guides another attempt and the revised work comes back for assessment.
 
+Use the [Gauntlet skill](../skills/gauntlet/SKILL.md) to review work against its original brief, the decisions that shaped it and the evidence of what happened.
+
 ## Design a gauntlet
 
 | Question | What to specify |

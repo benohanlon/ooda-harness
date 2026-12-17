@@ -4,6 +4,7 @@ This catalogue lists the reusable skills packaged at this OODA Harness revision.
 
 | Skill | Purpose | Coordination |
 | --- | --- | --- |
+| [Assemble a Skill](skills/assemble-skill/SKILL.md) | Build a reusable method or [review an existing skill](skills/assemble-skill/SKILL.md#review-an-existing-skill) for regressions and fit with the harness. | The task owner supplies the accepted decisions and judges the trial. See the [worked redesign](skills/assemble-skill/examples/revising-an-introduction.md). |
 | [Create Cron Job](skills/create-cron-job/SKILL.md) | Commission scheduled work, verify execution and delivery, and reconcile its operational record. | The commissioning owner selects the runtime and task method; the skill retains canonical scheduling guidance. |
 | [Deploy Harness](skills/deploy-harness/SKILL.md) | Install, refresh or recover the shared foundation and the recipient’s private connection in selected profiles or workspaces. | Head of Harness Engineering maintains the method. The current commission selects targets and accepted sources. |
 | [Freshness Check](skills/freshness-check/SKILL.md) | Get a chat or assignment current. Recover the focus, what changed, what is still open and where to pick up. | Each role checks the sources it relies on and keeps material changes with their owners. |
@@ -12,7 +13,7 @@ This catalogue lists the reusable skills packaged at this OODA Harness revision.
 | [Perception Check](skills/perception-check/SKILL.md) | Refresh situational awareness over an agreed horizon. Report material observations, decisions and gaps. | Chief of Staff normally coordinates the wider picture. You can request a check directly. |
 | [Writing and Editing](skills/writing-and-editing/SKILL.md) | Draft, edit and review prose, including advisory replies, while preserving meaning, evidence, argument and voice. | The producing role remains accountable. |
 | [Sense of Taste](skills/sense-of-taste/SKILL.md) | Judge bounded work against its brief, original evidence, purpose and standards. Preserve successful work and identify material gaps. | Supports judgement within an enduring role’s pair or an explicitly assigned review. |
-| [Gauntlet](skills/gauntlet/SKILL.md) | Check a multi-part work checkpoint against the brief, verbatim feedback and evidence. Identify regressions and repairs. | One independent subagent reviews each material section. The parent reconciles the whole and verifies repairs within scope. |
+| [Gauntlet](skills/gauntlet/SKILL.md) | Review the work and the decisions behind it against the brief, verbatim feedback, evidence and standards. | Independent reviewers challenge sources and sections. The parent reconciles the whole. A [revision loop](skills/gauntlet/SKILL.md#revision-loop) brings changed work back to a fresh critic. |
 | [Ask Maester](skills/ask-maester/SKILL.md) | Curate knowledge libraries, recover useful holdings, recommend canonical sources and acquisitions, and find missing reading material. | A commissioned curator maintains the private library routes; Research Lead and domain owners retain inquiry and application decisions. |
 | [Polish Design](skills/polish-design/SKILL.md) | Critique and refine visual artifacts against their purpose, medium and selected accomplished references. | The producing role owns the artifact. Uses source-informed craft review; Gauntlet retains general source-fidelity review. |
 | [Community Research](skills/community-research/SKILL.md) | Investigate what relevant communities say about a harness-engineering question, following substantive discussion to original evidence and implementations. | Research Lead maintains the method and community routes with Engineering’s technical input. |
@@ -36,6 +37,8 @@ Ask “Ask Maester what we already hold that could improve this work” for a fo
 [LISTS.md](LISTS.md) routes to the packaged community directory, selected research resources and existing editorial references. Load resources when the assignment calls for them. Required package references and cross-skill dependencies must be available in the actual deployment; a link alone does not load them.
 
 ## Assembly
+
+Use [Assemble a Skill](skills/assemble-skill/SKILL.md) to develop or revise a method. The [worked redesign](skills/assemble-skill/examples/revising-an-introduction.md) follows a correction from the first draft to a set of tests.
 
 A skill gives an agent a reusable way to produce an outcome. Start with the decision or work someone needs, who benefits, and the evidence that would show a useful result. Use the current assignment and role contract to supply authority and accountability.
 
