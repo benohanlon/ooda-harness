@@ -11,17 +11,18 @@ Ask of every deletion, **what does the reader lose?** An unchanged draft can pas
 
 | Request | What to do | What to return |
 | --- | --- | --- |
-| Final cut (default), including “check the structure and cut” | Delete from the supplied wording. Keep surviving words in order. | Clean copy, unchanged if every word earns its place. |
+| Final cut (default) | Delete from the supplied wording. Keep surviving words in order. | Clean copy, unchanged if every word earns its place. |
+| Check the structure and cut | Check the argument, then make the same strict cut. | Return the copy. Flag any consequential gap or misplaced reason separately unless asked for copy alone. |
 | Hybrid, or edit for clarity and then cut | Make one integrated clarity edit using [Writing and Editing](../writing-and-editing/SKILL.md) and its [editorial standard](../writing-and-editing/references/EDITORIAL-STANDARDS.md). Save that wording as the baseline for the cut. | The edited text after one deletion pass. |
 | Check only, including “check the structure” | Read for the argument and identify any loss of meaning. | A verdict and the most consequential finding. Leave the prose intact. |
 
-When Writing and Editing is already in use, this skill can perform its [final cut](../writing-and-editing/references/EDITORIAL-STANDARDS.md#mandatory-final-cut) once. If that cut is complete, review the result instead of starting a second edit. Preserve verbatim passages exactly. For grammar-only requests, correct grammar without shortening the text.
+For spelling, punctuation or grammar alone, make only the requested corrections. Preserve verbatim passages exactly. Cut only text open to shortening. This counts as the [final cut](../writing-and-editing/references/EDITORIAL-STANDARDS.md#mandatory-final-cut) in Writing and Editing. If it is complete, check the result once.
 
 Use one editor for ordinary work. An independent Gauntlet can evaluate the output when commissioned. These checks require no external services or third-party skills.
 
 ## Read for the argument
 
-Start with the reader’s question. Find the governing answer. When does the reader need it? For each group of reasons, what do they establish together? Does the author's conclusion follow, with the necessary qualifications? Look for a missing premise or an example doing a distinct job. Preserve narrative reveals and genuine open questions. Never supply an unsupported answer.
+Start with the reader’s question. Can they find the answer when they need it? Do the reasons support it, belong together and follow a clear order? Distinguish a buried answer from a missing one. A cut can expose an answer by removing a preamble. Moving a reason requires permission to edit. Never supply an unsupported answer. Preserve necessary qualifications, narrative reveals and genuine open questions.
 
 ## Edit for clarity in hybrid mode only
 
@@ -37,4 +38,8 @@ Read the result cold. Compare with both the pre-cut draft and the original. Chec
 
 Stop when further cuts cost meaning, clarity or voice. No percentage target. Return clean copy unless asked for a review or comparison. When reviewing, distinguish a safe cut from a problem that needs rewriting.
 
-[Worked cuts and design sources](references/decisions.md) · [Optional local comparison for exact passages](../writing-and-editing/scripts/editorial-check/README.md)
+## Check text integrity
+
+If pasted text looks wrong or an exact match fails, use the [local checker](../writing-and-editing/scripts/editorial-check/README.md#inspect-invisible-characters) where available. Correct only confirmed copy artefacts within the brief. Preserve intentional characters and protected text. This inspection cannot establish authorship or detect or remove statistical watermarks.
+
+[Worked cuts and design sources](references/decisions.md) · [Try the evaluation cases](examples/evaluation-cases.md)

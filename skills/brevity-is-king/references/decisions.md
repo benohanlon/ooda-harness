@@ -25,13 +25,34 @@ A strict cut cannot turn “review” into “reviewed”. Keep the wording if d
 
 The original leaves the decision-maker unknown. Assigning the decision to the panel would add a claim.
 
+## When the reader needs an answer
+
+A director asks whether to renew on Friday.
+
+> The price is unchanged. We still need a data-processing agreement. Renew only if Legal signs it by Thursday.
+
+A structure check should identify the condition in the last sentence. A strict cut leaves the recommendation in place. If asked to check and cut, return the text and flag the buried decision separately. With a clarity edit authorised, lead with “Renew on Friday only if Legal signs the data-processing agreement by Thursday.” Keep the price if it matters to the decision.
+
+Remove the last sentence from the original and the recommendation is missing. Flag the gap. The price alone cannot tell the director whether to renew.
+
+## When a line sounds generic
+
+> Great question. The trial starts on Monday. This marks an exciting new chapter.
+
+For a timetable, keep “The trial starts on Monday.” In a personal reply, check what the opening acknowledges. “Thanks for spotting the wrong date” credits a specific contribution. Preserve that credit when present. Never invent a favour to make the reply sound warmer.
+
 ## Design sources
 
 | Source | What it contributes |
 | --- | --- |
 | [Barbara Minto’s Pyramid Principle](https://www.barbaraminto.com/course) | Test whether the reasons support the answer the reader needs. Preserve an intentional reveal. |
+| [Boston University · Sentence Clarity](https://www.bu.edu/teaching-writing/files/2020/03/Sentence-Clarity-Script.pdf) | Put the actor near the action when the evidence identifies them. |
+| [Simplified Technical English implementation](https://github.com/0xpili/simplified-technical-english) | Keep terminology stable and instructions in sequence. Apply these techniques selectively to ordinary prose. |
 | [Writing and Editorial Standards](../../writing-and-editing/references/EDITORIAL-STANDARDS.md) | Settle meaning, evidence, structure and voice before cutting. Keep the actor close to the action when a clarity edit is authorised. |
 | [Humanizer](https://github.com/blader/humanizer) and [Hermes Humanizer](https://github.com/NousResearch/hermes-agent/blob/main/skills/creative/humanizer/SKILL.md) | Treat generic praise, prefatory language and repeated conclusions as clues. Decide what the passage contributes before changing it. |
 | [Editorial checker](../../writing-and-editing/scripts/editorial-check/README.md) | Compare drafts and flag changes to protected wording. Word order alone cannot show whether a condition, attribution or courtesy survived. |
+| [SynthID text watermarking](https://deepmind.google/models/synthid/) | Statistical signals can depend on token choices. Inspecting Unicode cannot certify their absence. |
 
-For a private comparison, keep the original, the hybrid edit if used and the final cut together. Compare the author’s intended meaning with what a fresh reader infers. Keep private examples and judgements with their owner.
+For a private comparison, keep the original, the hybrid edit if used and the final cut together. Preserve paragraph breaks in blind comparisons. Compare the author’s intended meaning with what a fresh reader infers. Keep private examples and judgements with their owner.
+
+[Evaluation cases](../examples/evaluation-cases.md)

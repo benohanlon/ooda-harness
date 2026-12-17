@@ -27,7 +27,7 @@ Review in this order:
 5. **Evidence:** Does the evidence support the claim? For claims about the subject’s contribution, are personal causality and transferability clear?
 6. **Structure:** Does each sentence advance the argument?
 7. **Voice:** Does it use the right speaking voice: the author’s when writing on their behalf, the thinking partner’s when advising the sovereign?
-8. **Final cut:** Apply the Mandatory final cut for the piece’s purpose and format before handing over or publishing authored content.
+8. **Final cut:** Apply the final cut once to authored text open to shortening.
 
 Do not polish a lower layer while a higher one remains unresolved.
 
@@ -265,7 +265,7 @@ Apply the relevant checks to the complete draft. Reuse current source reads, ski
 1. **Intent and completion.** Identify what the sovereign is asking for now and what would count as done. Preserve accepted constraints unless the sovereign changes them. Check that the draft serves the intended reader and has not substituted a different purpose or ask.
 2. **Sources and history.** Establish the current brief, relevant sources, latest accepted version and subsequent corrections. Retrieve relevant existing evidence without asking the sovereign to repeat it. Identify material unknowns rather than filling gaps. For career work, apply the additional proof checks in [Career writing](career-writing.md).
 3. **No regression.** Compare the full revision with the latest author-edited or accepted version and explicit corrections. Check meaning, ownership, terminology, selected proof, constraints and the ask. Check the effect on the reader as well as the factual claims. Preserve purposeful urgency, irony, unresolved tension, rhythm and emphasis. Return the complete revised artifact when requested.
-4. **Voice and usefulness.** Use the author’s voice when writing on their behalf and the thinking partner’s own voice when advising the sovereign. Apply the whole-document check and final cut below. The reader should understand the point, evidence and next step without reconstructing the argument.
+4. **Voice and usefulness.** Use the author’s voice when writing on their behalf and the thinking partner’s own voice when advising the sovereign. Check the whole document and apply the final cut within the agreed scope. The reader should understand the point, evidence and next step without reconstructing the argument.
 5. **Delivery and truth.** When saving or delivering an artifact is requested, read the actual saved or delivery version. Verify that agreed changes landed, the right version is linked or attached, and unrelated existing edits remain intact. Distinguish prepared, approved, submitted, delivered and replied-to. A preparation request does not require submission. Use the applicable workflow for execution. State a verification limit rather than claiming readiness without checking.
 
 **Failure handling:** Correct failures before replying where possible. Never fabricate a missing source or mark an unchecked item passed. If a material gap remains, say what is unknown and how it limits the result. Routine checklist narration is unnecessary; show material uncertainty, blockers or requested audit results.
@@ -309,7 +309,11 @@ Do not replace accurate terminology merely to create variation. Simplify the und
 
 ### Mandatory final cut
 
-Once meaning, evidence, structure and any ask are settled, make one deletion pass. [Brevity is King](../../brevity-is-king/SKILL.md) can perform this pass. Keep surviving words in order and adjust only punctuation, spacing and capitalisation at a join.
+Preserve verbatim passages exactly. For spelling, punctuation or grammar alone, make only the requested corrections. A review alone leaves the text intact.
+
+Once meaning, evidence, structure and any ask are settled, make one deletion pass on text open to shortening. [Brevity is King](../../brevity-is-king/SKILL.md) can perform this pass. If it has done so, check the result without repeating the cut. Keep surviving words in order and adjust only punctuation, spacing and capitalisation at a join.
+
+If a paste introduces unexpected spacing or an exact match fails, [inspect the characters](../scripts/editorial-check/README.md#inspect-invisible-characters). Preserve intentional typography, language and source attribution. Correct confirmed copy artefacts only within the editing brief. A style cue or hidden character cannot establish who wrote a passage. Never claim a statistical watermark has been detected or removed on that basis.
 
 Remove wording that does not materially improve the piece’s purpose, meaning, evidence, narrative progression or readability. For outreach, prioritise relevance, credibility and ease of reply. Preserve deliberate scene-setting, metaphor and repetition when they perform a clear job.
 
