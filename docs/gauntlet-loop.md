@@ -2,6 +2,8 @@
 
 Matt Shumer’s Gauntlet Loop combines a [gauntlet](gauntlets.md) with repeated revision. The builder makes a version. A critic examines that version against a concrete reference. The critic’s finding determines what the builder changes next. Use it when the comparison can reveal a material defect and another pass is worth the effort. [Original method](https://somethingbig.ai/gauntlet-loop)
 
+For a review during a build, the [Gauntlet skill](../skills/gauntlet/SKILL.md#revision-loop) connects these comparisons to the original evidence, the decision owner and the checks to repeat after a repair.
+
 ## Design the comparison
 
 Choose a reference the critic can actually inspect and state which quality matters. For a setup guide, for example, the bar might be whether a first-time user can reach a working installation from a clean environment. A competing guide’s length or visual polish tells us little about that outcome.

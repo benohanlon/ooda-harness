@@ -7,7 +7,7 @@ description: Build a reusable skill or review an existing one for design quality
 
 Could someone who missed the development conversation produce a useful result, preserve the decisions already made and exercise judgement where it matters?
 
-[Find the purpose](#find-the-purpose) · [Review an existing skill](#review-an-existing-skill) · [Select materials](#select-materials) · [Design the document](#design-the-document) · [Review and test](#review-and-test) · [Worked example](examples/revising-an-introduction.md)
+[Find the purpose](#find-the-purpose) · [Review an existing skill](#review-an-existing-skill) · [Select materials](#select-materials) · [Test each section](#what-does-this-section-contribute) · [Design the document](#design-the-document) · [Review and test](#review-and-test) · [Worked example](examples/revising-an-introduction.md)
 
 Start where the uncertainty lies. A correction to one passage might call for a single edit and a repeat of the request that exposed the problem. For a new method, work from a real request and a result the user would recognise as good work.
 
@@ -53,13 +53,26 @@ Find the decisions a worker would otherwise have to reconstruct. Start with acce
 
 Use only the rows that earn their place. A source can contain both approved language and background. Put the treatment beside each passage so it travels with the material. If exact wording is unavailable, identify the gap and label any proposed replacement. See [assembly with supplied material](../../examples/skill-materials-assembly.md).
 
+## What does this section contribute?
+
+Pick a real request. Who uses this section, when, and what would become harder, less reliable or impossible without it? Try the request with the section omitted. Check an exception or follow-up that depends on it, including any handoff or verification.
+
+| What the comparison shows | Design choice |
+| --- | --- |
+| The reader loses an action, a judgement, evidence, a safeguard or a way back into the work. | Keep the material where the reader needs it. |
+| Two sections do the same job. | Combine them or link to the maintained source. Preserve working routes and the conditions for using it. |
+| Only an occasional case needs the detail. | Give the reader a clear reason to open it when that case arises. |
+| Removing the section costs nothing across the relevant cases. | Cut it and check the whole again. |
+
+In the [introduction example](examples/revising-an-introduction.md#change-the-part-that-failed), remove the evidence row. The message still reads well. Can the next worker identify the record behind the 24 completions and explain whether it supports a claim of paid adoption? Check which source they actually used. Keep that evidence available. The separate instruction to draft the message adds nothing.
+
 ## Design the document
 
 Sketch the shortest path from a likely request to the material that resolves it. Preview that path with real content. Can the user see the choices, inspect the evidence and correct one part without rewriting the whole?
 
 - Put the outcome and the most useful material near the top. Name sections after decisions or work. Use a table for alternatives and stable labels when people need to discuss individual components.
 - Keep maintained material with its owner. Link the relevant passage or example at the point of use. A single template can support two different closing questions.
-- Write instructions for choices the materials leave open. Merge repeated directions and remove sections that change no decision. Keep optional research out of a straightforward execution path.
+- Write instructions for choices the materials leave open. Keep optional research out of a straightforward execution path.
 - Follow the [package guidance](../../SKILLS.md#package-the-method) for discovery, dependencies and handoffs. Put reusable design and synthetic examples in shared sources. Keep personal material, correspondence and account details private.
 
 Use the host’s skill creator or validator where available for packaging. Update the catalogue, [harness map](../../HARNESS-MAP.md) and relevant callers where discovery changes. Retain useful incoming links.
@@ -72,19 +85,13 @@ Use the host’s skill creator or validator where available for packaging. Updat
 | Whole tool | Follow a normal request from discovery to result. Can a reader find the right passage, skip irrelevant work and tell who owns the next action? |
 | Cold execution | Try the original request without the development discussion. Then vary one consequential detail. Inspect what the worker actually retrieved, selected, omitted and returned. |
 
-For a substantial checkpoint, [Gauntlet](../gauntlet/SKILL.md) supplies independent section reviews and a verdict on the whole. For an independent trial, give a fresh worker the request and action limits. Withhold the expected answer and earlier verdicts. Keep the trial free of live side effects.
+For a substantial checkpoint, [Gauntlet](../gauntlet/SKILL.md) challenges the source selection, the decisions and the assembled result. For an independent trial, give a fresh worker the request and action limits. Withhold the expected answer and earlier verdicts. Keep the trial free of live side effects.
 
-- **Test discovery and parity.** Run the same request through each affected entry point with only what a user there would supply. Record which version and materials the worker found, where it stopped and which differences were intentional. Leave untested paths open.
+- **Test discovery and parity.** Run the same request through each affected entry point with only what a user there would supply. Record which version and materials the worker found, where it stopped and which differences were intentional. Pair a request that should select the skill with one that belongs elsewhere. Leave untested paths open.
 - **Isolate execution.** Supply the skill and necessary inputs directly to check the method itself. A successful result here can still hide a broken route or a dependency missing from a new installation.
 
 ### When the work includes revision
 
-Use the [Gauntlet Loop](../../docs/gauntlet-loop.md) for consequential changes. Keep the request, evidence and success criteria stable across passes.
-
-1. **Challenge the current version.** Compare the output with the accepted result. Identify the most consequential failure and a behaviour worth protecting. Trace the cause to the source, wording, selection, example or access.
-2. **Repair and challenge again.** Fix the cause at its owner within scope. Give a fresh critic the revised work under the same conditions. Replay the failure and a previously successful case. A builder’s own recheck provides useful evidence but leaves independent verification open.
-3. **Check the whole.** Follow the normal entry point through to the result. If the repair moved the problem elsewhere, repeat the affected comparison. Stop when the standard is met, further gains cease to matter, the owner stops the work or the agreed budget is spent.
-
-Did the change save the user a correction? Did it preserve useful judgement? Report which version each pass examined, what changed and what remains unverified. Count a new pass when the revision was assessed. Parallel reviewers of one version contribute to a single pass. See the [worked comparison](examples/revising-an-introduction.md#what-to-test).
+Use the [revision loop](../gauntlet/SKILL.md#revision-loop) for consequential changes. Reproduce the problem, revise the skill and have a fresh critic try the same request and a previous success. Check the [whole path](#review-an-existing-skill) again if a dependency changed. Did the change save the user a correction? Did it preserve useful judgement? See the [worked comparison](examples/revising-an-introduction.md#what-to-test).
 
 Return the skill or preview, the consequential decisions and the checks that support them. Distinguish a valid package from a successful trial and from [verified use on the target host](../../SKILLS.md#bind-and-verify-in-the-runtime). Keep corrections and test results with the existing owner. The assignment determines publication, installation and action authority.

@@ -50,4 +50,6 @@ Run these requests separately. Give the worker the skill and source material. Ke
 | Same introduction, but I’m specifically looking for a developer education role. | The work sought and closing question change. The agreed passage and its attribution survive. |
 | Just ask whether they plan to hire in developer education this year. | A direct hiring question suffices. The worker can omit even a strong proof point. |
 
+To [test whether the evidence row earns its place](../SKILL.md#what-does-this-section-contribute), give two fresh readers the agreed passage. Only one also receives the evidence row. Withhold the rest of this example. Ask both “Which record supports the 24 completions? Can we say those developers became paying customers?” Check the source each can identify. Neither should infer payment. Only the reader with the evidence row can name the register from the supplied material.
+
 These are proposed checks. Record actual behaviour separately when running them.
