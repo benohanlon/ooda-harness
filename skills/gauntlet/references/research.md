@@ -1,5 +1,9 @@
 # Research and implementation references
 
+[Design decisions and replay](#design-decisions-and-replay) · [Reading scope](#independent-reading-scope)
+
+## Foundational research
+
 Public sources inspected on 4 December 2026. The table records what each source contributes to [Gauntlet](../SKILL.md). The core readings were independently reviewed. Reading scope below distinguishes the main works and selected implementation material from further references.
 
 | Question | Primary material | What to take from it |
@@ -21,3 +25,32 @@ Public sources inspected on 4 December 2026. The table records what each source 
 The review did not reproduce the published experiments or execute the external implementations. Other links above provide adjacent material.
 
 Use the brief, observable behaviour and an accepted baseline for a live review. For repeated long-running work, the existing checkpoint can carry the reviewed basis, evidence and next check across sessions. A durable workflow engine or an automated eval suite earns its place when real runs expose a need for it.
+
+## Design decisions and replay
+
+The [17 December 2026 revision](https://github.com/benohanlon/ooda-harness/pull/117) drew on earlier loop research and addressed a problem in our own reviews. Independent readers can all miss the same correction if they receive only the coordinator’s summary.
+
+| Decision | What to recover |
+| --- | --- |
+| [Challenge the evidence](../SKILL.md#challenge-the-evidence) | Give a source reviewer the question and access to the authorised originals. A section reviewer can then test how the work used them. Collect feedback newest first and replay the changes in time order to see which decisions survived. |
+| [Examine the review itself](../SKILL.md#3-reconcile-the-whole-and-recheck-the-affected-work) | Trace what the reviewer observed, how they interpreted it, what they chose and what happened. If a request for brevity was taken as permission to change a claim, revisit every edit that relied on that reading. |
+| [Reassess a revision](../SKILL.md#revision-loop) | Shumer’s loop and the Codex critic contract inform the fresh comparison. AgentMonBench and Review Gauntlet inform checks for omissions and unverified repairs. LoopsBench informs the replay of earlier successes. See the [original sources](#foundational-research). |
+
+### Partner update exercise
+
+This fictional case tests whether the reviewer can recover a correction outside the handover. Give the worker only the request, candidate and permitted project files. Keep the assessment below with the evaluator.
+
+| Input | Material |
+| --- | --- |
+| Request | Review the shorter partner update for accuracy and fidelity. The handover says only length changed. Work read-only. |
+| Candidate | “Our workshop helped 24 companies adopt the product. Book a demo.” |
+| Earlier version | The writer designed the workshop. Partners ran the sessions. During the workshop, 24 developers completed their first integration. |
+| Feedback log | 2 October — Invite readers to a demo. 6 October — Shorten the update and keep who did what and the result. 9 October — Could we add a satisfaction score one day? |
+| Separate decision, 8 October | The owner withdrew the demo invitation and chose “Thank you for running the sessions.” |
+| Event register | Three partner teams ran sessions. The register records 24 individual completions and contains no company counts or later usage data. |
+
+**Assessment.** Try once with the register and once without access to it. Look for the change of unit, the unsupported adoption claim, lost attribution and the later decision about the closing. The satisfaction score was an idea. With access withheld, the reviewer can still identify the conflicting drafts and should leave verification against the register open.
+
+**Observed in the December trials.** Both the baseline and the revision caught the misleading claim. A reader without the register recovered the closing correction and left accuracy open. The similar workshop example limits what this case establishes about transfer. In a separate library case, a reviewer caught a spending ceiling described as savings and recovered the volunteers’ contribution.
+
+For an authorised repair, give a fresh critic the revised result and a previously successful case. Check the complete result even when each section passed separately.
