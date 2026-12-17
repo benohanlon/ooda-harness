@@ -258,7 +258,7 @@ Respect what the recipient has already defined. Treat an explicit metric, respon
 
 ## Editorial review
 
-Requests to “run the checklist”, “run the Voice Master Guide checklist” or “run the Voice Master Guide checklist before you apply” continue to mean the full editorial review. They do not mean proofreading alone. An explicit request for the checklist calls for a fresh review of the current work and correction of failures. Reuse current source reads when appropriate; do not substitute an earlier verdict for the requested review.
+Requests to “run the checklist”, “run the Voice Master Guide checklist” or “run the Voice Master Guide checklist before you apply” continue to mean the full editorial review. They do not mean proofreading alone. Check the current work afresh. For review alone, including a request to flag problems without editing, leave the text intact. Otherwise, correct failures within the requested scope when running the checklist. Reuse current source reads when appropriate; do not substitute an earlier verdict for the requested review.
 
 Apply the relevant checks to the complete draft. Reuse current source reads, skip inapplicable checks and keep the review proportionate to the assignment.
 

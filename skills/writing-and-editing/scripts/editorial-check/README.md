@@ -27,7 +27,7 @@ Findings exit 0 because they need judgement. Usage, file or diff failures exit 2
 
 | Check | Observation | Limit |
 | --- | --- | --- |
-| Quantities | Removed/added numbers, percentages and common currency/magnitude forms | Equivalent forms such as $1 million and $1,000,000 still differ. Dates are numeric tokens, not interpreted dates. |
+| Quantities | Removed/added numbers, percentages, growth multiples such as 2x or 2× and common currency/magnitude forms | Equivalent forms such as $1 million and $1,000,000 still differ. Dates are numeric tokens, not interpreted dates. |
 | URLs | Removed/added HTTP(S) destinations | Does not open or verify links. |
 | Quotations | Changed direct double-quoted wording | Does not parse nested or multiline quotations, single-quoted speech or verify attribution. |
 | Certainty | Changes in counts of lowercase can, could, may, might, will, would, must and should | Cannot recognise all changes in certainty or associate the same words with their claims. |

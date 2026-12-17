@@ -86,6 +86,29 @@ test('reports all candidate lines when a repeated value changes count', () => {
   assert.equal(finding.edited, 'L1: 11%');
 });
 
+test('flags a changed growth multiple, including its unit', () => {
+  for (const suffix of ['x', 'X', '×']) {
+    const [finding] = content('Sales grew 2' + suffix, 'Sales grew 9' + suffix);
+    assert.equal(finding.original, 'L1: 2' + suffix);
+    assert.equal(finding.edited, 'L1: 9' + suffix);
+  }
+  assert.ok(has(content('Growth was 2.5x', 'Growth was 2.5'), 'Quantity inventory changed'));
+});
+
+test('keeps leading decimals and signs on quantities and multiples', () => {
+  for (const [before, after] of [
+    ['.5x', '5x'], ['.5%', '5%'], ['−2.5%', '2.5%'], ['-£2.5m', '£2.5m'], ['£-2.5m', '£2.5m']
+  ]) {
+    const [finding] = content('Change ' + before, 'Change ' + after);
+    assert.equal(finding.original, 'L1: ' + before);
+    assert.equal(finding.edited, 'L1: ' + after);
+  }
+});
+
+test('keeps identifiers and dimensions out of the multiple check', () => {
+  assert.deepEqual(content('Use v2x on a 640x480 display', 'Use v9x on a 320x240 display'), []);
+});
+
 test('preserves currency symbols, including a changed or dropped unit', () => {
   for (const unit of ['¥', '']) {
     const [finding] = content('₳45.5 million', unit + '45.5 million');

@@ -9,7 +9,7 @@ import { createHash } from 'node:crypto';
 
 const URL = /https?:\/\/[^\s<>"“”`]+/gu;
 const QUOTE = /“[^”\n]+”|(?<![\p{L}\p{N}])"[^"\n]+"(?![\p{L}\p{N}])/gu;
-const NUMBER = /(?<![\p{L}\p{N}_])(?:\p{Sc}[ \t]*)?[+-]?\d+(?:[,.]\d+)*(?:[ \t]?(?:billion|million|thousand|bn|%|[kmb]))?(?![\p{L}\p{N}_])/giu;
+const NUMBER = /(?<![\p{L}\p{N}_])(?:[+−-](?:\p{Sc}[ \t]*)?|\p{Sc}[ \t]*[+−-]?)?(?:\d+(?:[,.]\d+)*|\.\d+)(?:[ \t]?(?:billion|million|thousand|bn|%|[kmbx×]))?(?![\p{L}\p{N}_])/giu;
 const MODAL = /\b(?:can|could|may|might|will|would|must|should)\b/gu;
 const NEGATION = /\b(?:not|never|no|cannot|can['’]t|couldn['’]t|won['’]t|wouldn['’]t|shouldn['’]t|mustn['’]t|don['’]t|doesn['’]t|didn['’]t|isn['’]t|aren['’]t|wasn['’]t|weren['’]t|hasn['’]t|haven['’]t|hadn['’]t)\b/giu;
 const OWNERSHIP = /\b(?:built|build(?:s|ing)?|led|lead(?:s|ing)?|launched|launching|took|take|taking|negotiated|negotiating|advised|advising|help(?:s|ed|ing)?|support(?:s|ed|ing)?|assist(?:s|ed|ing)?|contribut(?:e|es|ed|ing)|secured|securing|won|winning)\b/giu;

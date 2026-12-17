@@ -13,6 +13,10 @@ Apply its discipline for spacing, typography, node consistency and connector rou
 - [WCAG text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), [non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast) and [use of colour](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html): accessible distinctions.
 - [ISO 5807](https://www.iso.org/standard/11955.html): flowchart notation. [ISO/IEC/IEEE 42010](https://www.iso.org/standard/74393.html): architecture-description requirements. Neither prescribes creative quality.
 
+For a label edit, preserve the direction and meaning of the relationship. For example, “requests approval” tells the reader what the arrow means.
+
+## For a complete diagram
+
 Set the intended viewing size and reading hierarchy before drawing. Distinguish component types and connection meanings. Keep essential text readable at that size; move supporting explanation to linked detail. Check the rendered artifact and ask a fresh reader to trace a real use. Passing label-fit checks alone does not establish good design.
 
 Resolve the canonical design brief, brand kit, examples and acceptance tests from the assigned role, current task or private setup. Retrieve the relevant material and use its production workflow. Name any missing source and limit the assessment accordingly; generic design references do not replace the project’s acceptance tests. Keep historical candidates in their existing working record. These editorial references do not constitute a complete visual production method.
