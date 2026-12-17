@@ -73,7 +73,11 @@ An exchange can affect personal understanding (1:Self), a relationship (1:1), a 
 
 The role's accountability boundary and the circuit needed to understand an outcome can differ. A feedback circuit may include the sovereign, a pair, an earlier decision, a retrieval tool, an artifact, its recipient and a changed environment. Bateson's account of mental processes across person, tool and environment informs this distinction. Applying it here preserves the role's accountability while examining the wider relationships that make its work useful.
 
-Observation and orientation continue during action. Familiar work can proceed through an established method within authority, while new evidence can prompt investigation, a different approach or deliberate waiting. No task needs a compulsory four-step OODA ceremony. Other actors' intentions, constraints, responses and timing also change the next move. Internal interpretation remains open to outside evidence and actual recipients' responses.
+**OODA is recursive.** A worker can observe, orient, decide and act on a question within a larger assignment. A finding in one part can change how we understand the whole. That understanding can then change what other participants look for and do next.
+
+Take [Northbank](pilot-handbook.md#pick-up-where-you-left-off). While researching Northbank as a prospective client, Blake finds the pilot’s note about a former colleague’s offer to make an introduction. Blake alerts the team that the pilot has put outreach to Northbank on hold. Both Harry and Blake can keep researching Northbank while the pilot decides whether to follow up. If the pilot later wants a warmer opening, the wording changes and the hold on outreach still stands.
+
+Observation and orientation continue during action. Use an established method for familiar work within your authority. The four verbs describe how judgement develops, without prescribing a sequence of steps. New evidence, including an actual response from a recipient, may warrant a closer look, a different approach or deliberate waiting.
 
 ### The sovereign's own OODA
 

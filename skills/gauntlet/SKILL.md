@@ -1,6 +1,6 @@
 ---
 name: gauntlet
-description: Independently review work and the decisions behind it against the original brief, feedback, sources, prior versions and harness standards. Use at a checkpoint or for repeated review of authorised revisions.
+description: Challenge a working brief before acting, or independently review work and the decisions behind it against the original request, feedback, sources, prior versions and harness standards. Use at a checkpoint or for repeated review of authorised revisions.
 ---
 
 # Gauntlet
@@ -9,13 +9,15 @@ How well did we listen? What did we use, overlook or lose, and what difference d
 
 Review the work and the decisions that produced it. Give independent reviewers enough scope to discover evidence the builder or coordinator missed. Preserve what worked. Use the findings to decide what to keep, recover or change.
 
+**Before committing to an approach**, the working brief itself can be the subject of review. Give a fresh reader the request and access to the relevant originals. Before showing them your interpretation, ask what the work should let someone decide or do, what evidence would support that decision and what remains open. Compare the readings. Did both miss a stronger source or let a recent detail displace the original purpose? A review can end with the reconciled brief and a verdict in the current conversation. [Try two readings of the same brief](references/research.md#what-changed-in-the-brief).
+
 [Establish the record](#1-establish-the-record-before-delegating) · [Independent reviews](#2-give-every-material-section-an-independent-reviewer) · [Reconcile](#3-reconcile-the-whole-and-recheck-the-affected-work) · [Revision loop](#revision-loop) · [Verdict](#4-return-a-verdict-and-one-next-action)
 
 A [checkpoint](../../docs/gauntlets.md) supports a decision on the reviewed version. A read-only review ends with a verdict. When the assignment includes revision, bring consequential repairs back for independent assessment.
 
 ## 1. Establish the record before delegating
 
-Identify the intended user, outcome, decision owner, authority and effort available. Name the exact version, an inspectable standard of success and a prior result worth protecting. Open the original brief and actual work. Preserve the before-state if a repair could obscure it. Use [Freshness Check](../freshness-check/SKILL.md) where work has moved on.
+Identify the intended user, outcome, decision owner, authority and effort available. Name the version or interpretation under review, an inspectable standard of success and a prior result worth protecting. Open the original request and inspect any existing work. If the brief is scattered, recover it from the conversation, accepted decisions and relevant materials. Preserve the before-state if a repair could obscure it. Use [Freshness Check](../freshness-check/SKILL.md) where work has moved on.
 
 Collect and read **all in-scope user feedback verbatim, newest to oldest**. Keep dates, locators and enough context to distinguish decisions, corrections, questions and ideas under exploration. Apply each correction within its scope. Keep earlier decisions that still hold. Separate what the builder could know then from what the user wants now. Record gaps in the available history.
 
@@ -23,7 +25,7 @@ Check the expected access, materials, selected role, relevant private guidance a
 
 ## 2. Give every material section an independent reviewer
 
-Assign a dedicated fresh subagent to each material section, including workflow stages and dependencies that affect the outcome. Name an owner for issues spanning sections. Track coverage and batch assignments when slots are limited.
+Assign a dedicated fresh subagent to each material section, including workflow stages and dependencies that affect the outcome. A single question about the brief can go to one fresh reader. Name an owner for issues spanning sections. Track coverage and batch assignments when slots are limited.
 
 ### Challenge the evidence
 
@@ -40,7 +42,7 @@ Feed recovered evidence back while the work is live. If it changes the brief or 
 
 ### Review the work
 
-Give each reviewer the purpose, exact version, bounded question, relevant originals, applicable verbatim feedback, authorised access, baseline, expected return and effort limit. Derive observable checks from the brief, including a behaviour that must survive. Share only material the reviewer may receive. Reviewers work read-only unless explicitly commissioned to repair. The builder’s authority stays with the builder.
+Give each reviewer the purpose, exact version, bounded question, relevant originals, applicable verbatim feedback, authorised access, baseline, expected return and effort limit. Derive observable checks from the brief, including a behaviour that must survive. When challenging the brief, share the exact source material first. Hold back the proposed interpretation and expected answer until the reviewer has formed their own view, then compare the readings. Share only material the reviewer may receive. Reviewers work read-only unless explicitly commissioned to repair. The builder’s authority stays with the builder.
 
 Use [Sense of Taste](../sense-of-taste/SKILL.md). Read cold as the intended recipient, then test the strongest plausible objection. Withhold the builder’s rationale and earlier verdicts until the reviewer forms an initial judgement. Where they share a file with the evidence, identify the evidence range. Disclose limits on independence.
 
