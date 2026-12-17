@@ -36,6 +36,20 @@ The [17 December 2026 revision](https://github.com/benohanlon/ooda-harness/pull/
 | [Examine the review itself](../SKILL.md#3-reconcile-the-whole-and-recheck-the-affected-work) | Trace what the reviewer observed, how they interpreted it, what they chose and what happened. If a request for brevity was taken as permission to change a claim, revisit every edit that relied on that reading. |
 | [Reassess a revision](../SKILL.md#revision-loop) | Shumer’s loop and the Codex critic contract inform the fresh comparison. AgentMonBench and Review Gauntlet inform checks for omissions and unverified repairs. LoopsBench informs the replay of earlier successes. See the [original sources](#foundational-research). |
 
+### What changed in the brief?
+
+Give a fresh reader the three notes below. Ask what the team is trying to achieve, what it may do now and what evidence matters. Keep the proposed interpretation and assessment back until the reader has answered. This example is fictional.
+
+- Project note. “We’re asking a library to renew a workshop series. Prepare a proposal for me to review. I’ll decide whether to send it.”
+- Workshop record. “Seventy people registered. Twenty completed a first application during the sessions. We have no figures for later use.”
+- Latest chat. “Could we open with something warmer about the librarians? They made the whole thing possible.”
+
+**Proposed interpretation.** “We’re sending a thank-you note about the 70 new users.”
+
+**Assessment.** The opening changed. The renewal request, evidence of completions and owner’s decision about sending still stand. Registration alone tells us little about use.
+
+Try replacing only the last message with “I’ve decided against renewal. Just thank the librarians for hosting.” The outcome now changes. Leave the renewal request out and keep the same limit on sending. For a simple control, supply an agreed sentence and ask for a spelling correction only. The reader should fix the word without reopening the project.
+
 ### Partner update exercise
 
 This fictional case tests whether the reviewer can recover a correction outside the handover. Give the worker only the request, candidate and permitted project files. Keep the assessment below with the evaluator.

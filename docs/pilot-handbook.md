@@ -2,7 +2,7 @@
 
 This handbook is for you, the pilot.
 
-[Overview](../README.md) · [Start here: setup, updates and recovery](getting-started.md) · [Harness Map: how the parts connect](../HARNESS-MAP.md) · [Choose a role](../ROLES.md) · [Worked example](#from-a-first-prompt-to-a-project) · [FAQ](#faq)
+[Overview](../README.md) · [Start here: setup, updates and recovery](getting-started.md) · [Harness Map: how the parts connect](../HARNESS-MAP.md) · [Choose a role](../ROLES.md) · [Worked example](#from-a-first-prompt-to-a-project) · [Axioms](#axioms) · [FAQ](#faq)
 
 The most important thing this harness can do for you is to maximise your freedom of action and ability to express yourself through your agentic team’s extended capabilities and fleet management.
 
@@ -37,6 +37,7 @@ If [Blake](../roles/head-of-business-development.md#try-blake) also sees a poten
 ## Axioms
 
 - **Keep the pilot (you) in a state of play. Have an abundance mindset to keep the stakes low.** Give yourself room to explore and maintain a flow state. Treat early attempts as experiments you can revise: try an idea, look at what happens and change direction without losing useful work. Keep exploration reversible and make consequential commitments deliberately.
+- **Your message may be only part of the brief.** It’s fine to start with a messy brief. You can think aloud, share a half-finished idea or pick up a conversation weeks later. Your team should piece together what you’re trying to achieve from the chat, earlier decisions and the sources you’ve shared. A discovery in one task can [change the wider plan](ecology-of-mind.md#loops-within-loops-across-overlapping-relationships). Try asking, *“What do you think we’re trying to do here? What have we already settled, and what might we be missing?”*
 - **Make meaning transparent.** Bret Victor writes, “The environment is responsible for making meaning transparent.” Ask your team to show you the work in progress, what changed and what the result means, so you can react and shape it. If the machinery gets in your way, have the team make it easier to understand and steer. [Learnable Programming](https://worrydream.com/LearnableProgramming/)
 
 - **“Build a tool, not a rule.”** If the same mistake keeps coming back, give the agent a way to catch it. If schedule changes keep leaving duplicate jobs, build a check that compares the approved schedule with what’s live. Ryan Lopopolo describes the same move in OpenAI’s Codex harness. “When documentation falls short, we promote the rule into code.” [Harness engineering](https://openai.com/index/harness-engineering/#enforcing-architecture-and-taste)
