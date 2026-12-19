@@ -84,6 +84,8 @@ You are the sovereign individual, the human in the loop. The harness is your rig
 
 OODA Harness deliberately uses a **recursive OODA pattern**. The sovereign and each agent retain their own complete OODA. Reciprocal engagement connects these OODAs within a role and across the team, the sovereign's activity and the wider environment. An observation, interpretation, decision or consequence at one scale can reorient work at another. The [ecology of mind](ecology-of-mind.md#loops-within-loops-across-overlapping-relationships) explains these overlapping feedback relationships.
 
+The [OODA skill](../skills/ooda/SKILL.md) makes that interaction easier to examine when your understanding needs testing. The [shared axis](ecology-of-mind.md#shared-purpose-and-axis) gives different roles a way to judge their contribution to the same outcomes.
+
 Complementary vantage points help make this pattern useful. In commissioned paired work, two actual agents form a **cognitive dipole** around the nucleus of shared purpose, contract, accountability and system-wide units of account. Their complementary polarities can reverse while each retains a complete OODA. Smaller processes, temporary crawlers and wider relationships contribute without requiring a two-agent structure at every scale. See the [atomic operating unit](ecology-of-mind.md#the-atomic-operating-unit).
 
 At harness scale, reusable shared methods and private knowledge, judgement and experience provide complementary resources around the sovereign's aims. Within each role, both Twins orient around the [combined role basis](ecology-of-mind.md#combined-role-basis). The shared/private distinction does not assign one agent to each repository.
@@ -246,7 +248,7 @@ Use [Getting started](getting-started.md) for the first-install, update or recov
 
 ### First useful interaction
 
-Choose a first assignment that fits the work you want to do. For a career assessment in your existing AI, [try Harry on one company](../roles/client-side-search-consultant.md#try-harry-on-one-company). For client work, start with [Head of Business Development](../roles/head-of-business-development.md). For Baldwin, the Chief of Staff, the worked example below is a Perception Check. A specialist can be commissioned directly; you do not need to assemble Chief of Staff first.
+Choose a first assignment that fits the work you want to do. For a career assessment in your existing AI, [open Harry’s working profile](../roles/client-side-search-consultant.md#working-order). For client work, start with [Head of Business Development](../roles/head-of-business-development.md). For Baldwin, the Chief of Staff, the worked example below is a Perception Check. A specialist can be commissioned directly; you do not need to assemble Chief of Staff first.
 
 **Chief of Staff example: [Perception Check](../skills/perception-check/SKILL.md).** Ask, for example: “Run a Perception Check for the past 72 hours. What needs my attention?”
 

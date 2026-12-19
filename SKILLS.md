@@ -8,6 +8,8 @@ This catalogue lists the reusable skills packaged at this OODA Harness revision.
 | [Create Cron Job](skills/create-cron-job/SKILL.md) | Commission scheduled work, verify execution and delivery, and reconcile its operational record. | The commissioning owner selects the runtime and task method; the skill retains canonical scheduling guidance. |
 | [Deploy Harness](skills/deploy-harness/SKILL.md) | Install, refresh or recover the shared foundation and the recipient’s private connection in selected profiles or workspaces. | Head of Harness Engineering maintains the method. The current commission selects targets and accepted sources. |
 | [Freshness Check](skills/freshness-check/SKILL.md) | Get a chat or assignment current. Recover the focus, what changed, what is still open and where to pick up. | Each role checks the sources it relies on and keeps material changes with their owners. |
+| [OODA](skills/ooda/SKILL.md) | Examine how your understanding shapes what you notice and do. Learn from what your actions make possible for others and how their responses change your options. | Each agent does this throughout the work. Use the [shared axis](skills/ooda/SKILL.md#the-shared-axis) to judge what to keep or change. [Working with a role](skills/ooda/SKILL.md#bring-a-role-to-the-task) |
+| [Harry](skills/harry/SKILL.md) | Bring the [candidate-side search consultant](roles/client-side-search-consultant.md) to an executive search decision. | Recover the selected role, brief and case. The profile holds the judgement and links to the methods. |
 | [Reminders](skills/reminders/SKILL.md) | Maintain dated or recurring follow-ups and review what is due or ready to close. | Roles use the configured private list. The user confirms closure of one-offs. |
 | [Briefing](skills/briefing/SKILL.md) | Prepare a role-owned briefing, retrieve past editions and follow report feedback through to its source or method owner. | Chief of Staff integrates the wider team using a private workflow; specialist roles can brief within their remit. |
 | [Perception Check](skills/perception-check/SKILL.md) | Refresh situational awareness over an agreed horizon. Report material observations, decisions and gaps. | Chief of Staff normally coordinates the wider picture. You can request a check directly. |
@@ -71,6 +73,8 @@ Only `SKILL.md` is required. These folders organise resources; they do not estab
 - **Dependencies and partial work.** Identify the capability that each operation needs and what can still proceed if it is absent. Use references selectively. Keep account choices, private source links and approved materials in the operator's private application. Keep credentials in the runtime's supported secret store.
 - **Authority and handoffs.** Identify the owner of the action and where decisions, results or exceptions go. The current assignment supplies authority for actions. Respect the existing owners of case records and reusable guidance.
 - **Return and learning.** Say what the agent returns, how it checks the result, and where a consequential correction or lesson should be retained for the next relevant use.
+
+If you’re unsure where guidance belongs, compare how two roles use the same method. Which parts of the method and its checks stay useful? Keep those in the skill. Which priorities change with the role? Keep those with the role. [OODA](skills/ooda/SKILL.md#reconsider-the-whole-as-you-work) applies throughout. A discovery in either role can change how both understand the problem.
 
 ### Bind and verify in the runtime
 

@@ -2,7 +2,7 @@
 
 This handbook is for you, the pilot.
 
-[Overview](../README.md) · [Start here: setup, updates and recovery](getting-started.md) · [Harness Map: how the parts connect](../HARNESS-MAP.md) · [Choose a role](../ROLES.md) · [Worked example](#from-a-first-prompt-to-a-project) · [Axioms](#axioms) · [FAQ](#faq)
+[Overview](../README.md) · [Start here: setup, updates and recovery](getting-started.md) · [Harness Map: how the parts connect](../HARNESS-MAP.md) · [Choose a role](../ROLES.md) · [Working with a role](#from-a-first-prompt-to-a-project) · [Axioms](#axioms) · [FAQ](#faq)
 
 The most important thing this harness can do for you is to maximise your freedom of action and ability to express yourself through your agentic team’s extended capabilities and fleet management.
 
@@ -10,27 +10,15 @@ Each role is an avatar and archetype you can relate to, and an operating system 
 
 ## From a first prompt to a project
 
-[Choose a prompt](https://sovereignharness.io/#assignments) to try one assignment in the AI you already use. If you want to keep working with that role, give it a project. Here’s how that works with [Harry](../roles/client-side-search-consultant.md#try-harry-on-one-company), your recruiter, and a fictional company called Northbank.
-
-Attach Harry’s profile to the project. In the project instructions, name the role, say what you want to achieve and reserve decisions about contacting people for yourself. Use **Harry: Master** to set priorities and review findings. Open **Harry: Applications 01** to investigate Northbank.
+Open a [role](../ROLES.md#meet-the-team) and give it the outcome you want, the material it may use and any decisions you’re keeping. A named skill opens that same role when your host has it installed. For executive search, [Harry](../roles/client-side-search-consultant.md#working-order) and [OODA with Harry specified](../skills/ooda/SKILL.md#bring-a-role-to-the-task) use the same selected profile.
 
 ### One company, three loops
 
-- **Open loop.** Harry spots Northbank’s announcement that it will launch a developer platform. You’ve helped developers adopt similar products. Who will lead adoption? Harry checks whether Northbank has advertised a role.
-- **Closed loop.** You add Northbank to your shortlist. When you ask Harry to check again, he finds a partner pilot with a launch date. What would Northbank need in place by then?
-- **Network loop.** From the contacts you share, Harry identifies a former colleague on the pilot. You ask her who owns adoption. She offers to introduce you to the lead next Tuesday.
+Harry can discover a new employer, check an existing target or follow a relationship. [The three loops](../roles/client-side-search-consultant.md#search) share the history of the opportunity. An introduction offered and one actually made call for different decisions.
 
 ### Pick up where you left off
 
-Save the decision in a private project file. For example, give Harry access to a note called `Northbank.md`.
-
-> **8 January 2027 · Northbank**
->
-> A former colleague offered to introduce me to the adoption lead on 12 January. Hold all outreach to Northbank until I give the go-ahead so we don’t approach the same person twice. No vacancy confirmed. If the introduction hasn’t arrived by 13 January, I’ll decide whether to follow up.
-
-Open **Harry: Applications 02** and ask, *“What did we decide about Northbank, why and what happens next? Show me the source.”* Harry should cite the note, explain why you’re waiting and flag 13 January for your decision. If the chat can’t read the note, attach it or give the project access.
-
-If [Blake](../roles/head-of-business-development.md#try-blake) also sees a potential client in Northbank, share the decision with **Blake: Master** before starting **Blake: Client Proposals 01**. Ask Blake to check the note before proposing an approach. He should flag the pending introduction and wait for your go-ahead. You can keep the rest of the conversation private.
+Keep the decision, the evidence and the next owner together in the work record. Link to it from the current checkpoint. A new conversation can then pick up an outstanding commitment, recognise a later reply or leave a settled matter alone. Share the relevant commitment with any other role approaching the same contact.
 
 [Frequently asked questions](#faq) · [Set up the full harness](getting-started.md)
 
@@ -39,6 +27,10 @@ If [Blake](../roles/head-of-business-development.md#try-blake) also sees a poten
 - **Keep the pilot (you) in a state of play. Have an abundance mindset to keep the stakes low.** Give yourself room to explore and maintain a flow state. Treat early attempts as experiments you can revise: try an idea, look at what happens and change direction without losing useful work. Keep exploration reversible and make consequential commitments deliberately.
 
 - **Assume a messy brief.** Assume you and your agents each have only part of the picture. Think aloud. Let your team piece together the brief from the conversations, decisions and work they can access. Before committing significant time or resources, try asking, *“What are we trying to achieve? What have we settled? What might we be missing that would change our approach?”*
+
+- **Sharpen the axe before you cut wood.** Sometimes 80% of the work belongs in understanding the problem. Before commissioning a large piece of work, ask *“What could we find out now that would change what we do next?”* A five-minute check can save a day. [Size the work with OODA](../skills/ooda/SKILL.md#sharpen-the-axe)
+
+- **Action produces information.** Ask *“What could we learn by trying this once?”* Start with something small and reversible. Compare what you expected with what happened. What did someone else see or do as a result? Their response may change your next move. [Follow the effect](../skills/ooda/SKILL.md#follow-the-effect)
 
 - **Make meaning transparent.** Bret Victor writes, “The environment is responsible for making meaning transparent.” Ask your team to show you the work in progress, what changed and what the result means, so you can react and shape it. If the machinery gets in your way, have the team make it easier to understand and steer. [Learnable Programming](https://worrydream.com/LearnableProgramming/)
 
@@ -53,6 +45,16 @@ If [Blake](../roles/head-of-business-development.md#try-blake) also sees a poten
 - **“Build a tool, not a rule.”** If the same mistake keeps coming back, give the agent a way to catch it. If schedule changes keep leaving duplicate jobs, build a check that compares the approved schedule with what’s live. Ryan Lopopolo describes the same move in OpenAI’s Codex harness. “When documentation falls short, we promote the rule into code.” [Harness engineering](https://openai.com/index/harness-engineering/#enforcing-architecture-and-taste)
 
 - **Scan for recency and relevance, regularly.** Pick up each source from its last confirmed point of coverage. Check fast-moving sources often enough to spot relevant changes while there’s time to act. Daily checks can keep each pass small.
+
+### How you and others shape the situation
+
+You’re already observing, orienting, deciding and acting. Other people are too. Try the [OODA skill](../skills/ooda/SKILL.md) to look again at what you each understand and how you’re changing one another’s options. Sometimes that gives you good reason to continue as you are.
+
+In any chat, share the relevant material and ask *“What are we trying to make possible? What can each person see? What might our last action have changed for them, and what does their response change for us?”* If everyone reports success and the result still disappoints, [look at what you’re measuring together](../skills/ooda/SKILL.md#the-shared-axis).
+
+With a named role, open the same private brief and current work whether you start from its profile or through OODA.
+
+If you simply want to know where you left off, a [Freshness Check](../skills/freshness-check/SKILL.md) may be enough.
 
 ## Brief a fresh worker
 
@@ -78,7 +80,7 @@ No. Start with a prompt or a project. Use [Getting started](getting-started.md) 
 
 ### How do I continue across chats?
 
-Save the decision, evidence and next action where the next chat can read them. Ask it to cite the record before continuing. [Try the Northbank check](#pick-up-where-you-left-off).
+Save the decision, evidence and next action where the next chat can read them. Ask it to cite the record before continuing. [Resume from the decision](#pick-up-where-you-left-off).
 
 ### Does a profile include its skills?
 

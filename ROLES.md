@@ -10,7 +10,7 @@ Choose a name in the table below. Give your AI the profile, your question and th
 
 | Profile | What do you want to do? |
 | --- | --- |
-| [Harry · Recruiter](roles/client-side-search-consultant.md) | Find out where you could help a company before it advertises a job. |
+| [Harry · Recruiter](roles/client-side-search-consultant.md) | Assess a mandate, build the hiring case or [resume an application](skills/harry/SKILL.md). |
 | [Blake · Business development](roles/head-of-business-development.md) | Find prospective clients or assess a funding opportunity. |
 | [Baldwin · Chief of Staff](roles/chief-of-staff.md) | See which decisions need your attention across projects. |
 | [Bateson · Research Lead](roles/research-lead.md) | Investigate a question and weigh the evidence. |
@@ -27,7 +27,7 @@ The [README](README.md) introduces the wider operating model. The [ecology of mi
 
 ## First implementation
 
-Choose the role that fits the work you want to do. For a bounded career assessment, [try Harry on one company](roles/client-side-search-consultant.md#try-harry-on-one-company). For client work, start with [Head of Business Development](roles/head-of-business-development.md). If you need coordination across existing work, [Chief of Staff](roles/chief-of-staff.md) with a [Perception Check](skills/perception-check/SKILL.md) is one useful path.
+Choose the role that fits the work you want to do. For a bounded career assessment, [open Harry’s working profile](roles/client-side-search-consultant.md#working-order). For client work, start with [Head of Business Development](roles/head-of-business-development.md). If you need coordination across existing work, [Chief of Staff](roles/chief-of-staff.md) with a [Perception Check](skills/perception-check/SKILL.md) is one useful path.
 
 For continuing use, assemble the chosen role through the [role template](roles/ROLE-TEMPLATE.md#assemble-this-role). Commission its contract and actual work before starting participants or actions. Chief of Staff and a Talent handoff are not prerequisites for a directly commissioned specialist. Head of Harness Engineering owns the build and its reliability. Add further roles when continuing work needs a distinct owner. The role types below describe reusable responsibilities. Commissioning and runtime checks establish which roles are active.
 
@@ -50,6 +50,8 @@ For continuing use, assemble the chosen role through the [role template](roles/R
 Head of Business Development wins client mandates. The Client Account Lead carries the client relationship and coordinates agreed commitments across its projects. Project Leads deliver specific projects. Where career and commercial opportunities overlap, assign one current owner and preserve the existing history.
 
 ## Coordination and shared skills
+
+Each agent observes, orients, decides and acts throughout its work. A discovery in one role can change what others see and what the whole team can achieve. Use the [OODA skill](skills/ooda/SKILL.md) to examine that interaction. The [shared axis](docs/ecology-of-mind.md#shared-purpose-and-axis) connects each role’s contribution to the sovereign’s aims.
 
 Each enduring role has one outward accountability around one [combined role basis](docs/ecology-of-mind.md#combined-role-basis). For ordinary work, use one accountable agent. Commission the cognitive dipole (the Twins) selectively using [the common working-arrangement rules](docs/operating-contract.md#choose-the-working-arrangement). In paired mode, the selected shared role definition and its sovereign application, purpose, accountability and relevant system-wide units of account govern both agents. Both start from the same relevant specification, guidance, context and available capabilities, then adopt opposite, complementary relational roles, or polarities: doer/giver and observer/active receiver. These positions may reverse within the same enduring role and contract. Each has a complete OODA and can change the other's understanding during work. The [common operating contract](docs/operating-contract.md) owns their decision rights, one action owner per work unit, checkpoints and recovery. Research Lead can use paired work in its own remit and is not the other roles' standing observer.
 
