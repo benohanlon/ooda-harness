@@ -110,4 +110,4 @@ Bring the finding back while it can still affect the work. A discovery within on
 
 Finish at the requested stopping point. A completed action can leave the wider outcome open. Where there is a [handoff](../../docs/loops.md#design-a-loop), the sender remains responsible until the recipient accepts. If declined, the sender decides what next. Preserve existing limits.
 
-Keep useful corrections with the owner of the affected work. For recurring work, check whether the next ordinary use picks up the correction without another reminder. If the evidence gives no reason to change course, keep what works.
+Return useful corrections to the [owner of the affected work](../../docs/operating-contract.md#source-and-record-ownership). For recurring work, check whether the next ordinary use picks up the correction without another reminder. If the evidence gives no reason to change course, keep what works.

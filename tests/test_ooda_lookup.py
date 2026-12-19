@@ -66,6 +66,26 @@ class LookupTest(unittest.TestCase):
         self.assertTrue(any("untracked" in g for g in match["gaps"]))
         self.assertFalse(self.lookup(self.identifier[:-1] + "9")["work"]["cases"])
 
+    def test_local_records_can_differ_even_at_the_same_commit(self):
+        self.assertFalse(any("local changes" in g for g in self.lookup("A")["gaps"]))
+        (self.work / "DECISIONS.md").write_text("A later observation")
+        result = self.lookup("A")
+        self.assertEqual(result["work"]["local"], result["work"]["tracked_main"])
+        self.assertTrue(any("local changes" in g for g in result["gaps"]))
+
+    def test_anchored_row_requires_full_id_at_that_unique_anchor(self):
+        (self.work / "CHECKPOINT.md").write_text("[A 0dcba987](DECISIONS.md#event)")
+        log = self.work / "DECISIONS.md"
+        row = f'| <a id="event"></a> A | {self.identifier} |'
+        log.write_text(row)
+        match = self.lookup("A " + self.identifier)["work"]
+        self.assertEqual(match["sections"], [{"file": str(log.resolve()), "anchor": "event"}])
+        for other in (row + "\n" + row,
+                      '| <a id="event"></a> A | 0dcba987 |\n| Other | ' + self.identifier + " |",
+                      row.replace('id="event"', 'id="previous"')):
+            log.write_text(other)
+            self.assertFalse(self.lookup(self.identifier)["work"]["cases"])
+
     def test_id_in_another_section_only_returns_the_matching_lines(self):
         (self.work / "case.md").write_text("# Old\n\n# Other\nID" + self.identifier)
         for label in (self.identifier[:8], self.identifier):
@@ -75,6 +95,57 @@ class LookupTest(unittest.TestCase):
                 self.assertFalse(state["sections"])
                 self.assertFalse(state["cases"])
                 self.assertEqual(state["records"][-1]["lines"], [4])
+
+    def test_exact_link_label_cannot_substitute_for_the_source(self):
+        (self.work / "CHECKPOINT.md").write_text(f"[A {self.identifier}](case.md)")
+        path = self.work / "case.md"
+        path.write_text(self.identifier[:-1] + "9")
+        self.assertFalse(self.lookup(self.identifier)["work"]["cases"])
+        path.write_text(self.identifier)
+        self.assertTrue(self.lookup(self.identifier)["work"]["cases"])
+
+    def test_case_codes_must_match_the_linked_row(self):
+        for code in ("4384", "123456", "532EAE436D"):
+            with self.subTest(code=code):
+                (self.work / "CHECKPOINT.md").write_text(f"[A {code}](DECISIONS.md#event)")
+                log = self.work / "DECISIONS.md"
+                row = f'| <a id="event"></a> A | {code} |'
+                log.write_text(row)
+                self.assertTrue(self.lookup("A " + code)["work"]["sections"])
+                log.write_text(row.replace(code, code[:-1] + "7") + f"\n| Other | {code} |")
+                self.assertFalse(self.lookup("A " + code)["work"]["cases"])
+
+    def test_short_handle_requires_unique_source(self):
+        path = self.work / "case.md"
+        path.write_text(self.identifier)
+        self.assertTrue(self.lookup(self.identifier[:8])["work"]["cases"])
+        path.write_text(self.identifier + "\n" + self.identifier[:-1] + "9")
+        self.assertFalse(self.lookup(self.identifier[:8])["work"]["cases"])
+        self.assertTrue(self.lookup(self.identifier)["work"]["cases"])
+
+    def test_code_in_case_file_with_heading(self):
+        (self.work / "CHECKPOINT.md").write_text("[A](case-532EAE436D.md#reply)")
+        (self.work / "case-532EAE436D.md").write_text("# Reply\n532EAE436D")
+        self.assertTrue(self.lookup("A 532EAE436D")["work"]["sections"])
+
+    def test_profile_alias_and_separate_arrangement(self):
+        root = self.binding.parent
+        profile = root / "roles/a.md"
+        config = json.loads(self.binding.read_text())
+        sha, other = "a" * 40, "b" * 40
+        config["shared_reference_routes"] = [
+            {"local_root": str(root), "repository": "example/base", "revision": tag}
+            for tag in (sha, other)]
+        self.binding.write_text(json.dumps(config))
+        base = "https://github.com/example/base/blob/"
+        profile.write_text(f"[shared-role]: {base}{sha}/roles/a.md\n"
+                           f"[common]: {base}{sha}/roles/README.md\n"
+                           f"[arrangement]: {base}{other}/roles/README.md\n")
+        selected = resolve("A", self.binding)["selected"]
+        self.assertEqual(selected["reference"]["revision"], sha)
+        self.assertEqual(selected["arrangement"]["revision"], other)
+        profile.write_text(profile.read_text() + f"[reference]: {base}{other}/roles/a.md\n")
+        self.assertNotIn("reference", resolve("A", self.binding)["selected"])
 
     def test_id_joined_to_a_label(self):
         (self.work / "CHECKPOINT.md").write_text("A exactID" + self.identifier + "\nB key" + self.identifier)

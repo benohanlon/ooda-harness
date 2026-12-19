@@ -60,6 +60,24 @@ def tokens(value):
     return set(UUID.findall(value)).union(re.findall(r"\w+", UUID.sub(" ", value)))
 
 
+def case_ids(terms):
+    """Recognise UUIDs, vacancy numbers and mixed case codes without splitting them."""
+    return [word for word in terms if UUID.fullmatch(word)
+            or (word.isdecimal() and len(word) >= 4)
+            or (len(word) >= 8 and word.isalnum() and not word.isalpha())]
+
+
+def identifies_row(content, anchor, identifier):
+    """Only a unique, explicit row anchor beside a full ID identifies that row."""
+    label = re.escape(unquote(anchor).casefold())
+    mark = re.compile(rf"""<a\s+(?:id|name)=["']{label}["']\s*></a>""")
+    rows = [line for line in content.splitlines() if mark.search(line)]
+    return (len(rows) == 1 and len(mark.findall(rows[0])) == 1
+            and rows[0].lstrip().startswith("|")
+            and mark.match(rows[0].lstrip()[1:].lstrip()) is not None
+            and identifier in tokens(rows[0]))
+
+
 def record_locations(work, tracked, locate, terms):
     """Separate working evidence from the last locally tracked main. Return locators only."""
     for name in ("CHECKPOINT.md", "DECISIONS.md"):
@@ -77,7 +95,7 @@ def record_locations(work, tracked, locate, terms):
                 yield {**source, "lines": lines}
 
     # The original evidence can be in a different document even when the log matches.
-    ids = [term for term in terms if UUID.fullmatch(term) or (term.isdecimal() and len(term) > 4)]
+    ids = case_ids(terms)
     if tracked and len(ids) == 1:
         try:
             flags = "-IilFz" if UUID.fullmatch(ids[0]) else "-IilwFz"
@@ -108,9 +126,12 @@ def resolve(role, binding, work=None, case=None, *, locate=inside):
               "private_base": config["revision"], "selected": {}, "gaps": []}
     gaps = result["gaps"]
     routes = config.get("shared_reference_routes", [])
-    for label in ("reference", "soul", "common"):
+    for label in ("reference", "soul", "common", "arrangement"):
+        key = r"(?:reference|shared-role)" if label == "reference" else label
+        if label == "arrangement" and not re.search(r"(?m)^\[arrangement\]:", body):
+            continue
         refs = re.findall(
-            rf"(?m)^\[{label}\]:\s*https://github\.com/([^/]+/[^/]+)/blob/([0-9a-f]{{40}})/([^#\s]+)", body)
+            rf"(?m)^\[{key}\]:\s*https://github\.com/([^/]+/[^/]+)/blob/([0-9a-f]{{40}})/([^#\s]+)", body)
         if len(set(refs)) != 1:
             gaps.append(f"Check the selected {label} in the private contract")
             continue
@@ -121,7 +142,11 @@ def resolve(role, binding, work=None, case=None, *, locate=inside):
             gaps.append(f"Resolve {repo}@{sha} for {label}")
             continue
         path = inside(Path(roots.pop()), rel)
-        result["selected"][label] = {"revision": sha, "file": str(path)}
+        source = {"revision": sha, "file": str(path)}
+        # A separate arrangement can be pinned independently of the common contract.
+        if label == "arrangement" and source == result["selected"].get("common"):
+            continue
+        result["selected"][label] = source
         if not path.is_file():
             gaps.append(f"Unavailable selected file: {rel}")
     for key, path in (("measures", "units-of-account.md"), ("private_guidance", "AGENTS.md")):
@@ -143,6 +168,10 @@ def resolve(role, binding, work=None, case=None, *, locate=inside):
     state = result["work"] = work_identity(work, repo)
     if state["local"] != state.get("tracked_main"):
         gaps.append("Local HEAD differs from tracked main or main is unavailable. Compare both with local changes.")
+    changed = git(work, "status", "--porcelain", "--untracked-files=all", "--",
+                  "CHECKPOINT.md", "DECISIONS.md")
+    if changed:
+        gaps.append("Working records have local changes. Compare dated evidence with tracked main.")
     point = locate(work, "CHECKPOINT.md")
     state["checkpoint"] = str(point)
     if not point.is_file():
@@ -160,8 +189,9 @@ def resolve(role, binding, work=None, case=None, *, locate=inside):
     checkpoint = text(point) if point.is_file() else ""
     links = re.findall(r"\[([^\]\n]+)\]\(([^)\s#]+\.md)(?:#([^)\s]*))?\)", checkpoint)
     matches = set()
-    full_ids = [term for term in terms if UUID.fullmatch(term)]
-    full_id = full_ids[0] if len(full_ids) == 1 else None
+    ids = case_ids(terms)
+    requested = ids[0] if len(ids) == 1 else None
+    full_id = requested if requested and UUID.fullmatch(requested) else None
     prefix_terms = (terms - {full_id}) | {full_id[:8]} if full_id else None
     for title, rel, anchor in links:
         if re.match(r"^[a-z]+:|^[/\\]", rel, re.I):
@@ -170,21 +200,31 @@ def resolve(role, binding, work=None, case=None, *, locate=inside):
         exact = terms.issubset(label)
         if not exact and not (prefix_terms and prefix_terms.issubset(label)):
             continue
-        if full_id and (anchor or not exact):
-            # A short prefix or a label on a section link only helps locate the file.
+        if requested:
             candidate = locate(work, rel)
             content = text(candidate).casefold() if candidate.is_file() else ""
-            identifiers = set(UUID.findall(content))
-            if full_id not in identifiers:
+            confirmed = requested
+            # A checkpoint may use the first eight characters of a UUID as a handle.
+            if re.fullmatch(r"[0-9a-f]{8}", requested):
+                possible = {value for value in UUID.findall(content) if value.startswith(requested)}
+                if len(possible) > 1:
+                    gaps.append(f"Several identifiers share this prefix in {rel}. Check the complete ID.")
+                    continue
+                if possible:
+                    confirmed = possible.pop()
+            if confirmed not in tokens(content):
                 if exact:
                     gaps.append(f"The destination does not confirm the identifier in the link to {rel}.")
-                elif not any(value.startswith(full_id[:8]) for value in identifiers):
+                elif not any(value.startswith(full_id[:8]) for value in UUID.findall(content)):
                     gaps.append(f"Prefix only in the link to {rel}. Verify the full identifier at the source.")
                 continue
-            if anchor:
+            # A section heading can locate an ordinary case file. A decision table
+            # needs the identifier at the unique row, even when it occurs elsewhere.
+            table = re.search(r"(?m)^[ \t]*\|[ \t]*<a\s+(?:id|name)=", content)
+            if anchor and (UUID.fullmatch(confirmed) or table) and not identifies_row(content, anchor, confirmed):
                 # A match elsewhere in the document cannot confirm the linked section.
-                lines = [i for i, line in enumerate(content.splitlines(), 1) if full_id in tokens(line)]
-                lead = {"file": str(candidate), "lines": lines, "matched_id": full_id}
+                lines = [i for i, line in enumerate(content.splitlines(), 1) if confirmed in tokens(line)]
+                lead = {"file": str(candidate), "lines": lines, "matched_id": confirmed}
                 if lead not in records:
                     records.append(lead)
                 gaps.append(f"Check the matching lines in {rel} before relying on #{anchor}.")
