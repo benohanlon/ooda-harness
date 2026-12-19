@@ -32,11 +32,13 @@ def only(items, name):
 def git(work, *args):
     return subprocess.run(
         ["git", "--no-optional-locks", "-C", str(work), *args],
-        check=True, capture_output=True, text=True, timeout=10,
-    ).stdout.strip()
+        check=True, capture_output=True, encoding="utf-8", timeout=10,
+    ).stdout.rstrip("\r\n")
 
 
 def work_identity(work, remote):
+    if Path(git(work, "rev-parse", "--show-toplevel")).resolve() != work.resolve():
+        raise ValueError("Supply the root of the chosen work checkout")
     actual = git(work, "remote", "get-url", "origin")
     name = re.search(r"^(?:https://|git@|ssh://git@)github\.com[:/]([^/]+/[^/]+)/?$", actual, re.I)
     if not name or name[1].removesuffix(".git").casefold() != remote.casefold():
@@ -47,6 +49,47 @@ def work_identity(work, remote):
     except subprocess.CalledProcessError:
         state["tracked_main"] = None
     return state
+
+
+UUID = re.compile(r"(?:(?<![0-9a-f])|(?<=id))[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}(?![0-9a-f])")
+
+
+def tokens(value):
+    # Keep complete identifiers together. Separate fragments are not an identity.
+    value = value.casefold()
+    return set(UUID.findall(value)).union(re.findall(r"\w+", UUID.sub(" ", value)))
+
+
+def record_locations(work, tracked, locate, terms):
+    """Separate working evidence from the last locally tracked main. Return locators only."""
+    for name in ("CHECKPOINT.md", "DECISIONS.md"):
+        path = locate(work, name)
+        local = text(path) if path.is_file() else None
+        versions = [({"file": str(path)}, local)]
+        if tracked and git(work, "ls-tree", "--name-only", tracked, "--", name):
+            saved = git(work, "cat-file", "blob", f"{tracked}:{name}")
+            if local is None or saved != local.rstrip("\r\n"):
+                versions.append(({"revision": tracked, "path": name}, saved))
+        for source, body in versions:
+            lines = [i for i, line in enumerate((body or "").splitlines(), 1)
+                     if terms.issubset(tokens(line))]
+            if lines:
+                yield {**source, "lines": lines}
+
+    # The original evidence can be in a different document even when the log matches.
+    ids = [term for term in terms if UUID.fullmatch(term) or (term.isdecimal() and len(term) > 4)]
+    if tracked and len(ids) == 1:
+        try:
+            flags = "-IilFz" if UUID.fullmatch(ids[0]) else "-IilwFz"
+            sources = git(work, "grep", flags, "-e", ids[0], tracked, "--", "*.md")
+        except subprocess.CalledProcessError as exc:
+            if exc.returncode != 1:
+                raise
+        else:
+            for source in filter(None, sources.split("\0")):
+                path = source.split(":", 1)[1]
+                if path not in ("CHECKPOINT.md", "DECISIONS.md"):
+                    yield {"revision": tracked, "path": path, "matched_id": ids[0]}
 
 
 def resolve(role, binding, work=None, case=None, *, locate=inside):
@@ -104,21 +147,50 @@ def resolve(role, binding, work=None, case=None, *, locate=inside):
     state["checkpoint"] = str(point)
     if not point.is_file():
         gaps.append("Local checkpoint unavailable")
-        return result
     if not case:
         return result
 
     # Follow matching source links. A case name or native ID may identify several records.
-    terms = re.findall(r"\w+", case.casefold())
+    query = case.strip().casefold()
+    terms = tokens(query)
     if not terms:
         raise ValueError("Provide a case name or identifier")
-    links = re.findall(r"\[([^\]\n]+)\]\(([^)\s#]+\.md)(?:#([^)\s]*))?\)", text(point))
-    matches = {(rel, anchor) for title, rel, anchor in links
-               if not re.match(r"^[a-z]+:|^[/\\]", rel, re.I)
-               and all(t in (title + " " + rel + " " + anchor).casefold() for t in terms)}
+    tracked = state.get("tracked_main")
+    records = state["records"] = list(record_locations(work, tracked, locate, terms))
+    checkpoint = text(point) if point.is_file() else ""
+    links = re.findall(r"\[([^\]\n]+)\]\(([^)\s#]+\.md)(?:#([^)\s]*))?\)", checkpoint)
+    matches = set()
+    full_ids = [term for term in terms if UUID.fullmatch(term)]
+    full_id = full_ids[0] if len(full_ids) == 1 else None
+    prefix_terms = (terms - {full_id}) | {full_id[:8]} if full_id else None
+    for title, rel, anchor in links:
+        if re.match(r"^[a-z]+:|^[/\\]", rel, re.I):
+            continue
+        label = tokens(title + " " + rel + " " + anchor)
+        exact = terms.issubset(label)
+        if not exact and not (prefix_terms and prefix_terms.issubset(label)):
+            continue
+        if full_id and (anchor or not exact):
+            # A short prefix or a label on a section link only helps locate the file.
+            candidate = locate(work, rel)
+            content = text(candidate).casefold() if candidate.is_file() else ""
+            identifiers = set(UUID.findall(content))
+            if full_id not in identifiers:
+                if exact:
+                    gaps.append(f"The destination does not confirm the identifier in the link to {rel}.")
+                elif not any(value.startswith(full_id[:8]) for value in identifiers):
+                    gaps.append(f"Prefix only in the link to {rel}. Verify the full identifier at the source.")
+                continue
+            if anchor:
+                # A match elsewhere in the document cannot confirm the linked section.
+                lines = [i for i, line in enumerate(content.splitlines(), 1) if full_id in tokens(line)]
+                lead = {"file": str(candidate), "lines": lines, "matched_id": full_id}
+                if lead not in records:
+                    records.append(lead)
+                gaps.append(f"Check the matching lines in {rel} before relying on #{anchor}.")
+                continue
+        matches.add((rel, anchor))
     state["cases"], state["sections"] = [], []
-    if not matches:
-        gaps.append("No matching checkpoint link. Check the original case, exchanges and receipts.")
     for rel, anchor in sorted(matches):
         path = locate(work, rel)
         if not path.is_file():
@@ -130,6 +202,9 @@ def resolve(role, binding, work=None, case=None, *, locate=inside):
                 gaps.append(f"Local case is untracked. Check continuity before changing checkout: {rel}")
         if anchor:
             state["sections"].append({"file": str(path), "anchor": anchor})
+    if not state["cases"]:
+        gaps.append("Only record locations found. Check the case identity, decisions and receipts."
+                    if records else "No match in the checked sources. The case may exist elsewhere.")
     if len(state["cases"]) > 1 or len(state["sections"]) > 1:
         gaps.append("Multiple records match. Establish the exact identity and compare dates.")
     return result
@@ -140,7 +215,7 @@ def main():
     parser.add_argument("role", help="Name in the private chosen-team directory")
     parser.add_argument("--binding", type=Path, required=True, help="Existing trusted profile binding JSON")
     parser.add_argument("--work", type=Path, help="Authorised local Git checkout of the role's work")
-    parser.add_argument("--case", help="Name or identifier in the work checkpoint")
+    parser.add_argument("--case", help="Name or identifier to locate in work records")
     args = parser.parse_args()
     try:
         result = resolve(args.role, args.binding, args.work, args.case)

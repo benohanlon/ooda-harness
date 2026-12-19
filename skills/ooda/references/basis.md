@@ -41,6 +41,12 @@ These sources answer different questions. The design choices are applications to
 
 In a connected workspace, [resolve.py](../scripts/resolve.py) reads the chosen team, selected shared revisions and current work. It uses Python 3.10 or later and the standard library. Checking the work repository also requires Git. From the OODA skill folder run `python scripts/resolve.py ROLE --binding FILE --work DIRECTORY`. Use the configured role name, the existing profile binding and the authorised work checkout. Add `--case TEXT` to locate a particular case. Use `--help` for options.
 
-The lookup reads local files. It returns the selected versions, source locations and any matching section anchors. An untracked case may be missing on another machine. A newer publication can differ from a deliberate selection. Recover the original decision and later correspondence before drawing a conclusion. If the binding or a local source is unavailable, follow the chosen team's own links and identify any material gap. A visitor can use the public role with their supplied material.
+The lookup uses local data. With `--case`, `cases` and `sections` point to material linked from the working checkpoint. `records` gives text matches in the checkpoint and decision log. A line can cover several cases. A `matched_id` identifies a further file containing the identifier alone, even if other search terms differ. Check identity, dates and receipts at the source.
+
+A file path identifies a working copy. A revision and path identify the locally tracked main branch. The lookup never fetches updates. An untracked case may be missing on another machine. An identifier prefix can suggest where to look but cannot confirm a match.
+
+For a full UUID, a matching prefix in a link is only a lead. The lookup checks the complete identifier. If a numeric ID or UUID appears only in a source document, the lookup can return its Markdown path on tracked main. Use the name there to find the decision. An empty result leaves the question open.
+
+If the binding or a local source is unavailable, follow the chosen team’s own links and identify any material gap. A visitor can use the public role with their supplied material.
 
 For a deployment check, compare the returned locations with those opened through the role and its catalogue. [Runtime acceptance](../../../docs/operating-contract.md#runtime-acceptance) distinguishes locating a file from demonstrating that the host used it.

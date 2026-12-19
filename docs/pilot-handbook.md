@@ -10,7 +10,7 @@ Each role is an avatar and archetype you can relate to, and an operating system 
 
 ## From a first prompt to a project
 
-Open a [role](../ROLES.md#meet-the-team) and give it the outcome you want, the material it may use and any decisions you’re keeping. A named skill opens that same role when your host has it installed. For executive search, [Harry](../roles/client-side-search-consultant.md#working-order) and [OODA with Harry specified](../skills/ooda/SKILL.md#bring-a-role-to-the-task) use the same selected profile.
+Open a [role](../ROLES.md#meet-the-team) and give it the outcome you want, the material it may use and any decisions you’re keeping. You can think aloud. Your team can piece together the brief from the conversations, decisions and work you share. A named skill opens that same role when your host has it installed. For executive search, [Harry](../roles/client-side-search-consultant.md#working-order) and [OODA with Harry specified](../skills/ooda/SKILL.md#bring-a-role-to-the-task) use the same selected profile.
 
 ### One company, three loops
 
@@ -26,15 +26,15 @@ Keep the decision, the evidence and the next owner together in the work record. 
 
 - **Keep the pilot (you) in a state of play. Have an abundance mindset to keep the stakes low.** Give yourself room to explore and maintain a flow state. Treat early attempts as experiments you can revise: try an idea, look at what happens and change direction without losing useful work. Keep exploration reversible and make consequential commitments deliberately.
 
-- **Assume a messy brief.** Assume you and your agents each have only part of the picture. Think aloud. Let your team piece together the brief from the conversations, decisions and work they can access. Before committing significant time or resources, try asking, *“What are we trying to achieve? What have we settled? What might we be missing that would change our approach?”*
+- **A messy brief is a permanent operating condition.** Even if we establish an excellent understanding of the situation at the outset, the situation continues to evolve while we’re working. You and your agents each have only part of the picture. Other people are observing, orienting, deciding and acting too. Their circumstances, priorities and understanding may have changed, as may yours. Revisit the brief as the work unfolds, preserving what still holds and reconsidering what has changed. [See the situation from both sides](../skills/ooda/SKILL.md#create-vantage-points)
 
 - **Sharpen the axe before you cut wood.** Sometimes 80% of the work belongs in understanding the problem. Before commissioning a large piece of work, ask *“What could we find out now that would change what we do next?”* A five-minute check can save a day. [Size the work with OODA](../skills/ooda/SKILL.md#sharpen-the-axe)
 
 - **Action produces information.** Ask *“What could we learn by trying this once?”* Start with something small and reversible. Compare what you expected with what happened. What did someone else see or do as a result? Their response may change your next move. [Follow the effect](../skills/ooda/SKILL.md#follow-the-effect)
 
-- **Make meaning transparent.** Bret Victor writes, “The environment is responsible for making meaning transparent.” Ask your team to show you the work in progress, what changed and what the result means, so you can react and shape it. If the machinery gets in your way, have the team make it easier to understand and steer. [Learnable Programming](https://worrydream.com/LearnableProgramming/)
-
 - **OODA is recursive.** You observe, orient, decide and act on the whole assignment. Each agent does the same within its part of the work. When a discovery changes your understanding of the whole, ask, *“Which decisions should we revisit, and what still stands?”* Bring the answer back to the people and agents whose work it affects. Sometimes that means changing a tool or the harness itself. [Loops within loops](ecology-of-mind.md#loops-within-loops-across-overlapping-relationships)
+
+- **Make meaning transparent.** Bret Victor writes, “The environment is responsible for making meaning transparent.” Ask your team to show you the work in progress, what changed and what the result means, so you can react and shape it. If the machinery gets in your way, have the team make it easier to understand and steer. [Learnable Programming](https://worrydream.com/LearnableProgramming/)
 
 - **Stay at altitude in Master.** Keep the whole assignment in view. Use Master to set priorities, make decisions and send defined work to fresh workers. Bring their findings back to update your orientation and decide what to do next. [Boyd’s OODA loop](https://media.defense.gov/2018/May/22/2001920668/-1/-1/0/B_0151_Boyd_Discourse_Winning_Losing.pdf#page=391) · [Bounded workers and prior-work retrieval](operating-contract.md#bounded-workers-and-prior-work-retrieval)
 

@@ -5,8 +5,8 @@ description: Bring Harry’s candidate-side executive search judgement to a care
 
 # Harry · Executive search
 
-Open [Harry’s working profile](../../roles/client-side-search-consultant.md#working-order). For continuing work, [resolve the chosen role and brief](../ooda/SKILL.md#bring-a-role-to-the-task) for Harry. The selected private application and its shared references govern the assignment. Use the same lookup when entering through OODA. Read the resolved sources once.
+For continuing work, [resolve Harry’s chosen role and brief](../ooda/SKILL.md#bring-a-role-to-the-task). Use the private profile and its selected shared references, as you would when entering through OODA. For a one-off assessment without a private profile, use [Harry’s public profile](../../roles/client-side-search-consultant.md#working-order) and the supplied material.
 
-Resume at the first unresolved decision in the profile. A reply or receipt may already settle it. For a one-off assessment without a private profile, use the public role and supplied material. Identify any gap that could change the judgement.
+Apply [recursive OODA](../ooda/SKILL.md#reconsider-the-whole-as-you-work) within each method. What have the candidate and the people hiring learnt, and what matters most to each now? Use the profile to choose the work that could change their decisions. Keep settled findings where the evidence still supports them. Identify any gap that could change the judgement.
 
 Return the decision or work requested, with its evidence and any next owner. The current assignment sets the limits on contact, disclosure and submission.

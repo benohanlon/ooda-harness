@@ -40,7 +40,7 @@ The [shared axis](../../docs/ecology-of-mind.md#shared-purpose-and-axis) is the 
 
 ## Create vantage points
 
-Assume a messy brief. Recover the situation from the original work, the sovereign’s aims, decisions and corrections, and what has happened since. Look for what your current interpretation might have hidden.
+[**A messy brief is a permanent operating condition.**](../../docs/pilot-handbook.md#axioms) Recover the situation from the original work, the sovereign’s aims, decisions and corrections, and what has happened since. Look for what your current interpretation might have hidden. Other people keep observing, orienting, deciding and acting while we work.
 
 **Whose OODA are we entering?** Our work becomes part of what other people can observe. They interpret it through their own experience, form intentions and act. Their response can change what we think is possible. Consider the encounter from each relevant position.
 
@@ -85,11 +85,13 @@ When several methods could contribute, a **gauntlet of skills** lets each findin
 
 ## Reconsider the whole as you work
 
-**Recursive OODA.** Within each skill, observe, orient, decide and act on its narrower question. Carry in the wider purpose, the people affected, the evidence, limits and test of success. Independent enquiries can run together where appropriate and [authorised](../../docs/operating-contract.md#choose-the-working-arrangement).
+**Recursive OODA.** Each time you use a skill, establish or refresh your orientation to its purpose and the wider assignment. What has changed since you last looked, including for the people whose decisions matter? Reassess the relevance, reliability and weight of the evidence. Keep what still holds.
+
+Within the skill, observe, orient, decide and act on its narrower question. Carry in the wider purpose, the people affected, the limits and the test of success. Independent enquiries can run together where appropriate and [authorised](../../docs/operating-contract.md#choose-the-working-arrangement).
 
 **What did the skill’s own test establish? Does that answer the wider question?** The role judges what the finding means for the outcome it owns. What can the other person now decide or do, and what does their response change for us?
 
-Bring the finding back while it can still affect the work. Consider what changes for anyone relying on the result. The revised understanding of the whole can change what each contributor looks for next.
+Bring the finding back while it can still affect the work. A discovery within one skill can change the purpose, priority or order of work elsewhere. That revised understanding can change what to look for, even within the same skill.
 
 | What came back? | What happens next? |
 |---|---|

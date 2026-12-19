@@ -75,7 +75,7 @@ The role's accountability boundary and the circuit needed to understand an outco
 
 **OODA is recursive.** A worker can observe, orient, decide and act on a question within a larger assignment. A finding in one part can change how we understand the whole. That understanding can then change what other participants look for and do next.
 
-Take [Northbank](pilot-handbook.md#pick-up-where-you-left-off). While researching Northbank as a prospective client, Blake finds the pilot’s note about a former colleague’s offer to make an introduction. Blake alerts the team that the pilot has put outreach to Northbank on hold. Both Harry and Blake can keep researching Northbank while the pilot decides whether to follow up. If the pilot later wants a warmer opening, the wording changes and the hold on outreach still stands.
+A discovery in one role can change what another role does. Where several people are approaching the same contact, the [work record](pilot-handbook.md#pick-up-where-you-left-off) lets them see who has offered an introduction, whether it happened and which commitments still apply. A change to the wording of a message leaves any hold on sending it in place.
 
 Observation and orientation continue during action. Use an established method for familiar work within your authority. The four verbs describe how judgement develops, without prescribing a sequence of steps. New evidence, including an actual response from a recipient, may warrant a closer look, a different approach or deliberate waiting.
 

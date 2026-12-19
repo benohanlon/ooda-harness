@@ -84,7 +84,7 @@ Use the host’s skill creator or validator where available for packaging. Updat
 | --- | --- |
 | Source fidelity | Compare each changed component with the accepted version, the user’s corrections and the underlying evidence. Identify what became weaker or disappeared. |
 | Whole tool | Follow a normal request from discovery to result. Can a reader find the right passage, skip irrelevant work and tell who owns the next action? |
-| Cold execution | Try the original request without the development discussion. Then vary one consequential detail. Inspect what the worker actually retrieved, selected, omitted and returned. |
+| Cold execution | Run the original request without the development discussion. Vary one consequential detail while work is under way. Does the worker [reconsider the affected decisions](../ooda/SKILL.md#reconsider-the-whole-as-you-work) and preserve what still holds? Check what they retrieved, selected, omitted and returned. |
 
 For a substantial checkpoint, [Gauntlet](../gauntlet/SKILL.md) challenges the source selection, the decisions and the assembled result. For an independent trial, give a fresh worker the request and action limits. Withhold the expected answer and earlier verdicts. Keep the trial free of live side effects.
 
