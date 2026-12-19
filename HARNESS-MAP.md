@@ -50,7 +50,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
             - [Copyable individual profile](docs/stakeholder-profile-template.md)
         - [Whole-harness orientation and coordination](roles/chief-of-staff.md)
         - [Client relationship and project coordination](roles/client-account-lead.md)
-        - [Candidate-side executive search](roles/client-side-search-consultant.md)
+        - [Candidate-side executive search](roles/client-side-search-consultant.md) · [Harry](skills/harry/SKILL.md)
             - [Forwarding address](roles/head-of-talent.md)
         - [Commercial opportunities and partnerships](roles/head-of-business-development.md)
         - [Technical design and upkeep](roles/head-of-harness-engineering.md)
@@ -83,6 +83,10 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
         - [Assess an ecosystem’s narratives and operating reality](skills/prescient/SKILL.md)
         - [Deploy, refresh or recover](skills/deploy-harness/SKILL.md)
         - [Check what is current for an assignment](skills/freshness-check/SKILL.md)
+        - [OODA — understand and shape the situation as it changes you](skills/ooda/SKILL.md)
+            - [Definitions and the shared axis](skills/ooda/SKILL.md#definitions)
+            - [How people change one another’s options](skills/ooda/SKILL.md#create-vantage-points)
+            - [Boyd, ecology of mind and research behind the method](skills/ooda/references/basis.md)
         - [Manage dated and recurring reminders](skills/reminders/SKILL.md)
         - [Commission and verify scheduled work](skills/create-cron-job/SKILL.md)
         - [Review coherence and drift](skills/health-check/SKILL.md)
@@ -141,4 +145,4 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
 
 ## Keep the map useful
 
-Keep each instruction, current fact and decision at its maintained source. Link to that source from other branches and say why the reader should follow the link. Use the [private harness template](docs/private-harness-template.md) to map the actual roles, projects and records in your own Sovereign Harness. Update this map when an important OODA page, ownership boundary or reading route changes. Keep forwarding addresses and exact revision links where existing work relies on them.
+The [Maintain once principle](docs/operating-reference.md#shared-design-and-knowledge-principles) gives each decision, fact or method a [maintained home](docs/operating-contract.md#source-and-record-ownership). Link there wherever someone needs it. After a correction, follow the ordinary routes back to the source. Can readers starting from different places recover the same decision and the evidence behind it? Use the [private harness template](docs/private-harness-template.md) to map the actual roles, projects and records in your own Sovereign Harness. Update this map when an important OODA page, ownership boundary or reading route changes. Keep forwarding addresses and exact revision links where existing work relies on them.

@@ -88,9 +88,9 @@ See also: [building block](#building-block), [context](#context), [evidence](#ev
 
 ### OODA
 
-Observe, Orient, Decide, Act. John Boyd's account of adaptive interaction with a changing environment. In this harness, observation and orientation continue during action, and feedback can change the next move. It is not a compulsory four-step sequence for every task.
+Observe, Orient, Decide, Act. [John Boyd’s account](operating-reference.md#recursive-ooda) of how we understand and shape a changing situation, adapt to it and are shaped by it in turn. Orientation influences what we notice, how we decide and how we act. Observation and reorientation continue during action.
 
-The [ecology of mind](ecology-of-mind.md#loops-within-loops-across-overlapping-relationships) explains its application in the harness; [Loops](loops.md) describes connecting observations back to decisions.
+The [ecology of mind](ecology-of-mind.md#loops-within-loops-across-overlapping-relationships) explains how those interactions connect people, agents and their surroundings. See the [OODA skill](../skills/ooda/SKILL.md#definitions) for practical questions and [Loops](loops.md) for connecting observations back to decisions.
 
 ### Output asset
 

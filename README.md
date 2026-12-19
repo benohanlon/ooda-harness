@@ -18,7 +18,7 @@ Build an AI team to help you find work, win clients and attract funding. The rol
 
 ## Try a role in your usual AI
 
-- **[Find work](roles/client-side-search-consultant.md#try-harry-on-one-company).** Give Harry your CV, the work you want and the name of a company. He looks for work you could do before a vacancy appears.
+- **[Find work](roles/client-side-search-consultant.md#working-order).** Harry represents you in executive search. Assess an opportunity, prepare your case or pick up an existing conversation.
 - **[Win clients](roles/head-of-business-development.md#win-clients).** Show Blake a problem you’ve solved. He looks for evidence of the same problem at other organisations and ranks the leads.
 - **[Find funding](roles/head-of-business-development.md#find-funding).** Give Blake a project brief. He checks eligibility and deadlines against published funding calls.
 
