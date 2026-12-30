@@ -16,9 +16,9 @@ Name the shared harness `ooda-harness` and the private application `sovereign-ha
 | --- | --- |
 | Personal context | Link the private brief, established answers and examples of your voice. If you use a public profile, give its address in the private brief and maintain the public wording at its source. You can also choose to proceed without a profile. |
 | Shared basis | Source location and full accepted revision. Distinguish a proposed update from the revision currently accepted and installed. |
-| Scheduled work | If you commission recurring work, link your private directory of jobs from here and from each owning role’s workflows and automation page. Start with the [copyable scheduled assignment](../README.md#copyable-scheduled-assignment). |
+| Scheduled work | If you commission recurring work, link your private directory of jobs from here and from each owning role’s workflows and automation page. Start with the [copyable scheduled assignment](operating-reference.md#copyable-scheduled-assignment). |
 | Follow-ups | Point the map and [Reminders](../skills/reminders/SKILL.md#find-the-reminders-list) to one writable private list. Link each follow-up to the commitment it concerns. |
-| Reports and feedback | When roles produce reports, link their workflows to [one private Report Log](#reports-and-feedback). Use [Briefing](../skills/briefing/SKILL.md) to retrieve past editions or follow up on feedback. |
+| Reports and feedback | Link scheduled results and on-demand reports from [one private Report Log](#reports-and-feedback). Use [Briefing](../skills/briefing/SKILL.md) to retrieve past editions or follow up on feedback. |
 | Configuration and recovery | Existing installation record and private binding owner: managed adaptations, startup routes, previous working revision and refresh procedure. Keep credentials outside tracked content. |
 | Chosen roles | Role directory or existing map: each role's selected shared definition/revision, private application, relevant system-wide units of account and status. Use the shared template and common contract where no reference role exists. Connect relevant relationships, memory and experience through their owners. A catalogue role or assembly ticket does not appoint participants. |
 | Project directory | Use a directory such as `PROJECTS.md` when several roles need to look up project owners and working homes. Each work home holds its live brief, checkpoint, decisions and evidence. Keep dated examples and reasons for retrieving them with reusable experience. |
@@ -32,11 +32,11 @@ These entries connect [shared machinery and sovereign sleeves](../README.md#shar
 
 ## Reports and feedback
 
-Keep a single chronological index in your private home. Reuse an existing log if you have one. The [report convention](operating-contract.md#report-log) explains how to retain editions, record gaps and keep each stream’s latest link current.
+Use the Report Log as the single index of results across all scheduled work. Link each task to its owner, latest result and history. Include on-demand reports and reviews here too. The [report convention](operating-contract.md#report-log) explains how to retain editions, record gaps and keep each stream’s latest link current.
 
-| Date and stream | Owner | Status and coverage | Full edition |
+| Date and stream | Owner | Status and coverage | Result and history |
 | --- | --- | --- | --- |
-| [Date · report] | [Role] | [Complete, partial or blocked · cutoff and gaps] | [Link to the saved edition or record the gap] |
+| [Date · report] | [Role] | [Complete, partial or blocked · cutoff and gaps] | [Dated result or receipt · stream history] |
 
 Keep [feedback](operating-contract.md#report-feedback) with the exact edition, result or search it concerns. Link to an existing issue if it already holds the detail.
 

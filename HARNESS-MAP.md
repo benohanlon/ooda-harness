@@ -42,7 +42,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
     - [Shared identity and judgement](SOUL.md)
     - [Roles, reciprocal attention and feedback](docs/ecology-of-mind.md)
     - [Authority, collaboration and continuity](docs/operating-contract.md)
-        - [Report retention, retrieval and human feedback](docs/operating-contract.md#report-log)
+        - [Scheduled results, report retrieval and human feedback](docs/operating-contract.md#report-log)
         - [Choose and conduct a role evaluation](docs/evaluating-role-groups.md)
     - [Shared roles and their boundaries](ROLES.md)
         - [Assemble a role and its private application](roles/ROLE-TEMPLATE.md)
@@ -134,7 +134,7 @@ Indentation shows where you can find a page in the reading hierarchy. Every path
 | Assemble a private role or map its work | [Role catalogue](ROLES.md) → [role template](roles/ROLE-TEMPLATE.md) → the relevant [work-home](roles/ROLE-TEMPLATE.md#work-repository-readme), [stakeholder map](docs/stakeholder-map-template.md) or [profile](docs/stakeholder-profile-template.md) convention. |
 | Assemble audience-led career messaging | [Reusable messaging components](docs/career-template.md#reusable-messaging) and [career-writing guidance](skills/writing-and-editing/references/career-writing.md#assemble-from-maintained-material). The private application supplies its message house, accepted blocks, templates and cases. |
 | Assemble the private career record | [Sovereign Profile template](docs/sovereign-profile-template.md) → [Career direction template](docs/career-template.md). |
-| Find past reports and compare insights over time | The private harness's Report Log index, following the [shared retention and retrieval convention](docs/operating-contract.md#report-log). Producing roles retain their full editions and original evidence. |
+| Find scheduled results, past reports and feedback | The private [Report Log](docs/operating-contract.md#report-log) is the single index across roles. Follow each entry to its owner’s evidence. |
 | Create or revise scheduled work | [Create Cron Job](skills/create-cron-job/SKILL.md), with the existing method for the task being scheduled. |
 | Set up, update or recover an installation | [Getting started](docs/getting-started.md). For setup from a chat, use the [copyable bootstrap prompt](docs/bootstrap.md#copy-into-chat). |
 | Build or review a skill as the harness changes | [Assemble a Skill](skills/assemble-skill/SKILL.md) and the [assembly guidance](SKILLS.md#assembly). |

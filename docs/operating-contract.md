@@ -171,7 +171,7 @@ Keep the human-facing role available for the sovereign's ongoing conversation or
 
 Select and verify the trigger context, worker execution and reporting route separately. A heartbeat that first enters the foreground role chat can still interrupt it even if it then spawns a subagent. If the selected host cannot isolate that route, record the limitation and required routing change; do not claim the non-interruption requirement is met by prompt wording or muted notifications. Scope browser sessions and write targets so the worker cannot displace the sovereign's active work.
 
-Scheduled assignments retain their contract, permissions and result destination. The calendar shows planned work; the runner executes it. A saved calendar event does not prove a run occurred. Verify isolation during an actual scheduled use alongside ongoing conversation, as well as the saved result and owning role's access to it. Instructions alone do not enforce access or conversation boundaries.
+Scheduled assignments retain their contract, permissions and result destination. Make the outcome discoverable through the [Report Log](#report-log). The calendar shows planned work; the runner executes it. A saved calendar event does not prove a run occurred. Verify isolation during an actual scheduled use alongside ongoing conversation, as well as the saved result and owning role's access to it. Instructions alone do not enforce access or conversation boundaries.
 
 Creating this definition does not create a schedule, grant connector access, install skills or start agents. Record publication, installation, actual loading, execution and observed usefulness separately.
 
@@ -179,7 +179,11 @@ Creating this definition does not create a schedule, grant connector access, ins
 
 ### Report log
 
-For recurring briefings and reports, the private harness maintains one Report Log index across producing roles and work homes. Each entry identifies the report date, owner, stream, status and a link to the full saved edition. Readers can browse chronologically and find each stream's latest report. Keep detailed source evidence with its existing owner.
+The private Report Log is the single index of results across all scheduled work. It also brings together on-demand reports and human feedback. Each role keeps the original evidence in its own workspace. The scheduler owns timing and execution history.
+
+For each scheduled task, link to its owner, latest result and dated history. A receipt is enough for a simple task or a check that found no change. A shared daily summary can link to several runs if each result remains identifiable. Compare expected runs with the evidence received. Flag a missing result separately from a failed run or a completed check that found nothing.
+
+For each report, record its date, owner, stream, status and link to the full edition. Readers can browse by date or by stream.
 
 Save the final edition before updating its index entry and latest pointer. Preserve evidence cutoff, original source links, runtime and execution identity, including PARTIAL or BLOCKED editions. Distinguish a scheduled job, its execution and the resulting report. Deduplicate retries by edition identity and keep older backfills from replacing a newer latest edition. An index can link directly to an existing immutable revision or owned archive.
 

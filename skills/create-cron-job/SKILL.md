@@ -29,7 +29,7 @@ For stateful or repeated work, define continuation, deduplication, missed-run be
 
 Choose delivery and notification behaviour explicitly. Where outputs feed another process, retain usable artifacts with timestamps, coverage and continuation; verify how the receiver consumes them. Respect required isolation from active conversations. Successful no-change monitoring may stay quiet while retaining its receipt; failure is not “nothing changed”.
 
-For recurring report streams, use the [report log convention](../../docs/operating-contract.md#report-log). Supply the producing role's archive and private index destinations, and verify an authorised consumer can retrieve a current and an older edition. Retain final report bodies and link existing source records.
+Follow the [Report Log convention](../../docs/operating-contract.md#report-log). Give each scheduled task a route from the private index to its owner, latest result and history. A link to the task’s receipts can cover routine checks. For reports, verify that the intended reader can retrieve a current and an older edition. Record any gap in access or publication.
 
 ## Commission and verify
 
@@ -41,7 +41,7 @@ Keep the job proposed, paused, testing, blocked or active as observed. Report co
 
 ## Reconcile the operation
 
-Update an existing operational record where one governs the work. Record the job ID/link, owner, runtime, scope/method, timing, state and relevant evidence or gap. For horizon scanning, use its schedule and Related Skills tables. Link this skill's canonical materials rather than duplicating the source list. Do not create a new dashboard or log merely for an ordinary reminder.
+Update an existing operational record where one governs the work. Record the job ID/link, owner, runtime, scope/method, timing, state and relevant evidence or gap. For horizon scanning, link the source to its prompt and the corresponding Report Log entry. Link this skill's canonical materials rather than duplicating the source list. Do not create a new dashboard or log merely for an ordinary reminder.
 
 For commissioned briefings, use [Briefing](../briefing/SKILL.md) with the private workflow. Verify the producer can save an edition and update its private Report Log route, and that the receiving role can read it. Carry applicable human feedback into the next relevant run without changing source baselines or notification permissions implicitly.
 

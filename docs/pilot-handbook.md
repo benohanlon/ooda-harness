@@ -34,6 +34,8 @@ Keep the decision, the evidence and the next owner together in the work record. 
 
 - **OODA is recursive.** You observe, orient, decide and act on the whole assignment. Each agent does the same within its part of the work. When a discovery changes your understanding of the whole, ask, *“Which decisions should we revisit, and what still stands?”* Bring the answer back to the people and agents whose work it affects. Sometimes that means changing a tool or the harness itself. [Loops within loops](ecology-of-mind.md#loops-within-loops-across-overlapping-relationships)
 
+- **Distributed execution, shared history.** Each role keeps its evidence and links the results of scheduled work from one [Report Log](operating-contract.md#report-log). Compare what was due with what came back. A missing result tells you something different from a search that found nothing.
+
 - **Make meaning transparent.** Bret Victor writes, “The environment is responsible for making meaning transparent.” Ask your team to show you the work in progress, what changed and what the result means, so you can react and shape it. If the machinery gets in your way, have the team make it easier to understand and steer. [Learnable Programming](https://worrydream.com/LearnableProgramming/)
 
 - **Stay at altitude in Master.** Keep the whole assignment in view. Use Master to set priorities, make decisions and send defined work to fresh workers. Bring their findings back to update your orientation and decide what to do next. [Boyd’s OODA loop](https://media.defense.gov/2018/May/22/2001920668/-1/-1/0/B_0151_Boyd_Discourse_Winning_Losing.pdf#page=391) · [Bounded workers and prior-work retrieval](operating-contract.md#bounded-workers-and-prior-work-retrieval)
