@@ -88,7 +88,7 @@ Name the owner who reconciles available loop returns and material team updates i
 | Inputs and judgement | [Dated loop reports, current case decisions and other selected team returns; reconcile duplicates, prior decisions and source coverage.] |
 | Reader's output | [Decisions needed, worthwhile findings, preparation, owners, deadlines and source links.] |
 | Timing | [Reader's ready-by time and timezone; earlier input cutoffs, start times and delivery margin.] |
-| Saved report and delivery | [Maintained output route, dated editions, recipient/channel and execution/delivery evidence.] |
+| Saved report and delivery | [Link each scheduled task to its stream in the private [Report Log](operating-contract.md#report-log), with dated results and briefing editions. Record the agreed recipient, channel and delivery evidence.] |
 | Gaps and follow-through | [Publish visible partial or blocked coverage when inputs fail; return decisions to their existing cases, with a next owner and recovery route.] |
 
 A list of source modules does not mean they are all running. The schedule table owns the overview of current activation. Delivery acceptance does not establish that the reader saw the report or acted on it. Check the return path before claiming an automated reply or acknowledgement updates the underlying case.
