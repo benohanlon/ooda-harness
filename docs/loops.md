@@ -1,8 +1,24 @@
 # Loops
 
-A loop connects an action to an observed outcome and brings that information back to a decision it can change. Feedback may arrive in the same run or weeks later, through a different person or agent. The loop closes when someone uses the outcome to continue, change course, wait or stop.
+**Which decision are we examining, and what result could influence it?** A search can run with a fixed query while a wider review uses missed opportunities to decide whether to revise it.
 
-## Design a loop
+## Definitions
+
+| Term | Meaning |
+| --- | --- |
+| Open-loop control | We set the action at the outset and carry it out without using the process’s response to guide it. |
+| Closed-loop control | We use the current or past behaviour of the process to decide how to act. The evidence may justify staying the course. |
+| Feedback | Information about how a process is behaving that returns to a decision that can influence it. |
+| Feedforward | We anticipate or compensate for the effect of an external signal that our action cannot influence. |
+| Recursive OODA | We observe, orient, decide and act within a task and across the wider assignment. A discovery in one can change how we understand and approach the other. |
+
+A decision can use both feedback and feedforward. A report can carry feedback. The loop closes when someone uses that information to decide whether to continue, change course, wait or stop.
+
+[MIT 6.011, chapter 6](https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/resources/mit6_011s10_chap06/) covers control, feedback and feedforward in [§6.4, p. 109](https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/MIT6_011S10_chap06.pdf#page=9) (PDF page 9). [Recursive OODA](operating-reference.md#recursive-ooda) is the harness’s application of Boyd’s work.
+
+<a name="design-a-loop"></a>
+
+## Design a feedback loop
 
 1. **What are we trying to influence or learn?** Name the outcome and the decision this loop should improve. What would count as success?
 2. **What do we do, and what can we observe as a consequence?** Identify the trigger, the evidence already available and the action within the worker’s authority. Separate making a request, receiving a reply and achieving the intended outcome. How long might a meaningful response take?

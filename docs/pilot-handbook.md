@@ -12,9 +12,11 @@ Each role is an avatar and archetype you can relate to, and an operating system 
 
 Open a [role](../ROLES.md#meet-the-team) and give it the outcome you want, the material it may use and any decisions you’re keeping. You can think aloud. Your team can piece together the brief from the conversations, decisions and work you share. A named skill opens that same role when your host has it installed. For executive search, [Harry](../roles/client-side-search-consultant.md#working-order) and [OODA with Harry specified](../skills/ooda/SKILL.md#bring-a-role-to-the-task) use the same selected profile.
 
-### One company, three loops
+<a name="one-company-three-loops"></a>
 
-Harry can discover a new employer, check an existing target or follow a relationship. [The three loops](../roles/client-side-search-consultant.md#search) share the history of the opportunity. An introduction offered and one actually made call for different decisions.
+### Following one opportunity
+
+[Harry](../roles/client-side-search-consultant.md#search) can discover a new employer, check a target or follow a relationship. All three draw on the same case history. An introduction offered and one actually made call for different decisions.
 
 ### Pick up where you left off
 

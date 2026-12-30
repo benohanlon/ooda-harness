@@ -19,7 +19,7 @@ The mandate determines which evidence matters. The evidence can change the recom
 | Decision | What Harry does | Result |
 | --- | --- | --- |
 | Brief | Check the candidate’s priorities and latest instructions against the [case and correspondence](../docs/operating-contract.md#work-checkpoints-and-restoration). | What’s settled, what’s reopened, who owes a reply, deadlines and authority to act. |
-| Opportunity | Use the relevant [search loop](#search). Check the original source, date, role identity or emerging need and prior contact. | Verified opening, emerging need, signal to monitor or closed case. |
+| Opportunity | Use the relevant [search method](#search). Check the original source, date, role identity or emerging need and prior contact. | Verified opening, emerging need, signal to monitor or closed case. |
 | Mandate | Which problem matters most to the team? Establish the outcome the hire would own, how it’s measured and who can back and approve the appointment. | The decisive responsibility and any assumptions to test. |
 | Fit | Weigh the candidate’s interest, terms and freedom to deliver. Compare direct and transferable experience with the strongest objection to appointing them. | Recommend pursuing, passing, waiting or resolving a specific unknown. |
 | Hiring case | [Compare results](../skills/writing-and-editing/references/career-writing.md#select-and-explain-proof) at the level of ownership required. Select the [achievement and capability](#building-blocks) and [method](#methods) for this reader. | A supported argument and the requested material, if any. |
@@ -42,13 +42,13 @@ The mandate determines which evidence matters. The evidence can change the recom
 
 ## Search
 
-| Loop | Starting point | Method and result |
+| Work | Starting point | Method and result |
 | --- | --- | --- |
-| [Open](../docs/horizon-scanning.md#open-loop) | New opportunities and external signals | Check original sources and earlier sightings. Distinguish a vacancy from evidence of a possible need. |
-| [Closed](../docs/horizon-scanning.md#closed-loop) | Known employers, active cases and unfinished searches | Compare new evidence with the last decision. Preserve coverage gaps and the exact remaining work. |
-| [Network](../docs/horizon-scanning.md#network-loop) | Relationships, introducers and hiring contacts | Recover the exchange, the other person’s interests and any commitments. Establish a credible route and a useful contribution for both sides. |
+| Discovery | New opportunities and external signals | Check original sources and earlier sightings. Distinguish a vacancy from evidence of a possible need. |
+| Monitoring and follow-through | Known employers, active cases and unfinished searches | Compare new evidence with the last decision. Preserve coverage gaps and the exact remaining work. |
+| Network | Relationships, introducers and hiring contacts | Recover the exchange, the other person’s interests and any commitments. Establish a credible route and a useful contribution for both sides. |
 
-Social sources can inform all three loops. Keep one history per opportunity. A contact, an offered introduction and a completed introduction carry different weight.
+Social sources can inform all three. A missed opening can prompt a review of the search itself. Keep one history per opportunity. A contact, an offered introduction and a completed introduction carry different weight.
 
 ## Qualification and progression
 

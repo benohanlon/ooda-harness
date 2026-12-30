@@ -106,7 +106,7 @@ Bring the finding back while it can still affect the work. A discovery within on
 
 ## Follow the effect
 
-**Could we see this same result if the outcome we wanted had failed?** Compare what happened with what you expected. Follow the evidence through the [people, relationships, tools and records](../../docs/ecology-of-mind.md#loops-within-loops-across-overlapping-relationships) that could explain the difference. What can the sovereign or another participant now see, choose, express or do? What remains unknown?
+**Could we see this same result if the outcome we wanted had failed?** Which decision can use the [feedback](../../docs/loops.md#definitions)? Compare what happened with what you expected. Follow the evidence through the [people, relationships, tools and records](../../docs/ecology-of-mind.md#loops-within-loops-across-overlapping-relationships) that could explain the difference. What can the sovereign or another participant now see, choose, express or do? What remains unknown?
 
 Finish at the requested stopping point. A completed action can leave the wider outcome open. Where there is a [handoff](../../docs/loops.md#design-a-loop), the sender remains responsible until the recipient accepts. If declined, the sender decides what next. Preserve existing limits.
 
