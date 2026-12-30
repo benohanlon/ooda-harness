@@ -1,87 +1,64 @@
 # Horizon Scanning
 
-Horizon scanning combines opportunity discovery and relationship management to increase the surface area for luck. We watch chosen targets closely enough to catch a change, look widely enough to find opportunities we did not anticipate, and build relationships through which people bring opportunities to each other. Each of the three loops can observe, orient, decide, act and learn.
+<a name="purpose"></a>
+
+Horizon scanning is the continuous practice of observation and orientation through which we develop situational awareness, recognise emerging opportunities and increase our surface area for luck.
+
+Our orientation shapes what we observe. What we observe can change our orientation. Other people are observing and deciding too. What we put into the world affects what they can discover about us and what we can do together.
 
 ## Loops
 
-A [loop](loops.md) brings the outcome of an action back to a decision it can change. Here that decision concerns a known target, a new opportunity or an existing relationship.
+[Open and closed](loops.md#definitions) describe how a decision uses feedback. The same source can serve both. [Recursive OODA](operating-reference.md#recursive-ooda) lets evidence from one task reorient the wider effort.
 
-| Loop | Starting point | Useful return |
-| --- | --- | --- |
-| **Closed — Monitoring & Follow-through** | Start with a known target, registered source, active pursuit or unfinished assessment. Compare the latest evidence with the previous state and decision. | A verified change, a next action with an owner, or a deliberate wait with a return date or event. Record outstanding coverage when the work is incomplete. |
-| **Open — Discovery & Ingestion** | Start with a thesis, question or external signal. Explore unfamiliar opportunities, verify the original evidence and check for prior sightings or decisions. | A qualified opportunity, an emerging need, a useful source, or evidence that changes the thesis. Return it to the appropriate existing record. |
-| **Network — Relationship Management (Intelligence & Engagement)** | Relationships compound when people remember what mattered, contribute something useful and follow through. Start from the last meaningful exchange. Shared work or a thoughtful introduction can give someone a reason to reconnect or bring another person into the conversation. | Record what each person gave, learned or promised and what came back. Use that history to recognise a timely next conversation. Look for credible introductions and opportunities people bring to one another. |
+| Area | What belongs here |
+| --- | --- |
+| [Open-loop collection](#open-loop) | Run a search set at the outset without using its results to steer it. |
+| [Closed-loop review](#closed-loop) | Use evidence of how well the work is going to decide what to keep, change, pause or stop. |
+| [Network](#network-loop) | Learn through relationships and create opportunities together. Both collection and feedback can contribute to this work. |
 
-One message may serve several loops. A trusted contact might introduce a new opportunity and ask about an existing pursuit. Keep the original exchange once, link it where relevant, and agree one owner per next action.
+A change outside our influence can prompt us to adjust a search. What that search finds or misses can then tell us whether the adjustment worked.
 
 ### Apply this in a private harness
 
-Use one private Horizon Scanning page as the operational overview. Arrange it so a reader can start with scheduled work, follow it into a loop's modules and sources, then find the methods and detailed records.
+Use one private page to reach each surface, task, schedule, saved instruction and result. Group related surfaces under a module. Link to the existing method, owner and evidence. One source can support several decisions without repeating the collection.
 
-- **Schedules first:** show what runs, which loop it serves, the scheduling runtime, cadence and dated evidence of execution.
-- **Three separate loop tables:** Open, Closed and Network each contain their modules and sources. A module groups related work; a source is a board, feed, service, list or other input used within it.
-- **Briefing and delivery:** show who combines the available returns, what the reader receives, where it is saved, the delivery channel and the ready-by time. Keep source and case owners responsible for follow-through.
-- **Related skills separately:** map reusable methods to the work they support. A skill can serve several modules or loops.
-- **Detailed records below or linked:** retain the source instructions, decisions, coverage checkpoints, research and historical snapshots with their existing owners.
-
-High-frequency public social discovery belongs in Open, even when a dedicated skill runs it. Discovery of funding opportunities can also sit there. Monitoring a known application belongs in Closed; investigating an existing relationship belongs in Network. Classify the work by its purpose, rather than by the tool or website used.
-
-The shared harness supplies this structure and reusable guidance. The private harness selects its aims, roles, modules, sources, methods and schedules. Those selections and personal records need not be visible from the shared harness. A module is not automatically a new skill, agent or recurring job.
-
-For each module, identify its scope, accountable role, live records and destination for findings or changes. Link timing to the schedule and useful returns to the existing cross-loop briefing or decision owner. Distinguish an audience from send history and an observed reply. Keep candidate sources and tools visibly separate from commissioned work.
+The scheduling runtime holds the saved prompt and run history. Show the date of the check and distinguish a proposed task, a paused routine and a verified result. A module can use an existing skill or be reviewed manually.
 
 ## Copy into your private harness
 
-Replace the placeholders with your own links and observed state. The rows are examples: retain selected work and omit unused modules.
+Replace the placeholders with selected work and links to its records. Keep the current brief, accountable roles and [outcome measures](../skills/ooda/SKILL.md#the-shared-axis) accessible. Count each outcome once.
 
-### Purpose
+<a name="schedules"></a>
 
-[What horizon scanning serves, the roles using it and the private page's maintenance owner.]
+### Surfaces and schedules
 
-[Link to the agreed outcome measures and current briefs.] For each count, retain its source, scope, check date and refresh method. Count a shared outcome once.
+Use this table for each module in collection, feedback and network work. Link scheduled tasks to the job in the runtime. Give the trigger for work done on demand.
 
-### Schedules
-
-State checked: [date and timezone].
-
-| Work | Loop | Scheduling runtime | Cadence | Observed state and evidence |
+| Surface | Task | Schedule | Skill / prompt | Results |
 | --- | --- | --- | --- | --- |
-| [Selected discovery search] | Open | [Runtime and exact job link] | [Configured timing] | [Last useful return, gaps and checkpoint] |
-| [Known-target review] | Closed | [Runtime/job or manual] | [Timing or return event] | [Latest comparison and next action] |
-| [Relationship review] | Network | [Runtime/job or on demand] | [Date, event or request] | [Latest substantive exchange and return] |
-| [Cross-loop briefing] | All three | [Runtime and job link] | [Configured timing] | [Inputs, saved result and delivery evidence] |
+| [Source or record] | [Owner and purpose] | [Job, state, cadence and time zone, or trigger] | [Method and saved instruction] | [Dated findings, decision or gap] |
 
-List actual work and its current disposition, including paused or blocked jobs. Mark proposals and unverified operation explicitly. Not every module needs a recurring schedule. Keep exact prompts and run history in the existing job records.
+<a name="open-loop"></a>
 
-### Open loop
+### Open-loop collection
 
-Discover and verify opportunities, emerging needs and useful sources beyond routine monitoring of known targets.
+Use agreed settings to check a new or familiar source. The results do not guide the check itself. They can inform a [review of the search](#closed-loop).
 
-| Module | Sources and working records | Owner and useful return |
-| --- | --- | --- |
-| [Job, market or funding discovery] | [Selected sources, current thesis and prior findings] | [Owner; qualified finding or changed thesis returned to its record] |
-| [High-frequency social discovery, if selected] | [Queries/lists, audience and coverage checkpoint] | [Owner; dated signal and proposed next step] |
+<a name="closed-loop"></a>
 
-### Closed loop
+### Closed-loop review
 
-Compare known targets and pursuits with their previous state, preserving decisions and unfinished work.
+Compare search results with relevant opportunities found independently. Use the evidence to keep or revise the query, then check coverage again. The same principle applies to briefing quality and follow-through on an opportunity. Link to the decision, its owner and the next check.
 
-| Module | Sources and working records | Owner and useful return |
-| --- | --- | --- |
-| [Target monitoring] | [Priority targets, registered sources and prior snapshots] | [Owner; verified change, follow-up or deliberate wait] |
-| [Existing pursuits] | [Cases, correspondence and unfinished assessments] | [Owner; next action or return date/event saved to the case] |
+<a name="network-loop"></a>
 
-### Network loop
+### Network
 
-Start from the latest meaningful exchange and follow through on shared interests, promises and introductions.
-
-| Module | Sources and working records | Owner and useful return |
-| --- | --- | --- |
-| [Relationship-led opportunities] | [Selected relationships and original exchanges] | [Owner; useful conversation, fulfilled promise or credible introduction, retained with its history] |
+People bring different vantage points. What we do changes what others can see. Their response can change our understanding while we are still acting. Recover the last meaningful exchange, each person’s interests and any promises. Link a specific pursuit to its case. The relationship can outlast it.
 
 ### Briefing and delivery
 
-Name the owner who reconciles available loop returns and material team updates into the reader's briefing. This is the output across the loops, not a fourth opportunity loop. Use the existing briefing or review method; this section does not create another skill or schedule.
+Name the person who checks the evidence and brings the findings together for the reader.
 
 | Component | Agreed operation |
 | --- | --- |
@@ -91,14 +68,14 @@ Name the owner who reconciles available loop returns and material team updates i
 | Saved report and delivery | [Maintained output route, dated editions, recipient/channel and execution/delivery evidence.] |
 | Gaps and follow-through | [Publish visible partial or blocked coverage when inputs fail; return decisions to their existing cases, with a next owner and recovery route.] |
 
-A list of source modules does not mean they are all running. The schedule table owns the overview of current activation. Delivery acceptance does not establish that the reader saw the report or acted on it. Check the return path before claiming an automated reply or acknowledgement updates the underlying case.
+A list of source modules does not mean they are all running. Delivery acceptance does not establish that the reader saw the report or acted on it. Check the return path before claiming an automated reply or acknowledgement updates the underlying case.
 
 ### Related skills
 
 | Skill or method | Work supported | Execution and continuation route |
 | --- | --- | --- |
-| [Selected reusable method] | [Loop/module or several] | [Instructions, accepted revision and relevant installation/access record] |
-| [Briefing/review method] | [Cross-loop reconciliation] | [Decision owner and destination for integrated returns] |
+| [Selected reusable method] | [Supported work] | [Instructions, accepted revision and relevant installation/access record] |
+| [Briefing/review method] | [Combined assessment] | [Decision owner and destination for integrated returns] |
 
 Use the existing [skills catalogue](../SKILLS.md) and the private methods selected for the assignment. List only relevant methods; this page need not become another complete skill catalogue.
 

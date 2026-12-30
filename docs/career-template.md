@@ -44,13 +44,13 @@ The career thesis says what the next move should add. In `career.md`, give each 
 
 ## Sourcing Plan
 
-Write this section for workers that already have a source assignment. Describe the evidence that matters to this thesis in each loop: changes at known targets, newly discovered vacancies or trigger events, and opportunities to develop an existing relationship. Give examples specific enough to distinguish an observed fact from a plausible hiring need. Specify what the search lead needs to recognise relevance, uncertainty and repeated sightings across sources. The job brief supplies the source, permitted actions and return destination. The search lead joins repeated sightings to one case, retains each relevant thesis and identifies the outcome the hire would own. Bring back what changed the assessment, who could substantiate it and the event or date for another look.
+Write this section for workers that already have a source assignment. Describe which changes at known targets, new vacancies, trigger events and developments in existing relationships matter to this thesis. Give examples specific enough to distinguish an observed fact from a plausible hiring need. Specify what the search lead needs to recognise relevance, uncertainty and repeated sightings across sources. The job brief supplies the source, permitted actions and return destination. The search lead joins repeated sightings to one case, retains each relevant thesis and identifies the outcome the hire would own. Bring back what changed the assessment, who could substantiate it and the event or date for another look.
 
-| Loop | Evidence worth returning for this thesis |
+| Source | Evidence worth returning for this thesis |
 | --- | --- |
-| Closed | <A material change since the known record and what it changes.> |
-| Open | <A fresh vacancy or dated event, the implied work and what remains to be confirmed.> |
-| Network | <Who matters, the relationship history, what the candidate could offer and why now.> |
+| Known targets | <A material change since the known record and what it changes.> |
+| Discovery | <A fresh vacancy or dated event, the implied work and what remains to be confirmed.> |
+| Relationships | <Who matters, the relationship history, what the candidate could offer and why now.> |
 
 ## Search Parameters
 
@@ -75,7 +75,7 @@ State the source-independent combination rules, including broad discovery and ta
 | Evidence and history | <Original source, stable identity and previous decisions.> |
 | Coverage | <Revision, queries, filters, stopping condition and remaining work. Distinguish a complete zero from a partial run with no matches so far.> |
 
-Give one high-signal example for each loop and a plausible false positive. Preserve the difference between a verified role, an inferred mandate and a relationship move. Return through the assigned destination.
+Give one high-signal example for each source of evidence and a plausible false positive. Preserve the difference between a verified role, an inferred mandate and a relationship move. Return through the assigned destination.
 
 ```
 

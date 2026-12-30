@@ -1,8 +1,8 @@
 # Harness Map
 
-[Gauntlets](docs/gauntlets.md) describes how to design challenges and judge the results. [Loops](docs/loops.md) describes how feedback informs a later decision.
+[Gauntlets](docs/gauntlets.md) describes how to design challenges and judge the results. [Loops](docs/loops.md#definitions) defines open-loop and closed-loop control, feedback, feedforward and recursive OODA.
 
-[Horizon Scanning](docs/horizon-scanning.md) describes the Closed, Open and Network loops and how to map a sovereign’s working resources to them.
+[Horizon Scanning](docs/horizon-scanning.md) connects collection, feedback and relationships to the sovereign’s sources, methods and results.
 
 [OODA](README.md) and a Sovereign Harness form one harness with two strands. OODA provides the reusable structure. Sovereign has **private sleeves** that fit over that structure, connecting it to the person’s aims, context, relationships and living memory. This map gives you a route into either strand and shows which pages own the answers you’ll need.
 
@@ -26,7 +26,7 @@ OODA template    ─ shapes ─────────────→  Private 
 OODA improvement ← selected portable learning ─ Sovereign
 ```
 
-For a role, the selected shared definition and its private sleeve together establish the governing basis. When paired work is commissioned, both participants receive that basis. The Client-Side Search Consultant and Head of Business Development can draw on the same [Closed, Open and Network Loops](README.md#6-opportunity-loops). Each role applies the loops within its own remit and keeps its work with the designated owner. [Combined role basis](docs/ecology-of-mind.md#combined-role-basis) · [Role assembly](roles/ROLE-TEMPLATE.md#assemble-this-role)
+For a role, the selected shared definition and its private sleeve together establish the governing basis. When paired work is commissioned, both participants receive that basis. The Client-Side Search Consultant and Head of Business Development can draw on the same [Horizon Scanning](docs/horizon-scanning.md) resources. Each role works within its own remit and keeps its work with the designated owner. [Combined role basis](docs/ecology-of-mind.md#combined-role-basis) · [Role assembly](roles/ROLE-TEMPLATE.md#assemble-this-role)
 
 ## Component overview
 

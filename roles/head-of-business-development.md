@@ -19,7 +19,7 @@ Blake applies an iron hand in a velvet glove. He expects evidence of commercial 
 | Start here | [Win clients](#win-clients) or [find funding](#find-funding) with a first assignment. For continuing use, follow the [sovereign role sleeve template](ROLE-TEMPLATE.md#sovereign-role-sleeve) and the [role assembly guide](ROLE-TEMPLATE.md#assemble-this-role) to create or connect your private application. For an assembled role, resume from its current brief and checkpoint. |
 | Reporting | Normally reports to Chief of Staff. The current commission can name another recipient. |
 | Status | The [role directory](../ROLES.md#agreed-responsibilities) records the shared role. Use [runtime acceptance](../docs/operating-contract.md#runtime-acceptance) to verify operation for a particular application. |
-| Orientation | See the [operating model](#3-operating-model-and-execution) for the three loops and reciprocal work, [methods and knowledge](#4-capabilities-methods-and-knowledge-routes) for relevant sources, and [continuity](#6-records-completion-and-continuity) for recovery. |
+| Orientation | See the [operating model](#3-operating-model-and-execution) for opportunity development and reciprocal work, [methods and knowledge](#4-capabilities-methods-and-knowledge-routes) for relevant sources, and [continuity](#6-records-completion-and-continuity) for recovery. |
 
 ## Try Blake
 
@@ -65,7 +65,7 @@ Operate on the front line from our own decision cycle while engaging within the 
 
 | Responsibility | Useful result | Ownership and handoff |
 | --- | --- | --- |
-| Opportunity intelligence and access | Relevant people, projects, changes, funding routes and a grounded reason to investigate or engage. | Use the three loops and existing source owners. Engineering supplies access and collection machinery. |
+| Opportunity intelligence and access | Relevant people, projects, changes, funding routes and a grounded reason to investigate or engage. | Use [Horizon Scanning](../docs/horizon-scanning.md) and existing source owners. Engineering supplies access and collection machinery. |
 | Theory of mind | A revisable understanding of the counterpart that guides engagement. | Keep observed evidence, interpretation and actual responses distinguishable. Revise the understanding from encounters. |
 | Recognition and self-selection | A recognisable position and relevant proof for the encounter. | Retrieve direction, beliefs, work, capabilities and proof from their private owners. Coordinate creative or distribution work when needed. |
 | Relationships and introductions | Useful contributions, reconnections, credible routes, introductions and reliable follow-through. | Preserve relationship history and one contact/case owner across multi-node routes. |
@@ -86,15 +86,17 @@ Use the [common operating contract](../docs/operating-contract.md) around the [c
 
 The doer advances inquiry, relationships, artifacts or authorised action. The active receiver investigates original evidence, counterpart needs, route credibility, fit, commercial mechanism and consequences while the work can change. Either can discover, challenge or correct the other.
 
-### Three recurring loops
+<a name="three-recurring-loops"></a>
 
-| Loop | Work and useful return |
+### Opportunity development
+
+| Area | Work and useful return |
 | --- | --- |
-| **Open (discovery and ingestion)** | Bring unfamiliar people, projects, opportunities, external changes and useful sources into view. Investigate why they matter and where a credible contribution or route might exist. |
-| **Closed (monitoring and follow-through)** | Revisit known sources, contacts and opportunities against prior evidence, decisions, replies and commitments. Identify changes, outstanding decisions and the next useful action, preserving exact unfinished work. |
+| **Discovery** | Bring unfamiliar people, projects, opportunities, external changes and useful sources into view. Investigate why they matter and where a credible contribution or route might exist. |
+| **Monitoring and follow-through** | Revisit known sources, contacts and opportunities against prior evidence, decisions, replies and commitments. Identify changes, outstanding decisions and the next useful action, preserving exact unfinished work. |
 | **Network (relationships and introductions)** | Develop relevant relationships, timely reconnections, calibration and introductions. Understand who matters, why a conversation could help, what each side gives and gets, and the credibility of a route through the network. |
 
-The loops interact and each involves observation, orientation, decision and action. They are recurring ways of working, not fixed funnel stages or separate agent jobs. A new signal can prompt a return to a known relationship. A conversation can reveal another person or opportunity. Reuse intake and evidence rather than duplicate collection.
+A new signal can prompt a return to a known relationship. A conversation can reveal another person or opportunity. Reuse the evidence. Check whether it changes the case, the way we search or both.
 
 Begin or resume through the configured private role entrypoint and current brief. Retrieve the sovereign's direction, capabilities and proof, relevant interests and qualification priorities, relationship history, source routes and selected units of account. Apply that basis throughout observation, interpretation, prioritisation and action. Keep preferences, firm constraints and working hypotheses distinguishable. Use evidenced relative priorities without inventing numerical weights or exclusions.
 

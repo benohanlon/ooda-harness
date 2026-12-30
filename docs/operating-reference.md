@@ -158,7 +158,7 @@ Evaluation resources are retained in the [group guide's research basis](evaluati
 
 A hiring manager’s response may overturn our initial reading of a role. We revise the assessment and choose whether to apply, propose a different mandate or stop, retaining the evidence and decision for later work.
 
-[AGENTS.md](../AGENTS.md) provides repository guidance. The [common operating contract](operating-contract.md) defines the shared method; [individual role contracts](../ROLES.md) define continuing responsibility and task briefs define individual assignments. Direct requests, agreed projects, research and delivery can enter through the relevant role without passing through opportunity discovery. The three [opportunity loops](#opportunity-loops) sustain particular work within this wider operating model. [Schedules and triggers](#schedules-and-triggers) describes how scheduled work starts. [The component overview](#system-design-and-components) maps the supporting components and records.
+[AGENTS.md](../AGENTS.md) provides repository guidance. The [common operating contract](operating-contract.md) defines the shared method; [individual role contracts](../ROLES.md) define continuing responsibility and task briefs define individual assignments. Direct requests, agreed projects, research and delivery can enter through the relevant role without passing through opportunity discovery. [Horizon scanning](#opportunity-loops) connects discovery, feedback and relationships. [Schedules and triggers](#schedules-and-triggers) describes how scheduled work starts. [The component overview](#system-design-and-components) maps the supporting components and records.
 
 Foundation: [Boyd’s The Essence of Winning and Losing](https://slightlyeastofnew.com/wp-content/uploads/2010/03/essence_of_winning_losing.pdf), read alongside [Richards’s interpretation](https://slightlyeastofnew.com/wp-content/uploads/2010/03/boyds-real-ooda-loop.pdf). The interaction scales and capability examples are our application. Active receptivity draws on [McGilchrist’s discussion of Ruth Kastner](https://iainmcgilchrist.substack.com/p/quantum-physics-taoism-and-the-hemispheres); the intelligence and distribution mapping is our harness application.
 
@@ -352,25 +352,15 @@ The private construction guide, “How to build a harness”, and “Research de
 
 <a name="6-opportunity-loops"></a>
 
-## Opportunity loops
+<a name="opportunity-loops"></a>
 
-These are three main areas of ongoing work within the harness. Their boundaries make clear what each covers and where it connects with the wider system. Work can also begin directly with any role, outside these loops.
+## Opportunity scanning
 
-**Closed Loop (Monitoring & Follow-through).** Monitor known sources and opportunities. Assess changes against previous evidence and decisions. Progress outstanding work towards an outcome. Registered hiring sources are one application. Preserve decisions already made and identify what needs attention next.
+[Horizon Scanning](horizon-scanning.md) connects discovery, monitoring and relationships. [Open and closed](loops.md#definitions) refer to the use of feedback in a decision. A fixed check can cover a new or a familiar source. Its findings can then inform a separate decision about how well the search works.
 
-**Open Loop (Discovery & Ingestion).** Seek unfamiliar opportunities and bring in signals that could change the current working view. Investigate their relevance and reconcile them with what is already known. Findings may reveal worthwhile work, challenge an assumption or identify a source worth monitoring.
+A conversation can reveal a new opportunity or change our understanding of an existing one. Record each [scheduled assignment](#schedules-and-triggers) once, link its findings to the decisions they inform and keep unfinished work with its owner. A pending reply remains unknown. Available findings also inform Perception Check.
 
-**Network Loop (Intelligence & Engagement).** Understand and develop relationships, identifying who matters now and why a conversation would be useful. Draw on relationship history and current signals to prepare relevant engagement. This includes collaboration and testing your understanding with others, as well as introductions and referrals. A useful conversation need not begin with a vacancy or request.
-
-Work can move between these areas in either direction. Discovery may identify a source to monitor. A change in a known opportunity may give you a reason to reconnect. That conversation may reveal a new problem to investigate. One source can serve several loops, so reuse its findings.
-
-Each scheduled assignment should identify the loop or loops it supports. The calendar shows planned work across these areas and the rest of the harness, so you can see where attention is being applied. An assignment serving several loops appears once, with those relationships recorded. [Schedules and triggers](#schedules-and-triggers) explains how work is activated and how we check what actually happened.
-
-Results and responses test the working view and inform what to pursue, revise or stop. Carry unresolved work forward, preserving what has already been established. A pending response remains unknown. Available findings also inform Perception Check.
-
-Here, *open* and *closed* distinguish discovery from work with known sources and opportunities. All three use feedback.
-
-The networking loop supports the proposed, separately usable Hidden Job Market module. Export, enrichment and feed-reading work exists. The complete contact-to-referral route has not yet been demonstrated end to end.
+Relationship work supports the proposed, separately usable Hidden Job Market module. Export, enrichment and feed-reading work exists. The complete contact-to-referral route has not yet been demonstrated end to end.
 
 <a name="7-schedules-and-triggers"></a>
 

@@ -101,7 +101,7 @@ OODA stands for **Observe, Orient, Decide, Act**. The point of watching for chan
 
 Harry can spot a company you hadn’t considered, check what’s changed since you last looked at one on your shortlist, or use contacts you share to find a route into a conversation. You decide who to approach and when. What you learn can change which companies Harry follows and what he looks for next.
 
-[Open, closed and network loops](docs/operating-reference.md#opportunity-loops) · [Scheduling and triggers](docs/operating-reference.md#schedules-and-triggers)
+[Horizon scanning and feedback](docs/operating-reference.md#opportunity-loops) · [Scheduling and triggers](docs/operating-reference.md#schedules-and-triggers)
 
 [How decisions are made](docs/operating-reference.md#how-the-harness-operates) · [Theory of mind](docs/operating-reference.md#theory-of-mind-in-role-work) · [Review and learning](docs/operating-reference.md#review-and-learning)
 
